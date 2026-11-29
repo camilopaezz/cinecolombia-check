@@ -2003,14 +2003,12 @@
       "director": "Yoondong Oh",
       "webUrl": "https://www.cinecolombia.com/peliculas/nmixx-1st-world-tour-episode-1-zero-frontier",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -3456,6 +3454,10 @@
     }
   },
   "missingRuns": {},
-  "pendingCategoryLosses": {},
-  "lastRun": "2026-11-27T23:00:43.851Z"
+  "pendingCategoryLosses": {
+    "HO00000960": {
+      "AdvanceBooking": 1
+    }
+  },
+  "lastRun": "2026-11-29T11:00:43.178Z"
 }

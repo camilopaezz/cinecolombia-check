@@ -7,6 +7,14 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pronto: Kraken Terror en lo Profundo</title>
+      <link>https://www.cinecolombia.com/peliculas/kraken</link>
+      <guid isPermaLink="false">334eb3d4-8fe0-41ef-aa07-0b1a0b23128c</guid>
+      <pubDate>Sun, 29 Nov 2026 23:00:46 GMT</pubDate>
+      <description>La bióloga Johanne investiga la muerte masiva de salmones en el fiordo más profundo de Noruega, hasta que una tecnología experimental despierta al mítico Kraken.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/r0GXlZdBXakqBg9lNoLiMeW5AUc.jpg" medium="image" />
+    </item>
+    <item>
       <title>En cartelera: El Corazón de la Bestia</title>
       <link>https://www.cinecolombia.com/peliculas/heart-of-the-beast</link>
       <guid isPermaLink="false">7e905ce4-2e56-454b-9ff5-c7d2e5d737be</guid>
@@ -781,14 +789,6 @@
       <pubDate>Tue, 10 Nov 2026 23:00:49 GMT</pubDate>
       <description>Narra la vida de Sylvester Stallone, un actor desconocido que lucha por su oportunidad de interpretar el papel de su vida: Rocky Balboa.&quot;</description>
       <media:content url="https://image.tmdb.org/t/p/w500/6ItqVHcsb2swkE7ajS6EVCH2mpd.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Pronto: Babystar</title>
-      <link>https://www.cinecolombia.com/peliculas/babystar</link>
-      <guid isPermaLink="false">1eae3d80-7e4b-4992-bb85-73b055e5054c</guid>
-      <pubDate>Mon, 09 Nov 2026 12:53:36 GMT</pubDate>
-      <description>Luca, adolescente criada ante las cámaras de una familia de vloggers, descubre que fue estrella y víctima del negocio familiar y busca su identidad y libertad.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/tmcgngRJvI8D1Y18ls7yv2XY8dP.jpg" medium="image" />
     </item>
   </channel>
 </rss>

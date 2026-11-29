@@ -1248,6 +1248,37 @@
       "posterUrl": null
     },
     {
+      "id": "HO00000925",
+      "title": "Kraken Terror en lo Profundo",
+      "shortSynopsis": "La bióloga Johanne investiga la muerte masiva de salmones en el fiordo más profundo de Noruega, hasta que una tecnología experimental despierta al mítico Kraken.",
+      "releaseDate": "2027-01-28",
+      "runtimeInMinutes": 82,
+      "censorRating": "Pendiente",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Fantasía"
+      ],
+      "director": "Pål Øie",
+      "webUrl": "https://www.cinecolombia.com/peliculas/kraken",
+      "categories": [
+        "ComingSoon"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "ComingSoon"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/r0GXlZdBXakqBg9lNoLiMeW5AUc.jpg",
+      "tmdb": {
+        "tmdbId": 1110034,
+        "posterPath": "/r0GXlZdBXakqBg9lNoLiMeW5AUc.jpg"
+      }
+    },
+    {
       "id": "HO00000927",
       "title": "El Exorcista Mátires",
       "shortSynopsis": "Trece años después de detener al asesino satánico Father Sunday, la detective Julie Miller enfrenta a un nuevo asesino y descubre un linaje de asesinos seriales.",
@@ -3453,7 +3484,10 @@
       "posterPath": "/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg"
     }
   },
-  "missingRuns": {},
+  "missingRuns": {
+    "HO00000945": 1,
+    "HO00000960": 1
+  },
   "pendingCategoryLosses": {},
-  "lastRun": "2026-11-29T17:00:46.418Z"
+  "lastRun": "2026-11-29T23:00:46.921Z"
 }

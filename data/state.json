@@ -1876,7 +1876,7 @@
       "shortSynopsis": "En 1858, la institutriz psicópata Winifred Notty llega a Casa Ensor a educar a los niños. Cuando el personal desaparece, los dueños sospechan de sus motivos. ",
       "releaseDate": "2026-12-03",
       "runtimeInMinutes": 102,
-      "censorRating": "Pendiente",
+      "censorRating": "+15 Años",
       "genres": [
         "Suspenso",
         "Terror"
@@ -2083,7 +2083,7 @@
       "shortSynopsis": "De buceo en México, unos amigos hallan droga de un cártel y, obligados a recuperarla en el mar, luchan por sobrevivir a tiburones, criminales y falta de oxígeno.",
       "releaseDate": "2026-12-03",
       "runtimeInMinutes": 96,
-      "censorRating": "Pendiente",
+      "censorRating": "+15 Años",
       "genres": [
         "Acción",
         "Suspenso"
@@ -3453,5 +3453,5 @@
   },
   "missingRuns": {},
   "pendingCategoryLosses": {},
-  "lastRun": "2026-11-30T17:00:46.646Z"
+  "lastRun": "2026-11-30T23:00:42.609Z"
 }

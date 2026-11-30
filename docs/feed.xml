@@ -7,6 +7,30 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pronto: Jumanji: En el Mundo Real</title>
+      <link>https://www.cinecolombia.com/peliculas/jumanji-open-world</link>
+      <guid isPermaLink="false">a15d9d8d-9807-4186-83cc-101d12462941</guid>
+      <pubDate>Mon, 30 Nov 2026 05:00:45 GMT</pubDate>
+      <description>Esta Navidad, Dwayne Johnson, Kevin Hart, Jack Black y Karen Gillan cierran la trilogía en Jumanji: Open World, donde el juego sale de su consola y desata el caos.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/r4C2q6ejnjGmi55WEZtHSFqwFE.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Ya no disponible: Shaun, el cordero: El monstruo de Mossy Bottom</title>
+      <link>https://www.cinecolombia.com/peliculas/shaun-the-sheep-the-beast-of-mossy-bottom</link>
+      <guid isPermaLink="false">564be701-a3d1-4a51-93fe-553c69c5a1d4</guid>
+      <pubDate>Mon, 30 Nov 2026 05:00:45 GMT</pubDate>
+      <description>En Halloween, Shaun se vuelve científico loco tras destruirse el huerto de calabazas y sus experimentos se descontrolan. Sin el Granjero, deberá salvar la granja.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Ya no disponible: NMIXX 1ST WORLD TOUR EPISODE 1: ZERO FRONTIER</title>
+      <link>https://www.cinecolombia.com/peliculas/nmixx-1st-world-tour-episode-1-zero-frontier</link>
+      <guid isPermaLink="false">eb49f1eb-1d10-4f4d-b373-3e7c79cfadee</guid>
+      <pubDate>Mon, 30 Nov 2026 05:00:45 GMT</pubDate>
+      <description>NMIXX cierra su primera gira mundial en Incheon, en directo desde el INSPIRE ARENA a cines de todo el mundo, para que los NSWER vivan juntos un final inolvidable.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg" medium="image" />
+    </item>
+    <item>
       <title>Pronto: Kraken Terror en lo Profundo</title>
       <link>https://www.cinecolombia.com/peliculas/kraken</link>
       <guid isPermaLink="false">334eb3d4-8fe0-41ef-aa07-0b1a0b23128c</guid>
@@ -766,29 +790,6 @@
       <guid isPermaLink="false">8a4f13a2-41e5-48e0-a891-8b6f8bc89a6b</guid>
       <pubDate>Wed, 11 Nov 2026 05:00:49 GMT</pubDate>
       <description>En la selva colombiana, Alix, de 12 años, huye de casa con Conejo, reclutador de niños para la guerra, y cae en un viaje de realismo mágico, mitos y animales que hablan.</description>
-    </item>
-    <item>
-      <title>En cartelera: Tadeo Jones y la lámpara maravillosa</title>
-      <link>https://www.cinecolombia.com/peliculas/tadeo-jones-y-la-lampara-maravillosa</link>
-      <guid isPermaLink="false">caa4f97b-e199-468b-a75c-55ae19d4efff</guid>
-      <pubDate>Tue, 10 Nov 2026 23:00:49 GMT</pubDate>
-      <description>Tadeo y Sara son ahora padres de Olimpia (Oli), una adorable e intrépida niña de dos años. Y Momia no lleva nada bien haber dejado de ser el centro de atención.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/71G1b8bqa7gzP9yU7q2fgNf2t0D.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Pronto: Alix</title>
-      <link>https://www.cinecolombia.com/peliculas/alix</link>
-      <guid isPermaLink="false">d20ed702-dd2d-4c22-9a7b-f022e5968f31</guid>
-      <pubDate>Tue, 10 Nov 2026 23:00:49 GMT</pubDate>
-      <description>En la selva colombiana, Alix, de 12 años, huye de casa con Conejo, reclutador de niños para la guerra, y cae en un viaje de realismo mágico, mitos y animales que hablan.</description>
-    </item>
-    <item>
-      <title>En cartelera: Yo Soy Rocky</title>
-      <link>https://www.cinecolombia.com/peliculas/i-play-rocky</link>
-      <guid isPermaLink="false">711b0bed-98e7-4120-8dff-e438be7d6ab1</guid>
-      <pubDate>Tue, 10 Nov 2026 23:00:49 GMT</pubDate>
-      <description>Narra la vida de Sylvester Stallone, un actor desconocido que lucha por su oportunidad de interpretar el papel de su vida: Rocky Balboa.&quot;</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/6ItqVHcsb2swkE7ajS6EVCH2mpd.jpg" medium="image" />
     </item>
   </channel>
 </rss>

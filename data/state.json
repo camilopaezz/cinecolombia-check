@@ -140,7 +140,6 @@
             "NowShowing"
           ],
           "showtimeAttributeIds": [
-            "0000000002",
             "0000000004",
             "0000000007"
           ]
@@ -3454,5 +3453,5 @@
   },
   "missingRuns": {},
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-01T05:00:48.758Z"
+  "lastRun": "2026-12-01T17:00:45.801Z"
 }

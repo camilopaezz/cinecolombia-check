@@ -7,6 +7,28 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pronto: K-Pop: El Sueño Comienza</title>
+      <link>https://www.cinecolombia.com/peliculas/k-pop-the-debut</link>
+      <guid isPermaLink="false">b4dfc1c4-7cf2-4661-a8df-2cea06c1c2b6</guid>
+      <pubDate>Tue, 01 Dec 2026 23:00:43 GMT</pubDate>
+      <description>Lizzy Lee (Ji-young Yoo), joven coreano-estadounidense, compite en Seúl por uno de cuatro puestos en un grupo de K-pop, con el apoyo de Eric Nam y un sueño aún secreto.</description>
+    </item>
+    <item>
+      <title>Pronto: La Bestia Bajo Fuego</title>
+      <link>https://www.cinecolombia.com/peliculas/the-beast</link>
+      <guid isPermaLink="false">da312454-6fc1-4bbd-9380-abaf0911cff2</guid>
+      <pubDate>Tue, 01 Dec 2026 23:00:43 GMT</pubDate>
+      <description>Ante un golpe de estado de una milicia sin identificar, el presidente conduce &quot;The Beast&quot; para salvar a su agente herido, reunirse con su esposa y salvar el país.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/krxWJGdrys4wsGxd4UNSEWNjcQK.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Pronto: La La Land: Ciudad De Sueños</title>
+      <link>https://www.cinecolombia.com/peliculas/la-la-land</link>
+      <guid isPermaLink="false">44e9b5a5-b344-4b04-95b1-956f7f139724</guid>
+      <pubDate>Tue, 01 Dec 2026 23:00:43 GMT</pubDate>
+      <description>En Los Ángeles, Sebastian, pianista de jazz, y Mia, aspirante a actriz, se enamoran, pero al despegar sus carreras deberán tomar decisiones que pondrán a prueba su amor.</description>
+    </item>
+    <item>
       <title>Pronto: Jumanji: En el Mundo Real</title>
       <link>https://www.cinecolombia.com/peliculas/jumanji-open-world</link>
       <guid isPermaLink="false">a15d9d8d-9807-4186-83cc-101d12462941</guid>
@@ -767,29 +789,6 @@
       <pubDate>Wed, 11 Nov 2026 05:00:49 GMT</pubDate>
       <description>La madre de Maya sufre una enfermedad que le abre heridas en la piel. Su tío advierte: deshazte del espejo, pues oculta un pacto con una bruja que amenaza a su familia.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/zkLax2tCXjFKDy2r287DnCm045Z.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Cómo Robar un Banco</title>
-      <link>https://www.cinecolombia.com/peliculas/how-to-rob-a-bank</link>
-      <guid isPermaLink="false">ca641ec5-09aa-49ab-83a2-5b789deeb5c8</guid>
-      <pubDate>Wed, 11 Nov 2026 05:00:49 GMT</pubDate>
-      <description>Los ladrones de bancos están publicando sus atracos en las redes sociales, lo que provoca que la policía los persiga.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/iHqjtNxzLmfWei4poUdckHmsBBz.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Babystar</title>
-      <link>https://www.cinecolombia.com/peliculas/babystar</link>
-      <guid isPermaLink="false">b47a5fba-5d73-46fa-8dac-78bd79451ef8</guid>
-      <pubDate>Wed, 11 Nov 2026 05:00:49 GMT</pubDate>
-      <description>Luca, adolescente criada ante las cámaras de una familia de vloggers, descubre que fue estrella y víctima del negocio familiar y busca su identidad y libertad.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/tmcgngRJvI8D1Y18ls7yv2XY8dP.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Alix</title>
-      <link>https://www.cinecolombia.com/peliculas/alix</link>
-      <guid isPermaLink="false">8a4f13a2-41e5-48e0-a891-8b6f8bc89a6b</guid>
-      <pubDate>Wed, 11 Nov 2026 05:00:49 GMT</pubDate>
-      <description>En la selva colombiana, Alix, de 12 años, huye de casa con Conejo, reclutador de niños para la guerra, y cae en un viaje de realismo mágico, mitos y animales que hablan.</description>
     </item>
   </channel>
 </rss>

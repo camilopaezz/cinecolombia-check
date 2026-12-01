@@ -28573,6 +28573,108 @@
           "posterPath": "/pjkFMUo2Cm4mQkveSeInd7m1Iwq.jpg"
         }
       }
+    },
+    {
+      "guid": "b4dfc1c4-7cf2-4661-a8df-2cea06c1c2b6",
+      "type": "added",
+      "filmId": "HO00000970",
+      "createdAt": "2026-12-01T23:00:43.754Z",
+      "snapshot": {
+        "id": "HO00000970",
+        "title": "K-Pop: El Sueño Comienza",
+        "shortSynopsis": "Lizzy Lee (Ji-young Yoo), joven coreano-estadounidense, compite en Seúl por uno de cuatro puestos en un grupo de K-pop, con el apoyo de Eric Nam y un sueño aún secreto.",
+        "releaseDate": "2027-02-25",
+        "runtimeInMinutes": 120,
+        "censorRating": "Todos",
+        "genres": [
+          "Drama",
+          "Música"
+        ],
+        "director": "Benson Lee",
+        "webUrl": "https://www.cinecolombia.com/peliculas/k-pop-the-debut",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
+    },
+    {
+      "guid": "da312454-6fc1-4bbd-9380-abaf0911cff2",
+      "type": "added",
+      "filmId": "HO00000971",
+      "createdAt": "2026-12-01T23:00:43.754Z",
+      "snapshot": {
+        "id": "HO00000971",
+        "title": "La Bestia Bajo Fuego",
+        "shortSynopsis": "Ante un golpe de estado de una milicia sin identificar, el presidente conduce \"The Beast\" para salvar a su agente herido, reunirse con su esposa y salvar el país.",
+        "releaseDate": "2027-01-07",
+        "runtimeInMinutes": 99,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Acción",
+          "Drama",
+          "Suspenso"
+        ],
+        "director": "Renny Harlin",
+        "webUrl": "https://www.cinecolombia.com/peliculas/the-beast",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/krxWJGdrys4wsGxd4UNSEWNjcQK.jpg",
+        "tmdb": {
+          "tmdbId": 1185344,
+          "posterPath": "/krxWJGdrys4wsGxd4UNSEWNjcQK.jpg"
+        }
+      }
+    },
+    {
+      "guid": "44e9b5a5-b344-4b04-95b1-956f7f139724",
+      "type": "added",
+      "filmId": "HO00000972",
+      "createdAt": "2026-12-01T23:00:43.754Z",
+      "snapshot": {
+        "id": "HO00000972",
+        "title": "La La Land: Ciudad De Sueños",
+        "shortSynopsis": "En Los Ángeles, Sebastian, pianista de jazz, y Mia, aspirante a actriz, se enamoran, pero al despegar sus carreras deberán tomar decisiones que pondrán a prueba su amor.",
+        "releaseDate": "2027-01-14",
+        "runtimeInMinutes": 128,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Comedia",
+          "Drama",
+          "Musical"
+        ],
+        "director": "Damien Chazelle",
+        "webUrl": "https://www.cinecolombia.com/peliculas/la-la-land",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
     }
   ]
 }

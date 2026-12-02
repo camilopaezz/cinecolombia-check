@@ -1097,37 +1097,6 @@
       }
     },
     {
-      "id": "HO00000901",
-      "title": "Quiero Tu Sexo",
-      "shortSynopsis": "Elliot consigue trabajo con la artista Erika Tracy, quien lo invita a ser su musa sexual, pero pronto se ve arrastrado a un mundo de obsesión, poder y traición.",
-      "releaseDate": "2026-12-10",
-      "runtimeInMinutes": 90,
-      "censorRating": "Pendiente",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Suspenso"
-      ],
-      "director": "Gregg Araki",
-      "webUrl": "https://www.cinecolombia.com/peliculas/i-want-your-sex",
-      "categories": [
-        "ComingSoon"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "ComingSoon"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/aMFx35t0T61S1ILDZrycPFRu95u.jpg",
-      "tmdb": {
-        "tmdbId": 1288059,
-        "posterPath": "/aMFx35t0T61S1ILDZrycPFRu95u.jpg"
-      }
-    },
-    {
       "id": "HO00000902",
       "title": "Ebenezer",
       "shortSynopsis": "Historia de fantasmas en el Londres de Dickens: un hombre emprende un viaje sobrenatural para enfrentar su pasado, presente y futuro y lucha por una segunda oportunidad.",
@@ -3626,9 +3595,7 @@
       "posterPath": "/krxWJGdrys4wsGxd4UNSEWNjcQK.jpg"
     }
   },
-  "missingRuns": {
-    "HO00000901": 1
-  },
+  "missingRuns": {},
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-02T05:00:44.247Z"
+  "lastRun": "2026-12-02T11:00:48.569Z"
 }

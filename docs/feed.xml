@@ -7,6 +7,14 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Ya no disponible: Quiero Tu Sexo</title>
+      <link>https://www.cinecolombia.com/peliculas/i-want-your-sex</link>
+      <guid isPermaLink="false">c24e08d5-bb5d-4a04-ac31-53c2c8ac19cd</guid>
+      <pubDate>Wed, 02 Dec 2026 11:00:48 GMT</pubDate>
+      <description>Elliot consigue trabajo con la artista Erika Tracy, quien lo invita a ser su musa sexual, pero pronto se ve arrastrado a un mundo de obsesión, poder y traición.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/aMFx35t0T61S1ILDZrycPFRu95u.jpg" medium="image" />
+    </item>
+    <item>
       <title>En cartelera: Shaun, el cordero: El monstruo de Mossy Bottom</title>
       <link>https://www.cinecolombia.com/peliculas/shaun-the-sheep-the-beast-of-mossy-bottom</link>
       <guid isPermaLink="false">efe27540-0d25-4602-9f3b-ab2e6f5a9e6f</guid>
@@ -777,14 +785,6 @@
       <pubDate>Thu, 12 Nov 2026 11:00:47 GMT</pubDate>
       <description>Un conocido asesino de la mafia y un joven agente afroamericano del FBI se unen para investigar asesinatos de líderes de derechos civiles en Misisipi, 1966.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/q0uTeO1wUGcAuJYdplTbnrz5bEq.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: El Despertar</title>
-      <link>https://www.cinecolombia.com/peliculas/el-despertar</link>
-      <guid isPermaLink="false">79a3671b-ce8f-451e-a95b-f63efa4f590b</guid>
-      <pubDate>Thu, 12 Nov 2026 11:00:47 GMT</pubDate>
-      <description>En la selva amazónica, una unidad militar y una expedición española, separadas por siglos, enfrentan a Mobuya, un espíritu ancestral, en &apos;El Despertar&apos;.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/ioMtng0qHbwNjR1fuxYZsRf1kjm.jpg" medium="image" />
     </item>
   </channel>
 </rss>

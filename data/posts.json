@@ -29041,6 +29041,43 @@
         ],
         "posterUrl": null
       }
+    },
+    {
+      "guid": "c24e08d5-bb5d-4a04-ac31-53c2c8ac19cd",
+      "type": "removed",
+      "filmId": "HO00000901",
+      "createdAt": "2026-12-02T11:00:48.566Z",
+      "snapshot": {
+        "id": "HO00000901",
+        "title": "Quiero Tu Sexo",
+        "shortSynopsis": "Elliot consigue trabajo con la artista Erika Tracy, quien lo invita a ser su musa sexual, pero pronto se ve arrastrado a un mundo de obsesión, poder y traición.",
+        "releaseDate": "2026-12-10",
+        "runtimeInMinutes": 90,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Comedia",
+          "Drama",
+          "Suspenso"
+        ],
+        "director": "Gregg Araki",
+        "webUrl": "https://www.cinecolombia.com/peliculas/i-want-your-sex",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/aMFx35t0T61S1ILDZrycPFRu95u.jpg",
+        "tmdb": {
+          "tmdbId": 1288059,
+          "posterPath": "/aMFx35t0T61S1ILDZrycPFRu95u.jpg"
+        }
+      }
     }
   ]
 }

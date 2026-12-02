@@ -29078,6 +29078,43 @@
           "posterPath": "/aMFx35t0T61S1ILDZrycPFRu95u.jpg"
         }
       }
+    },
+    {
+      "guid": "3ef3992f-1644-4186-93e8-4e79b40251f0",
+      "type": "now-in-theaters",
+      "filmId": "HO00000784",
+      "createdAt": "2026-12-02T23:00:48.737Z",
+      "snapshot": {
+        "id": "HO00000784",
+        "title": "Clave de Amor",
+        "shortSynopsis": "Impulsado por el sueño de su padre, un joven campesino deja su pueblo para estudiar en el Conservatorio del Tolima, descubriendo el amor y sus raíces culturales.",
+        "releaseDate": "2026-08-20",
+        "runtimeInMinutes": 100,
+        "censorRating": "+7 Años",
+        "genres": [
+          "Drama",
+          "Música",
+          "Romance"
+        ],
+        "director": "Luis Fernando Bernal Polo",
+        "webUrl": "https://www.cinecolombia.com/peliculas/clave-de-amor",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000006"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
     }
   ]
 }

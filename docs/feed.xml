@@ -7,6 +7,13 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>En cartelera: Clave de Amor</title>
+      <link>https://www.cinecolombia.com/peliculas/clave-de-amor</link>
+      <guid isPermaLink="false">3ef3992f-1644-4186-93e8-4e79b40251f0</guid>
+      <pubDate>Wed, 02 Dec 2026 23:00:48 GMT</pubDate>
+      <description>Impulsado por el sueño de su padre, un joven campesino deja su pueblo para estudiar en el Conservatorio del Tolima, descubriendo el amor y sus raíces culturales.</description>
+    </item>
+    <item>
       <title>Ya no disponible: Quiero Tu Sexo</title>
       <link>https://www.cinecolombia.com/peliculas/i-want-your-sex</link>
       <guid isPermaLink="false">c24e08d5-bb5d-4a04-ac31-53c2c8ac19cd</guid>
@@ -349,6 +356,7 @@
       <guid isPermaLink="false">7c3fec7f-4b95-4388-8055-c8883b67328c</guid>
       <pubDate>Wed, 25 Nov 2026 05:00:51 GMT</pubDate>
       <description>La noche en que una pareja decide separarse, la ciudad estalla. Obligados a seguir juntos, descubren secretos más peligrosos que las calles. Del director de Medusa.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/ciIms1NcRFiCjWwJ43u6ZhcXzcW.jpg" medium="image" />
     </item>
     <item>
       <title>En cartelera: Cómo limpiar una casa en 10 pasos fáciles</title>
@@ -520,6 +528,7 @@
       <guid isPermaLink="false">e12302d2-4de2-4bf0-84de-c0afb2612689</guid>
       <pubDate>Thu, 19 Nov 2026 05:00:52 GMT</pubDate>
       <description>La noche en que una pareja decide separarse, la ciudad estalla. Obligados a seguir juntos, descubren secretos más peligrosos que las calles. Del director de Medusa.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/ciIms1NcRFiCjWwJ43u6ZhcXzcW.jpg" medium="image" />
     </item>
     <item>
       <title>Pronto: Hijos de Sangre y Hueso</title>
@@ -777,14 +786,6 @@
       <pubDate>Thu, 12 Nov 2026 11:00:47 GMT</pubDate>
       <description>Un mensajero de élite tiene tres horas para transportar un órgano y salvar a una niña. La misión se torna mortal cuando un líder criminal quiere apoderarse de él.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/aBzKyfruwaUgU2qYYtMO7vC1Pv2.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: A Cualquier Precio</title>
-      <link>https://www.cinecolombia.com/peliculas/by-any-means</link>
-      <guid isPermaLink="false">511b5983-1ace-46c4-920c-5a7c0d84b7c9</guid>
-      <pubDate>Thu, 12 Nov 2026 11:00:47 GMT</pubDate>
-      <description>Un conocido asesino de la mafia y un joven agente afroamericano del FBI se unen para investigar asesinatos de líderes de derechos civiles en Misisipi, 1966.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/q0uTeO1wUGcAuJYdplTbnrz5bEq.jpg" medium="image" />
     </item>
   </channel>
 </rss>

@@ -28675,6 +28675,372 @@
         ],
         "posterUrl": null
       }
+    },
+    {
+      "guid": "efe27540-0d25-4602-9f3b-ab2e6f5a9e6f",
+      "type": "now-in-theaters",
+      "filmId": "HO00000945",
+      "createdAt": "2026-12-02T05:00:44.244Z",
+      "snapshot": {
+        "id": "HO00000945",
+        "title": "Shaun, el cordero: El monstruo de Mossy Bottom",
+        "shortSynopsis": "En Halloween, Shaun se vuelve científico loco tras destruirse el huerto de calabazas y sus experimentos se descontrolan. Sin el Granjero, deberá salvar la granja.",
+        "releaseDate": "2026-11-19",
+        "runtimeInMinutes": 80,
+        "censorRating": "Todos",
+        "genres": [
+          "Animación",
+          "Comedia",
+          "Familia"
+        ],
+        "director": "Steve Cox",
+        "webUrl": "https://www.cinecolombia.com/peliculas/shaun-the-sheep-the-beast-of-mossy-bottom",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
+        "tmdb": {
+          "tmdbId": 1477104,
+          "posterPath": "/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg"
+        }
+      }
+    },
+    {
+      "guid": "41202be6-e7de-44bd-9957-ddc12a1fba21",
+      "type": "now-in-theaters",
+      "filmId": "HO00000743",
+      "createdAt": "2026-12-02T05:00:44.244Z",
+      "snapshot": {
+        "id": "HO00000743",
+        "title": "Noche Sin Paz 2",
+        "shortSynopsis": "Santa Claus deberá recuperar el espíritu navideño y sus poderes para enfrentarse a un despiadado gánster que amenaza a toda una comunidad.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 110,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Acción",
+          "Comedia"
+        ],
+        "director": "Tommy Wirkola",
+        "webUrl": "https://www.cinecolombia.com/peliculas/violent-night-2",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/wKgTxSjVZBjtTzK1wEXkLffaWC1.jpg",
+        "tmdb": {
+          "tmdbId": 1078446,
+          "posterPath": "/wKgTxSjVZBjtTzK1wEXkLffaWC1.jpg"
+        }
+      }
+    },
+    {
+      "guid": "ba9e4541-b647-4255-aa33-7d39d2cc7625",
+      "type": "now-in-theaters",
+      "filmId": "HO00000928",
+      "createdAt": "2026-12-02T05:00:44.244Z",
+      "snapshot": {
+        "id": "HO00000928",
+        "title": "Cómo Tener un Amante y no Morir en el Intento",
+        "shortSynopsis": "Juan, electricista, electrocuta a su vecino y se une a la viuda Jessica para matar a su esposa y cobrar el seguro, pero un inspector corrupto y una venganza los acechan.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 90,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Comedia"
+        ],
+        "director": "Ángel Ayllón",
+        "webUrl": "https://www.cinecolombia.com/peliculas/como-tener-un-amante-y-no-morir-en-el-intento",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000006"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
+    },
+    {
+      "guid": "ad721a23-66e0-476d-a99a-ac8d79552182",
+      "type": "now-in-theaters",
+      "filmId": "HO00000949",
+      "createdAt": "2026-12-02T05:00:44.244Z",
+      "snapshot": {
+        "id": "HO00000949",
+        "title": "¡Behemoth! Una vida. En piezas.",
+        "shortSynopsis": "Tras 20 años recorriendo el mundo, el violonchelista Alex Serian (Pedro Pascal) vuelve a Los Ángeles, donde la música, eje de su vida, lo lleva a una aventura única.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 124,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Drama",
+          "Música"
+        ],
+        "director": "Tony Gilroy",
+        "webUrl": "https://www.cinecolombia.com/peliculas/behemoth",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/51kfJbUK3Hf7Wk7KFRceiHNgU09.jpg",
+        "tmdb": {
+          "tmdbId": 1452168,
+          "posterPath": "/51kfJbUK3Hf7Wk7KFRceiHNgU09.jpg"
+        }
+      }
+    },
+    {
+      "guid": "5b83d144-6249-4c4f-bef4-102b435957aa",
+      "type": "now-in-theaters",
+      "filmId": "HO00000951",
+      "createdAt": "2026-12-02T05:00:44.244Z",
+      "snapshot": {
+        "id": "HO00000951",
+        "title": "Cuento Diabólico",
+        "shortSynopsis": "Un grupo de amigos se reúne en una cabaña remota, sin saber que en el bosque asesinos dementes recrean cuentos de hadas retorcidos. No todos tendrán un final feliz.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 119,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Drama",
+          "Suspenso",
+          "Terror"
+        ],
+        "director": "Laszlo Illes",
+        "webUrl": "https://www.cinecolombia.com/peliculas/ever-after",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
+    },
+    {
+      "guid": "52f65381-79ec-4ffe-b7f4-4e8b92040dd4",
+      "type": "now-in-theaters",
+      "filmId": "HO00000955",
+      "createdAt": "2026-12-02T05:00:44.244Z",
+      "snapshot": {
+        "id": "HO00000955",
+        "title": "Josephine",
+        "shortSynopsis": "Josephine, de ocho años, presencia por accidente un hecho que cambia su vida. El miedo invade su día a día y sus padres buscan protegerla de las consecuencias.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 121,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Crimen",
+          "Drama",
+          "Suspenso"
+        ],
+        "director": "Beth de Araújo",
+        "webUrl": "https://www.cinecolombia.com/peliculas/josephine",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/gF32JEJZE3XURwumCSjUTjbZG1l.jpg",
+        "tmdb": {
+          "tmdbId": 1299329,
+          "posterPath": "/gF32JEJZE3XURwumCSjUTjbZG1l.jpg"
+        }
+      }
+    },
+    {
+      "guid": "44c5fabc-d723-412f-b9cd-4a38f6915245",
+      "type": "now-in-theaters",
+      "filmId": "HO00000956",
+      "createdAt": "2026-12-02T05:00:44.244Z",
+      "snapshot": {
+        "id": "HO00000956",
+        "title": "La Psicópata",
+        "shortSynopsis": "En 1858, la institutriz psicópata Winifred Notty llega a Casa Ensor a educar a los niños. Cuando el personal desaparece, los dueños sospechan de sus motivos. ",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 102,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Suspenso",
+          "Terror"
+        ],
+        "director": "Zachary Wigon",
+        "webUrl": "https://www.cinecolombia.com/peliculas/victorian-psycho",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
+        "tmdb": {
+          "tmdbId": 1379486,
+          "posterPath": "/2r09thBfqsWkoyGVtrxc00uYpSy.jpg"
+        }
+      }
+    },
+    {
+      "guid": "574cbe60-9711-40a3-aa18-039babc861c2",
+      "type": "now-in-theaters",
+      "filmId": "HO00000959",
+      "createdAt": "2026-12-02T05:00:44.244Z",
+      "snapshot": {
+        "id": "HO00000959",
+        "title": "Pícaros: La vida o el dinero",
+        "shortSynopsis": "Una maleta con dinero pasa de mano en mano y destruye la vida de quien la toca, salvo la de El Mago, que se ríe del valor del dinero. Una comedia coral sobre la codicia.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 110,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Comedia",
+          "Suspenso"
+        ],
+        "director": "Diego Rendón",
+        "webUrl": "https://www.cinecolombia.com/peliculas/picaros-la-vida-o-el-dinero",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000006"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
+    },
+    {
+      "guid": "ed860418-76e1-4980-b2c4-2adbc6231e23",
+      "type": "now-in-theaters",
+      "filmId": "HO00000964",
+      "createdAt": "2026-12-02T05:00:44.244Z",
+      "snapshot": {
+        "id": "HO00000964",
+        "title": "Atrapados en Mar Abierto",
+        "shortSynopsis": "De buceo en México, unos amigos hallan droga de un cártel y, obligados a recuperarla en el mar, luchan por sobrevivir a tiburones, criminales y falta de oxígeno.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 96,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Acción",
+          "Suspenso"
+        ],
+        "director": "Jesse V. Johnson",
+        "webUrl": "https://www.cinecolombia.com/peliculas/above-and-below",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
     }
   ]
 }

@@ -222,7 +222,7 @@
       "id": "HO00000710",
       "title": "Rally",
       "shortSynopsis": "¡La carrera más emocionante del mundo está por comenzar! Reodor, Solan y Ludvig se embarcan en una increíble aventura desde París hasta las Pirámides de Egipto",
-      "releaseDate": "2026-12-03",
+      "releaseDate": "2027-01-28",
       "runtimeInMinutes": 82,
       "censorRating": "Todos",
       "genres": [
@@ -484,13 +484,20 @@
       "director": "Tommy Wirkola",
       "webUrl": "https://www.cinecolombia.com/peliculas/violent-night-2",
       "categories": [
-        "ComingSoon"
+        "AdvanceBooking",
+        "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "ComingSoon"
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000007",
+            "0000000008"
           ]
         }
       ],
@@ -1322,13 +1329,19 @@
       "director": "Ángel Ayllón",
       "webUrl": "https://www.cinecolombia.com/peliculas/como-tener-un-amante-y-no-morir-en-el-intento",
       "categories": [
-        "ComingSoon"
+        "AdvanceBooking",
+        "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "ComingSoon"
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000006"
           ]
         }
       ],
@@ -1630,6 +1643,41 @@
       "posterUrl": null
     },
     {
+      "id": "HO00000945",
+      "title": "Shaun, el cordero: El monstruo de Mossy Bottom",
+      "shortSynopsis": "En Halloween, Shaun se vuelve científico loco tras destruirse el huerto de calabazas y sus experimentos se descontrolan. Sin el Granjero, deberá salvar la granja.",
+      "releaseDate": "2026-11-19",
+      "runtimeInMinutes": 80,
+      "censorRating": "Todos",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "director": "Steve Cox",
+      "webUrl": "https://www.cinecolombia.com/peliculas/shaun-the-sheep-the-beast-of-mossy-bottom",
+      "categories": [
+        "NowShowing"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000007"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
+      "tmdb": {
+        "tmdbId": 1477104,
+        "posterPath": "/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg"
+      }
+    },
+    {
       "id": "HO00000948",
       "title": "Tafiti y sus Amigos",
       "shortSynopsis": "Tafiti, joven suricata, parte sola en busca de una flor mítica del desierto para salvar a su abuelo, mordido por una serpiente tras la visita del cerdo salvaje Bristles.",
@@ -1668,13 +1716,20 @@
       "director": "Tony Gilroy",
       "webUrl": "https://www.cinecolombia.com/peliculas/behemoth",
       "categories": [
-        "ComingSoon"
+        "AdvanceBooking",
+        "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "ComingSoon"
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000007",
+            "0000000008"
           ]
         }
       ],
@@ -1735,13 +1790,19 @@
       "director": "Laszlo Illes",
       "webUrl": "https://www.cinecolombia.com/peliculas/ever-after",
       "categories": [
-        "ComingSoon"
+        "AdvanceBooking",
+        "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "ComingSoon"
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000007"
           ]
         }
       ],
@@ -1854,13 +1915,19 @@
       "director": "Beth de Araújo",
       "webUrl": "https://www.cinecolombia.com/peliculas/josephine",
       "categories": [
-        "ComingSoon"
+        "AdvanceBooking",
+        "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "ComingSoon"
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000008"
           ]
         }
       ],
@@ -1884,13 +1951,20 @@
       "director": "Zachary Wigon",
       "webUrl": "https://www.cinecolombia.com/peliculas/victorian-psycho",
       "categories": [
-        "ComingSoon"
+        "AdvanceBooking",
+        "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "ComingSoon"
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000007",
+            "0000000008"
           ]
         }
       ],
@@ -1974,13 +2048,19 @@
       "director": "Diego Rendón",
       "webUrl": "https://www.cinecolombia.com/peliculas/picaros-la-vida-o-el-dinero",
       "categories": [
-        "ComingSoon"
+        "AdvanceBooking",
+        "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "ComingSoon"
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000006"
           ]
         }
       ],
@@ -2091,13 +2171,20 @@
       "director": "Jesse V. Johnson",
       "webUrl": "https://www.cinecolombia.com/peliculas/above-and-below",
       "categories": [
-        "ComingSoon"
+        "AdvanceBooking",
+        "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "ComingSoon"
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000007",
+            "0000000008"
           ]
         }
       ],
@@ -3539,7 +3626,9 @@
       "posterPath": "/krxWJGdrys4wsGxd4UNSEWNjcQK.jpg"
     }
   },
-  "missingRuns": {},
+  "missingRuns": {
+    "HO00000901": 1
+  },
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-01T23:00:43.756Z"
+  "lastRun": "2026-12-02T05:00:44.247Z"
 }

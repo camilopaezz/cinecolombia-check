@@ -153,42 +153,6 @@
       }
     },
     {
-      "id": "HO00000698",
-      "title": "El Corazón de la Bestia",
-      "shortSynopsis": "Tras un terrible accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate, Odín, quedan varados en lo profundo de la naturaleza salvaje",
-      "releaseDate": "2026-09-24",
-      "runtimeInMinutes": 101,
-      "censorRating": "+12 Años",
-      "genres": [
-        "Aventura",
-        "Drama",
-        "Suspenso"
-      ],
-      "director": "David Ayer",
-      "webUrl": "https://www.cinecolombia.com/peliculas/heart-of-the-beast",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000007",
-            "0000000008"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/1ApfSA8JTqeha3GTFEY8syV4auq.jpg",
-      "tmdb": {
-        "tmdbId": 1263337,
-        "posterPath": "/1ApfSA8JTqeha3GTFEY8syV4auq.jpg"
-      }
-    },
-    {
       "id": "HO00000704",
       "title": "Angry Birds 3",
       "shortSynopsis": "Esta temporada navideña, un pájaro enojado se enfrentará a su mayor desafío hasta el momento: sobrevivir a la paternidad… ¡mientras salva al mundo!",
@@ -438,40 +402,6 @@
       }
     },
     {
-      "id": "HO00000740",
-      "title": "Calle Málaga",
-      "shortSynopsis": "Una mujer mayor lucha por conservar su hogar y, en medio del cambio, descubre nuevas ilusiones y una segunda oportunidad para el amor.",
-      "releaseDate": "2026-10-15",
-      "runtimeInMinutes": 116,
-      "censorRating": "+12 Años",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "director": "Maryam Touzani",
-      "webUrl": "https://www.cinecolombia.com/peliculas/calle-malaga",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000006"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/fWagBXNDk44UaupYtwQOAvDwGiT.jpg",
-      "tmdb": {
-        "tmdbId": 1399462,
-        "posterPath": "/fWagBXNDk44UaupYtwQOAvDwGiT.jpg"
-      }
-    },
-    {
       "id": "HO00000743",
       "title": "Noche Sin Paz 2",
       "shortSynopsis": "Santa Claus deberá recuperar el espíritu navideño y sus poderes para enfrentarse a un despiadado gánster que amenaza a toda una comunidad.",
@@ -485,14 +415,12 @@
       "director": "Tommy Wirkola",
       "webUrl": "https://www.cinecolombia.com/peliculas/violent-night-2",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -959,41 +887,6 @@
       "posterUrl": null
     },
     {
-      "id": "HO00000824",
-      "title": "La Caja del Demonio",
-      "shortSynopsis": "Una mujer lo arriesga todo para proteger a su misterioso primo de una fuerza sobrenatural mortal que lo persigue.\n",
-      "releaseDate": "2026-11-26",
-      "runtimeInMinutes": 105,
-      "censorRating": "+15 Años",
-      "genres": [
-        "Drama",
-        "Suspenso"
-      ],
-      "director": "Daniel Stamm",
-      "webUrl": "https://www.cinecolombia.com/peliculas/lockbox",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000007",
-            "0000000008"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/6feyDUp0QyOqukf2Hf9yXGLurD9.jpg",
-      "tmdb": {
-        "tmdbId": 1500890,
-        "posterPath": "/6feyDUp0QyOqukf2Hf9yXGLurD9.jpg"
-      }
-    },
-    {
       "id": "HO00000878",
       "title": "Avengers: Doomsday",
       "shortSynopsis": "En 'Avengers: Doomsday', héroes de tres universos distintos chocan en un curso mortal y enfrentan una amenaza existencial sin precedentes.\n",
@@ -1329,14 +1222,12 @@
       "director": "Ángel Ayllón",
       "webUrl": "https://www.cinecolombia.com/peliculas/como-tener-un-amante-y-no-morir-en-el-intento",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -1684,14 +1575,12 @@
       "director": "Tony Gilroy",
       "webUrl": "https://www.cinecolombia.com/peliculas/behemoth",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -1757,14 +1646,12 @@
       "director": "Laszlo Illes",
       "webUrl": "https://www.cinecolombia.com/peliculas/ever-after",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -1882,14 +1769,12 @@
       "director": "Beth de Araújo",
       "webUrl": "https://www.cinecolombia.com/peliculas/josephine",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -1918,14 +1803,12 @@
       "director": "Zachary Wigon",
       "webUrl": "https://www.cinecolombia.com/peliculas/victorian-psycho",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -1939,39 +1822,6 @@
       "tmdb": {
         "tmdbId": 1379486,
         "posterPath": "/2r09thBfqsWkoyGVtrxc00uYpSy.jpg"
-      }
-    },
-    {
-      "id": "HO00000957",
-      "title": "El Bulo",
-      "shortSynopsis": "La noche en que una pareja decide separarse, la ciudad estalla. Obligados a seguir juntos, descubren secretos más peligrosos que las calles. Del director de Medusa.",
-      "releaseDate": "2026-11-26",
-      "runtimeInMinutes": 89,
-      "censorRating": "+12 Años",
-      "genres": [
-        "Suspenso"
-      ],
-      "director": "Felipe Cano",
-      "webUrl": "https://www.cinecolombia.com/peliculas/el-bulo",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000006"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/ciIms1NcRFiCjWwJ43u6ZhcXzcW.jpg",
-      "tmdb": {
-        "tmdbId": 1444640,
-        "posterPath": "/ciIms1NcRFiCjWwJ43u6ZhcXzcW.jpg"
       }
     },
     {
@@ -2018,37 +1868,6 @@
       ],
       "director": "Diego Rendón",
       "webUrl": "https://www.cinecolombia.com/peliculas/picaros-la-vida-o-el-dinero",
-      "categories": [
-        "AdvanceBooking",
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "AdvanceBooking",
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000006"
-          ]
-        }
-      ],
-      "posterUrl": null
-    },
-    {
-      "id": "HO00000961",
-      "title": "Cómo limpiar una casa en 10 pasos fáciles",
-      "shortSynopsis": "En 1998, Beatriz dejó Colombia y a sus hijos para limpiar casas en EE. UU. Décadas después, su hija cineasta le pregunta qué quiso ser, y ella pasa al centro.",
-      "releaseDate": "2026-11-26",
-      "runtimeInMinutes": 80,
-      "censorRating": "+7 Años",
-      "genres": [
-        "Documental"
-      ],
-      "director": "Carolina Gonzalez Valencia",
-      "webUrl": "https://www.cinecolombia.com/peliculas/como-limpiar-una-casa-en-10-pasos-faciles",
       "categories": [
         "NowShowing"
       ],
@@ -2142,14 +1961,12 @@
       "director": "Jesse V. Johnson",
       "webUrl": "https://www.cinecolombia.com/peliculas/above-and-below",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -2207,14 +2024,12 @@
       "director": "Denis Villeneuve",
       "webUrl": "https://www.cinecolombia.com/peliculas/dune-part-one",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -2244,14 +2059,12 @@
       "director": "Denis Villeneuve",
       "webUrl": "https://www.cinecolombia.com/peliculas/dune-part-two",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -2280,14 +2093,12 @@
       "director": "Destin Daniel Cretton",
       "webUrl": "https://www.cinecolombia.com/peliculas/spider-man-brand-new-new-day",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -3626,13 +3437,41 @@
       "posterPath": "/ciIms1NcRFiCjWwJ43u6ZhcXzcW.jpg"
     }
   },
-  "missingRuns": {
-    "HO00000698": 1,
-    "HO00000740": 1,
-    "HO00000824": 1,
-    "HO00000957": 1,
-    "HO00000961": 1
+  "missingRuns": {},
+  "pendingCategoryLosses": {
+    "HO00000743": {
+      "AdvanceBooking": 1
+    },
+    "HO00000928": {
+      "AdvanceBooking": 1
+    },
+    "HO00000949": {
+      "AdvanceBooking": 1
+    },
+    "HO00000951": {
+      "AdvanceBooking": 1
+    },
+    "HO00000955": {
+      "AdvanceBooking": 1
+    },
+    "HO00000956": {
+      "AdvanceBooking": 1
+    },
+    "HO00000959": {
+      "AdvanceBooking": 1
+    },
+    "HO00000964": {
+      "AdvanceBooking": 1
+    },
+    "HO00000966": {
+      "AdvanceBooking": 1
+    },
+    "HO00000967": {
+      "AdvanceBooking": 1
+    },
+    "HO00000968": {
+      "AdvanceBooking": 1
+    }
   },
-  "pendingCategoryLosses": {},
-  "lastRun": "2026-12-03T05:00:48.050Z"
+  "lastRun": "2026-12-03T11:00:47.265Z"
 }

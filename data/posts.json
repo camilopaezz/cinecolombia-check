@@ -29185,6 +29185,203 @@
           "posterPath": "/tmcgngRJvI8D1Y18ls7yv2XY8dP.jpg"
         }
       }
+    },
+    {
+      "guid": "931471a0-8d37-4d13-bf3c-f9520bf17a55",
+      "type": "removed",
+      "filmId": "HO00000698",
+      "createdAt": "2026-12-03T11:00:47.263Z",
+      "snapshot": {
+        "id": "HO00000698",
+        "title": "El Corazón de la Bestia",
+        "shortSynopsis": "Tras un terrible accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate, Odín, quedan varados en lo profundo de la naturaleza salvaje",
+        "releaseDate": "2026-09-24",
+        "runtimeInMinutes": 101,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Aventura",
+          "Drama",
+          "Suspenso"
+        ],
+        "director": "David Ayer",
+        "webUrl": "https://www.cinecolombia.com/peliculas/heart-of-the-beast",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/1ApfSA8JTqeha3GTFEY8syV4auq.jpg",
+        "tmdb": {
+          "tmdbId": 1263337,
+          "posterPath": "/1ApfSA8JTqeha3GTFEY8syV4auq.jpg"
+        }
+      }
+    },
+    {
+      "guid": "95e5158a-4496-44be-b849-76417defc8e8",
+      "type": "removed",
+      "filmId": "HO00000740",
+      "createdAt": "2026-12-03T11:00:47.263Z",
+      "snapshot": {
+        "id": "HO00000740",
+        "title": "Calle Málaga",
+        "shortSynopsis": "Una mujer mayor lucha por conservar su hogar y, en medio del cambio, descubre nuevas ilusiones y una segunda oportunidad para el amor.",
+        "releaseDate": "2026-10-15",
+        "runtimeInMinutes": 116,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Comedia",
+          "Drama"
+        ],
+        "director": "Maryam Touzani",
+        "webUrl": "https://www.cinecolombia.com/peliculas/calle-malaga",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000006"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/fWagBXNDk44UaupYtwQOAvDwGiT.jpg",
+        "tmdb": {
+          "tmdbId": 1399462,
+          "posterPath": "/fWagBXNDk44UaupYtwQOAvDwGiT.jpg"
+        }
+      }
+    },
+    {
+      "guid": "f5b5eaa7-300f-40df-a7bf-451f9d6b66ce",
+      "type": "removed",
+      "filmId": "HO00000824",
+      "createdAt": "2026-12-03T11:00:47.263Z",
+      "snapshot": {
+        "id": "HO00000824",
+        "title": "La Caja del Demonio",
+        "shortSynopsis": "Una mujer lo arriesga todo para proteger a su misterioso primo de una fuerza sobrenatural mortal que lo persigue.\n",
+        "releaseDate": "2026-11-26",
+        "runtimeInMinutes": 105,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Drama",
+          "Suspenso"
+        ],
+        "director": "Daniel Stamm",
+        "webUrl": "https://www.cinecolombia.com/peliculas/lockbox",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/6feyDUp0QyOqukf2Hf9yXGLurD9.jpg",
+        "tmdb": {
+          "tmdbId": 1500890,
+          "posterPath": "/6feyDUp0QyOqukf2Hf9yXGLurD9.jpg"
+        }
+      }
+    },
+    {
+      "guid": "c854c05f-23c5-4e1f-8155-ffaa21d7b319",
+      "type": "removed",
+      "filmId": "HO00000957",
+      "createdAt": "2026-12-03T11:00:47.263Z",
+      "snapshot": {
+        "id": "HO00000957",
+        "title": "El Bulo",
+        "shortSynopsis": "La noche en que una pareja decide separarse, la ciudad estalla. Obligados a seguir juntos, descubren secretos más peligrosos que las calles. Del director de Medusa.",
+        "releaseDate": "2026-11-26",
+        "runtimeInMinutes": 89,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Suspenso"
+        ],
+        "director": "Felipe Cano",
+        "webUrl": "https://www.cinecolombia.com/peliculas/el-bulo",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000006"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/ciIms1NcRFiCjWwJ43u6ZhcXzcW.jpg",
+        "tmdb": {
+          "tmdbId": 1444640,
+          "posterPath": "/ciIms1NcRFiCjWwJ43u6ZhcXzcW.jpg"
+        }
+      }
+    },
+    {
+      "guid": "db98ad9e-c27a-4d3b-b306-0b092ccaf135",
+      "type": "removed",
+      "filmId": "HO00000961",
+      "createdAt": "2026-12-03T11:00:47.263Z",
+      "snapshot": {
+        "id": "HO00000961",
+        "title": "Cómo limpiar una casa en 10 pasos fáciles",
+        "shortSynopsis": "En 1998, Beatriz dejó Colombia y a sus hijos para limpiar casas en EE. UU. Décadas después, su hija cineasta le pregunta qué quiso ser, y ella pasa al centro.",
+        "releaseDate": "2026-11-26",
+        "runtimeInMinutes": 80,
+        "censorRating": "+7 Años",
+        "genres": [
+          "Documental"
+        ],
+        "director": "Carolina Gonzalez Valencia",
+        "webUrl": "https://www.cinecolombia.com/peliculas/como-limpiar-una-casa-en-10-pasos-faciles",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000006"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
     }
   ]
 }

@@ -7,6 +7,46 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Ya no disponible: El Corazón de la Bestia</title>
+      <link>https://www.cinecolombia.com/peliculas/heart-of-the-beast</link>
+      <guid isPermaLink="false">931471a0-8d37-4d13-bf3c-f9520bf17a55</guid>
+      <pubDate>Thu, 03 Dec 2026 11:00:47 GMT</pubDate>
+      <description>Tras un terrible accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate, Odín, quedan varados en lo profundo de la naturaleza salvaje</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/1ApfSA8JTqeha3GTFEY8syV4auq.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Ya no disponible: Calle Málaga</title>
+      <link>https://www.cinecolombia.com/peliculas/calle-malaga</link>
+      <guid isPermaLink="false">95e5158a-4496-44be-b849-76417defc8e8</guid>
+      <pubDate>Thu, 03 Dec 2026 11:00:47 GMT</pubDate>
+      <description>Una mujer mayor lucha por conservar su hogar y, en medio del cambio, descubre nuevas ilusiones y una segunda oportunidad para el amor.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/fWagBXNDk44UaupYtwQOAvDwGiT.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Ya no disponible: La Caja del Demonio</title>
+      <link>https://www.cinecolombia.com/peliculas/lockbox</link>
+      <guid isPermaLink="false">f5b5eaa7-300f-40df-a7bf-451f9d6b66ce</guid>
+      <pubDate>Thu, 03 Dec 2026 11:00:47 GMT</pubDate>
+      <description>Una mujer lo arriesga todo para proteger a su misterioso primo de una fuerza sobrenatural mortal que lo persigue.
+</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/6feyDUp0QyOqukf2Hf9yXGLurD9.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Ya no disponible: El Bulo</title>
+      <link>https://www.cinecolombia.com/peliculas/el-bulo</link>
+      <guid isPermaLink="false">c854c05f-23c5-4e1f-8155-ffaa21d7b319</guid>
+      <pubDate>Thu, 03 Dec 2026 11:00:47 GMT</pubDate>
+      <description>La noche en que una pareja decide separarse, la ciudad estalla. Obligados a seguir juntos, descubren secretos más peligrosos que las calles. Del director de Medusa.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/ciIms1NcRFiCjWwJ43u6ZhcXzcW.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Ya no disponible: Cómo limpiar una casa en 10 pasos fáciles</title>
+      <link>https://www.cinecolombia.com/peliculas/como-limpiar-una-casa-en-10-pasos-faciles</link>
+      <guid isPermaLink="false">db98ad9e-c27a-4d3b-b306-0b092ccaf135</guid>
+      <pubDate>Thu, 03 Dec 2026 11:00:47 GMT</pubDate>
+      <description>En 1998, Beatriz dejó Colombia y a sus hijos para limpiar casas en EE. UU. Décadas después, su hija cineasta le pregunta qué quiso ser, y ella pasa al centro.</description>
+    </item>
+    <item>
       <title>Pronto: La Escapadita de Mamá</title>
       <link>https://www.cinecolombia.com/peliculas/la-escapadita-de-mama</link>
       <guid isPermaLink="false">65cac8d2-bb5d-4c30-8fd4-dff38c393cfc</guid>
@@ -746,45 +786,6 @@
       <guid isPermaLink="false">fc949c58-91bc-49b8-84de-7779f163b305</guid>
       <pubDate>Sun, 15 Nov 2026 05:00:51 GMT</pubDate>
       <description>Hollywood, 1977: Cliff Booth (Brad Pitt) resuelve problemas de estrellas en Las nuevas desventuras de Cliff Booth, de David Fincher. Estreno el 26 de noviembre en IMAX.</description>
-    </item>
-    <item>
-      <title>En cartelera: A Cualquier Precio</title>
-      <link>https://www.cinecolombia.com/peliculas/by-any-means</link>
-      <guid isPermaLink="false">2a16e55b-3bd6-4f3a-a555-20fba82d72a6</guid>
-      <pubDate>Fri, 13 Nov 2026 23:00:47 GMT</pubDate>
-      <description>Un conocido asesino de la mafia y un joven agente afroamericano del FBI se unen para investigar asesinatos de líderes de derechos civiles en Misisipi, 1966.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/q0uTeO1wUGcAuJYdplTbnrz5bEq.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Pronto: Las Nuevas Desventuras De Cliff Both</title>
-      <link>https://www.cinecolombia.com/peliculas/the-further-mis-adventures-of-cliff-booth</link>
-      <guid isPermaLink="false">5778eb5e-fc2e-40bc-8150-3d92747f1a89</guid>
-      <pubDate>Fri, 13 Nov 2026 23:00:47 GMT</pubDate>
-      <description>Hollywood, 1977: Cliff Booth (Brad Pitt) resuelve problemas de estrellas en Las nuevas desventuras de Cliff Booth, de David Fincher. Estreno el 26 de noviembre en IMAX.</description>
-    </item>
-    <item>
-      <title>Ya no disponible: Avengers Endgame Bonus</title>
-      <link>https://www.cinecolombia.com/peliculas/avengers-endgame-encore</link>
-      <guid isPermaLink="false">837bb6ff-ddde-4cbe-8d4b-45c27eecb716</guid>
-      <pubDate>Thu, 12 Nov 2026 23:00:50 GMT</pubDate>
-      <description>Los Avengers enfrentan a Thanos en el final de la Saga del Infinito. Tras perder a la mitad del universo, se unen para restaurar el orden y traerlos de vuelta.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/br6krBFpaYmCSglLBWRuhui7tPc.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Shrek</title>
-      <link>https://www.cinecolombia.com/peliculas/shrek</link>
-      <guid isPermaLink="false">3514fa36-3de2-4802-b0e6-2cdde729d506</guid>
-      <pubDate>Thu, 12 Nov 2026 17:00:49 GMT</pubDate>
-      <description>RE-ESTRENO - Un caballero malvado exilia a criaturas de cuento de hadas al pantano de un ogro, que pacta llevarle una princesa como novia para recuperar su territorio.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/jTQONM7jt1yv2lL972TtmWO0UIZ.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: Street Fighter</title>
-      <link>https://www.cinecolombia.com/peliculas/street-fighter</link>
-      <guid isPermaLink="false">dab4f586-3960-49a0-9c8b-903f479bd406</guid>
-      <pubDate>Thu, 12 Nov 2026 11:00:47 GMT</pubDate>
-      <description>En 1993, Ryu (Andrew Koji) y Ken Masters (Noah Centineo) son reclutados por Chun-Li para el Torneo Mundial de Guerreros, en medio de una conspiración mortal.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/rOH0hMRFJZCMzf6zTUldrbjAmSO.jpg" medium="image" />
     </item>
   </channel>
 </rss>

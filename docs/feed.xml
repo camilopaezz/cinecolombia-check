@@ -7,6 +7,21 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pronto: La Escapadita de Mamá</title>
+      <link>https://www.cinecolombia.com/peliculas/la-escapadita-de-mama</link>
+      <guid isPermaLink="false">65cac8d2-bb5d-4c30-8fd4-dff38c393cfc</guid>
+      <pubDate>Thu, 03 Dec 2026 05:00:48 GMT</pubDate>
+      <description>Luisa prepara un falso viaje de negocios para su amiga Lucha, pero llegan el esposo y los hijos de ella a celebrarle los 50. Comedia de situaciones disparatadas.</description>
+    </item>
+    <item>
+      <title>Ya no disponible: Babystar</title>
+      <link>https://www.cinecolombia.com/peliculas/babystar</link>
+      <guid isPermaLink="false">e445464a-cd4a-492f-a7ba-7aada3de02ad</guid>
+      <pubDate>Thu, 03 Dec 2026 05:00:48 GMT</pubDate>
+      <description>Luca, adolescente criada ante las cámaras de una familia de vloggers, descubre que fue estrella y víctima del negocio familiar y busca su identidad y libertad.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/tmcgngRJvI8D1Y18ls7yv2XY8dP.jpg" medium="image" />
+    </item>
+    <item>
       <title>En cartelera: Clave de Amor</title>
       <link>https://www.cinecolombia.com/peliculas/clave-de-amor</link>
       <guid isPermaLink="false">3ef3992f-1644-4186-93e8-4e79b40251f0</guid>
@@ -770,22 +785,6 @@
       <pubDate>Thu, 12 Nov 2026 11:00:47 GMT</pubDate>
       <description>En 1993, Ryu (Andrew Koji) y Ken Masters (Noah Centineo) son reclutados por Chun-Li para el Torneo Mundial de Guerreros, en medio de una conspiración mortal.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/rOH0hMRFJZCMzf6zTUldrbjAmSO.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: Los Juegos del Hambre: Sinsajo Part 2</title>
-      <link>https://www.cinecolombia.com/peliculas/the-hunger-games-mockingjay-part-2</link>
-      <guid isPermaLink="false">a866d13f-1dee-4c1d-a8cd-ee1b0d699c59</guid>
-      <pubDate>Thu, 12 Nov 2026 11:00:47 GMT</pubDate>
-      <description>RE-ESTRENO - En la última entrega, Katniss Everdeen (Jennifer Lawrence) lidera la rebelión y emprende una peligrosa misión para enfrentar a Snow y liberar Panem.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/3qQPBc7JVGXJGo0Av5jrqndcdTm.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: Entrega Al Límite</title>
-      <link>https://www.cinecolombia.com/peliculas/runner</link>
-      <guid isPermaLink="false">ae1ae8be-cd5e-40f1-8936-aff95d3c3412</guid>
-      <pubDate>Thu, 12 Nov 2026 11:00:47 GMT</pubDate>
-      <description>Un mensajero de élite tiene tres horas para transportar un órgano y salvar a una niña. La misión se torna mortal cuando un líder criminal quiere apoderarse de él.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/aBzKyfruwaUgU2qYYtMO7vC1Pv2.jpg" medium="image" />
     </item>
   </channel>
 </rss>

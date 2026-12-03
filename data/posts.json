@@ -29115,6 +29115,76 @@
         ],
         "posterUrl": null
       }
+    },
+    {
+      "guid": "65cac8d2-bb5d-4c30-8fd4-dff38c393cfc",
+      "type": "added",
+      "filmId": "HO00000973",
+      "createdAt": "2026-12-03T05:00:48.048Z",
+      "snapshot": {
+        "id": "HO00000973",
+        "title": "La Escapadita de Mamá",
+        "shortSynopsis": "Luisa prepara un falso viaje de negocios para su amiga Lucha, pero llegan el esposo y los hijos de ella a celebrarle los 50. Comedia de situaciones disparatadas.",
+        "releaseDate": "2027-01-07",
+        "runtimeInMinutes": 82,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Comedia"
+        ],
+        "director": "Juan Carlos Villamizar",
+        "webUrl": "https://www.cinecolombia.com/peliculas/la-escapadita-de-mama",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
+    },
+    {
+      "guid": "e445464a-cd4a-492f-a7ba-7aada3de02ad",
+      "type": "removed",
+      "filmId": "HO00000939",
+      "createdAt": "2026-12-03T05:00:48.048Z",
+      "snapshot": {
+        "id": "HO00000939",
+        "title": "Babystar",
+        "shortSynopsis": "Luca, adolescente criada ante las cámaras de una familia de vloggers, descubre que fue estrella y víctima del negocio familiar y busca su identidad y libertad.",
+        "releaseDate": "2026-11-12",
+        "runtimeInMinutes": 98,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Drama"
+        ],
+        "director": "Joscha Bongard",
+        "webUrl": "https://www.cinecolombia.com/peliculas/babystar",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/tmcgngRJvI8D1Y18ls7yv2XY8dP.jpg",
+        "tmdb": {
+          "tmdbId": 1356474,
+          "posterPath": "/tmcgngRJvI8D1Y18ls7yv2XY8dP.jpg"
+        }
+      }
     }
   ]
 }

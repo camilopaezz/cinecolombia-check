@@ -141,8 +141,7 @@
           ],
           "showtimeAttributeIds": [
             "0000000004",
-            "0000000007",
-            "0000000008"
+            "0000000007"
           ]
         }
       ],
@@ -1315,7 +1314,7 @@
         "Aventura",
         "Comedia"
       ],
-      "director": "Fawn Veerasunthorn",
+      "director": "Jason Hand",
       "webUrl": "https://www.cinecolombia.com/peliculas/hexed",
       "categories": [
         "NowShowing"
@@ -1426,7 +1425,6 @@
           ],
           "showtimeAttributeIds": [
             "0000000004",
-            "0000000007",
             "0000000008"
           ]
         }
@@ -3438,40 +3436,6 @@
     }
   },
   "missingRuns": {},
-  "pendingCategoryLosses": {
-    "HO00000743": {
-      "AdvanceBooking": 1
-    },
-    "HO00000928": {
-      "AdvanceBooking": 1
-    },
-    "HO00000949": {
-      "AdvanceBooking": 1
-    },
-    "HO00000951": {
-      "AdvanceBooking": 1
-    },
-    "HO00000955": {
-      "AdvanceBooking": 1
-    },
-    "HO00000956": {
-      "AdvanceBooking": 1
-    },
-    "HO00000959": {
-      "AdvanceBooking": 1
-    },
-    "HO00000964": {
-      "AdvanceBooking": 1
-    },
-    "HO00000966": {
-      "AdvanceBooking": 1
-    },
-    "HO00000967": {
-      "AdvanceBooking": 1
-    },
-    "HO00000968": {
-      "AdvanceBooking": 1
-    }
-  },
-  "lastRun": "2026-12-03T11:00:47.265Z"
+  "pendingCategoryLosses": {},
+  "lastRun": "2026-12-03T17:00:46.697Z"
 }

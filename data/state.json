@@ -2251,6 +2251,158 @@
         }
       ],
       "posterUrl": null
+    },
+    {
+      "id": "HO00000975",
+      "title": "El Caso de Thomas Crown",
+      "shortSynopsis": "Tras un robo de alto riesgo, la verdadera amenaza acecha a plena vista: una figura ignorada, de la que nadie sospecha, pero que posee todo el poder. Estilo y emoción.",
+      "releaseDate": "2027-03-04",
+      "runtimeInMinutes": 90,
+      "censorRating": "Pendiente",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Romance"
+      ],
+      "director": "Michael B. Jordan",
+      "webUrl": "https://www.cinecolombia.com/peliculas/the-thomas-crown-affair",
+      "categories": [
+        "ComingSoon"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "ComingSoon"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
+      "tmdb": {
+        "tmdbId": 615121,
+        "posterPath": "/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg"
+      }
+    },
+    {
+      "id": "HO00000976",
+      "title": "Maestros del Crimen",
+      "shortSynopsis": "Un misterioso joven de una editorial de Nueva York viaja a Suiza para convencer a la escritora Patricia Highsmith de que escriba una última entrega de la saga de Ripley.",
+      "releaseDate": "2027-01-01",
+      "runtimeInMinutes": 106,
+      "censorRating": "Pendiente",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "director": "Anton Corbijn",
+      "webUrl": "https://www.cinecolombia.com/peliculas/a-talent-for-murder",
+      "categories": [
+        "ComingSoon"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "ComingSoon"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/zklp1je35Gtzn8GZ1QPuQVggaeJ.jpg",
+      "tmdb": {
+        "tmdbId": 1084409,
+        "posterPath": "/zklp1je35Gtzn8GZ1QPuQVggaeJ.jpg"
+      }
+    },
+    {
+      "id": "HO00000977",
+      "title": "Tigre de Papel",
+      "shortSynopsis": "Dos hermanos persiguen el sueño americano, pero quedan envueltos en una trama de la mafia rusa que aterroriza a su familia y pone a prueba su vínculo ante la traición.",
+      "releaseDate": "2027-01-21",
+      "runtimeInMinutes": 114,
+      "censorRating": "Pendiente",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspenso"
+      ],
+      "director": "James Gray",
+      "webUrl": "https://www.cinecolombia.com/peliculas/paper-tiger",
+      "categories": [
+        "ComingSoon"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "ComingSoon"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "tmdb": {
+        "tmdbId": 1381273,
+        "posterPath": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
+      }
+    },
+    {
+      "id": "HO00000978",
+      "title": "Fjord",
+      "shortSynopsis": "Una familia rumana, recién instalada en Noruega, es investigada por los servicios sociales y termina enfrentándose al sistema judicial del país.",
+      "releaseDate": "2027-02-11",
+      "runtimeInMinutes": 146,
+      "censorRating": "Pendiente",
+      "genres": [
+        "Drama"
+      ],
+      "director": "Cristian Mungiu",
+      "webUrl": "https://www.cinecolombia.com/peliculas/fjord",
+      "categories": [
+        "ComingSoon"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "ComingSoon"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg",
+      "tmdb": {
+        "tmdbId": 1401459,
+        "posterPath": "/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg"
+      }
+    },
+    {
+      "id": "HO00000979",
+      "title": "Realmente Amor",
+      "shortSynopsis": "En el Londres prenavideño, un primer ministro, un escritor y una vieja estrella del rock viven romances inesperados y segundas oportunidades en esta comedia coral.",
+      "releaseDate": "2026-12-10",
+      "runtimeInMinutes": 135,
+      "censorRating": "Pendiente",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "director": "Richard Curtis",
+      "webUrl": "https://www.cinecolombia.com/peliculas/love-actually",
+      "categories": [
+        "ComingSoon"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "ComingSoon"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+      "tmdb": {
+        "tmdbId": 508,
+        "posterPath": "/5WtOVkLobHRf4RADiRTkF0js7sR.jpg"
+      }
     }
   ],
   "tmdbCache": {
@@ -3433,9 +3585,29 @@
     "HO00000957": {
       "tmdbId": 1444640,
       "posterPath": "/ciIms1NcRFiCjWwJ43u6ZhcXzcW.jpg"
+    },
+    "HO00000975": {
+      "tmdbId": 615121,
+      "posterPath": "/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg"
+    },
+    "HO00000976": {
+      "tmdbId": 1084409,
+      "posterPath": "/zklp1je35Gtzn8GZ1QPuQVggaeJ.jpg"
+    },
+    "HO00000977": {
+      "tmdbId": 1381273,
+      "posterPath": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg"
+    },
+    "HO00000978": {
+      "tmdbId": 1401459,
+      "posterPath": "/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg"
+    },
+    "HO00000979": {
+      "tmdbId": 508,
+      "posterPath": "/5WtOVkLobHRf4RADiRTkF0js7sR.jpg"
     }
   },
   "missingRuns": {},
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-03T17:00:46.697Z"
+  "lastRun": "2026-12-04T05:00:48.626Z"
 }

@@ -7,6 +7,46 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pronto: El Caso de Thomas Crown</title>
+      <link>https://www.cinecolombia.com/peliculas/the-thomas-crown-affair</link>
+      <guid isPermaLink="false">6c0078d4-54e8-4118-b5cf-18235d4f17a4</guid>
+      <pubDate>Fri, 04 Dec 2026 05:00:48 GMT</pubDate>
+      <description>Tras un robo de alto riesgo, la verdadera amenaza acecha a plena vista: una figura ignorada, de la que nadie sospecha, pero que posee todo el poder. Estilo y emoción.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Pronto: Maestros del Crimen</title>
+      <link>https://www.cinecolombia.com/peliculas/a-talent-for-murder</link>
+      <guid isPermaLink="false">9bf18168-e2d5-483d-8ce5-7ca84c19f322</guid>
+      <pubDate>Fri, 04 Dec 2026 05:00:48 GMT</pubDate>
+      <description>Un misterioso joven de una editorial de Nueva York viaja a Suiza para convencer a la escritora Patricia Highsmith de que escriba una última entrega de la saga de Ripley.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/zklp1je35Gtzn8GZ1QPuQVggaeJ.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Pronto: Tigre de Papel</title>
+      <link>https://www.cinecolombia.com/peliculas/paper-tiger</link>
+      <guid isPermaLink="false">49022ed9-d24e-4061-a097-c63d2c2488e2</guid>
+      <pubDate>Fri, 04 Dec 2026 05:00:48 GMT</pubDate>
+      <description>Dos hermanos persiguen el sueño americano, pero quedan envueltos en una trama de la mafia rusa que aterroriza a su familia y pone a prueba su vínculo ante la traición.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Pronto: Fjord</title>
+      <link>https://www.cinecolombia.com/peliculas/fjord</link>
+      <guid isPermaLink="false">009d0a73-5d19-470d-b255-d57d0d29ad2d</guid>
+      <pubDate>Fri, 04 Dec 2026 05:00:48 GMT</pubDate>
+      <description>Una familia rumana, recién instalada en Noruega, es investigada por los servicios sociales y termina enfrentándose al sistema judicial del país.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Pronto: Realmente Amor</title>
+      <link>https://www.cinecolombia.com/peliculas/love-actually</link>
+      <guid isPermaLink="false">bf3b0b79-f18e-4bf5-81d7-146e21e5af50</guid>
+      <pubDate>Fri, 04 Dec 2026 05:00:48 GMT</pubDate>
+      <description>En el Londres prenavideño, un primer ministro, un escritor y una vieja estrella del rock viven romances inesperados y segundas oportunidades en esta comedia coral.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/5WtOVkLobHRf4RADiRTkF0js7sR.jpg" medium="image" />
+    </item>
+    <item>
       <title>Ya no disponible: El Corazón de la Bestia</title>
       <link>https://www.cinecolombia.com/peliculas/heart-of-the-beast</link>
       <guid isPermaLink="false">931471a0-8d37-4d13-bf3c-f9520bf17a55</guid>
@@ -749,43 +789,6 @@
       <pubDate>Tue, 17 Nov 2026 05:00:51 GMT</pubDate>
       <description>Desesperada por no poder tener hijos, una mujer recurre a un pacto de brujería prohibido y se embaraza, pero su familia cae en una oscura y terrorífica maldición.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/wYRD4yrCXlaBjAAaY20PW0wZ551.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Pronto: Tafiti y sus Amigos</title>
-      <link>https://www.cinecolombia.com/peliculas/tafiti-across-the-desert</link>
-      <guid isPermaLink="false">a498d6e2-cc25-42ff-971d-68da4bb695a7</guid>
-      <pubDate>Tue, 17 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Tafiti, joven suricata, parte sola en busca de una flor mítica del desierto para salvar a su abuelo, mordido por una serpiente tras la visita del cerdo salvaje Bristles.</description>
-    </item>
-    <item>
-      <title>Pronto: Shaun the Sheep: The Beast of Mossy Bottom</title>
-      <link>https://www.cinecolombia.com/peliculas/shaun-the-sheep-the-beast-of-mossy-bottom</link>
-      <guid isPermaLink="false">e6846ec5-d3de-4a69-a325-9245938d1ab6</guid>
-      <pubDate>Mon, 16 Nov 2026 17:00:50 GMT</pubDate>
-      <description>En Halloween, Shaun se vuelve científico loco tras destruirse el huerto de calabazas y sus experimentos se descontrolan. Sin el Granjero, deberá salvar la granja.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Pronto: Gringolandia No Es Como La Pintan</title>
-      <link>https://www.cinecolombia.com/peliculas/gringolandia-no-es-como-la-pintan</link>
-      <guid isPermaLink="false">f7c3d347-b096-4bd1-88e3-dc3920133e5c</guid>
-      <pubDate>Mon, 16 Nov 2026 17:00:50 GMT</pubDate>
-      <description>En una cárcel de inmigración de EE. UU., latinos a la espera de ser deportados comparten su “sueño americano”. La llegada de Aníbal, asesino mexicano, lo cambia todo.</description>
-    </item>
-    <item>
-      <title>Ya no disponible: Romeo y Julieta</title>
-      <link>https://www.cinecolombia.com/peliculas/romeo-et-juliette</link>
-      <guid isPermaLink="false">245e1f84-ae86-4022-a3c8-b063b3d2c1ae</guid>
-      <pubDate>Mon, 16 Nov 2026 05:00:48 GMT</pubDate>
-      <description>Romeo y Julieta, de Shakespeare, se vuelve ballet con coreografía de Nureyev y música de Prokófiev, en la Ópera de París: deseo, juventud y una pasión imposible</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/hZlN6wGMXxZq1Iezlak04Nh6W0V.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Las Nuevas Desventuras De Cliff Both</title>
-      <link>https://www.cinecolombia.com/peliculas/the-further-mis-adventures-of-cliff-booth</link>
-      <guid isPermaLink="false">fc949c58-91bc-49b8-84de-7779f163b305</guid>
-      <pubDate>Sun, 15 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Hollywood, 1977: Cliff Booth (Brad Pitt) resuelve problemas de estrellas en Las nuevas desventuras de Cliff Booth, de David Fincher. Estreno el 26 de noviembre en IMAX.</description>
     </item>
   </channel>
 </rss>

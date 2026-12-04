@@ -582,7 +582,7 @@
       "genres": [
         "Ópera"
       ],
-      "director": "The Metropolitan Opera",
+      "director": "Darko Tresnjak",
       "webUrl": "https://www.cinecolombia.com/peliculas/samson-et-dalila",
       "categories": [
         "AdvanceBooking",
@@ -618,7 +618,7 @@
       "genres": [
         "Ópera"
       ],
-      "director": "The Metropolitan Opera",
+      "director": "Richard Jones",
       "webUrl": "https://www.cinecolombia.com/peliculas/la-fanciulla-del-west",
       "categories": [
         "AdvanceBooking",
@@ -654,7 +654,7 @@
       "genres": [
         "Ópera"
       ],
-      "director": "The Metropolitan Opera",
+      "director": "James Robinson",
       "webUrl": "https://www.cinecolombia.com/peliculas/silent-night",
       "categories": [
         "AdvanceBooking",
@@ -690,7 +690,7 @@
       "genres": [
         "Ópera"
       ],
-      "director": "The Metropolitan Opera",
+      "director": "Laurent Pelly",
       "webUrl": "https://www.cinecolombia.com/peliculas/manon",
       "categories": [
         "AdvanceBooking",
@@ -726,7 +726,7 @@
       "genres": [
         "Ópera"
       ],
-      "director": "The Metropolitan Opera",
+      "director": "Bartlett Sher",
       "webUrl": "https://www.cinecolombia.com/peliculas/otello",
       "categories": [
         "AdvanceBooking",
@@ -762,7 +762,7 @@
       "genres": [
         "Ópera"
       ],
-      "director": "The Metropolitan Opera",
+      "director": "François Girard",
       "webUrl": "https://www.cinecolombia.com/peliculas/parsifal",
       "categories": [
         "AdvanceBooking",
@@ -1979,7 +1979,7 @@
     {
       "id": "HO00000965",
       "title": "Artificial",
-      "shortSynopsis": "El caótico drama corporativo de OpenAI cuando la junta despidió de golpe a su CEO, Sam Altman, y sacudió Silicon Valley, hasta su sorpresivo regreso días después.",
+      "shortSynopsis": "Luca Guadagnino narra la historia de OpenAI: Ilya Sutskever (Yura Borisov) y sus socios fundan la empresa y luchan por el futuro de la inteligencia artificial.",
       "releaseDate": "2027-01-21",
       "runtimeInMinutes": 99,
       "censorRating": "Pendiente",
@@ -3609,5 +3609,5 @@
   },
   "missingRuns": {},
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-04T05:00:48.626Z"
+  "lastRun": "2026-12-04T11:00:49.682Z"
 }

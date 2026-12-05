@@ -3605,11 +3605,9 @@
       "posterPath": "/5WtOVkLobHRf4RADiRTkF0js7sR.jpg"
     }
   },
-  "missingRuns": {},
-  "pendingCategoryLosses": {
-    "HO00000763": {
-      "AdvanceBooking": 1
-    }
+  "missingRuns": {
+    "HO00000784": 1
   },
-  "lastRun": "2026-12-05T11:00:43.329Z"
+  "pendingCategoryLosses": {},
+  "lastRun": "2026-12-05T17:00:44.436Z"
 }

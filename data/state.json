@@ -585,14 +585,12 @@
       "director": "Darko Tresnjak",
       "webUrl": "https://www.cinecolombia.com/peliculas/samson-et-dalila",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -3608,6 +3606,10 @@
     }
   },
   "missingRuns": {},
-  "pendingCategoryLosses": {},
-  "lastRun": "2026-12-04T23:00:43.796Z"
+  "pendingCategoryLosses": {
+    "HO00000763": {
+      "AdvanceBooking": 1
+    }
+  },
+  "lastRun": "2026-12-05T11:00:43.329Z"
 }

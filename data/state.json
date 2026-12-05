@@ -787,37 +787,6 @@
       }
     },
     {
-      "id": "HO00000784",
-      "title": "Clave de Amor",
-      "shortSynopsis": "Impulsado por el sueño de su padre, un joven campesino deja su pueblo para estudiar en el Conservatorio del Tolima, descubriendo el amor y sus raíces culturales.",
-      "releaseDate": "2026-08-20",
-      "runtimeInMinutes": 100,
-      "censorRating": "+7 Años",
-      "genres": [
-        "Drama",
-        "Música",
-        "Romance"
-      ],
-      "director": "Luis Fernando Bernal Polo",
-      "webUrl": "https://www.cinecolombia.com/peliculas/clave-de-amor",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000006"
-          ]
-        }
-      ],
-      "posterUrl": null
-    },
-    {
       "id": "HO00000787",
       "title": "Renoir & Love",
       "shortSynopsis": "Organizada por la National Gallery, Orsay y el MFA Boston, \"Renoir and Love\" explora el amor y la vida cotidiana en 40 obras del periodo dorado del artista (1860-1880).",
@@ -3606,8 +3575,8 @@
     }
   },
   "missingRuns": {
-    "HO00000784": 1
+    "HO00000763": 1
   },
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-05T17:00:44.436Z"
+  "lastRun": "2026-12-05T23:00:51.391Z"
 }

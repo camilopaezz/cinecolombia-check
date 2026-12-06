@@ -29601,6 +29601,46 @@
         ],
         "posterUrl": null
       }
+    },
+    {
+      "guid": "4e8813f8-2bc0-48c5-a5ec-2d74eaaf2571",
+      "type": "removed",
+      "filmId": "HO00000763",
+      "createdAt": "2026-12-06T05:00:47.564Z",
+      "snapshot": {
+        "id": "HO00000763",
+        "title": "Samson et Dalila",
+        "shortSynopsis": "Sansón y Dalila' de Saint-Saëns, con Aigul Akhmetshina y Clay Hilley, bajo la dirección de Sagripanti. Pasión, traición y fe en la gran ópera francesa.",
+        "releaseDate": "2026-12-05",
+        "runtimeInMinutes": 235,
+        "censorRating": "Contenido",
+        "genres": [
+          "Ópera"
+        ],
+        "director": "Darko Tresnjak",
+        "webUrl": "https://www.cinecolombia.com/peliculas/samson-et-dalila",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000008",
+              "0000000009"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/kg4bIJ65Q13UWtbyR8W0u7VQUU7.jpg",
+        "tmdb": {
+          "tmdbId": 1703624,
+          "posterPath": "/kg4bIJ65Q13UWtbyR8W0u7VQUU7.jpg"
+        }
+      }
     }
   ]
 }

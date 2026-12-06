@@ -573,40 +573,6 @@
       }
     },
     {
-      "id": "HO00000763",
-      "title": "Samson et Dalila",
-      "shortSynopsis": "Sansón y Dalila' de Saint-Saëns, con Aigul Akhmetshina y Clay Hilley, bajo la dirección de Sagripanti. Pasión, traición y fe en la gran ópera francesa.",
-      "releaseDate": "2026-12-05",
-      "runtimeInMinutes": 235,
-      "censorRating": "Contenido",
-      "genres": [
-        "Ópera"
-      ],
-      "director": "Darko Tresnjak",
-      "webUrl": "https://www.cinecolombia.com/peliculas/samson-et-dalila",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000008",
-            "0000000009"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/kg4bIJ65Q13UWtbyR8W0u7VQUU7.jpg",
-      "tmdb": {
-        "tmdbId": 1703624,
-        "posterPath": "/kg4bIJ65Q13UWtbyR8W0u7VQUU7.jpg"
-      }
-    },
-    {
       "id": "HO00000764",
       "title": "La Fanciulla del West",
       "shortSynopsis": "La Fanciulla del West' de Puccini, con Vida Miknevičiūtė y SeokJong Baek, dirigida por Richard Jones. Amor, justicia y redención en el Lejano Oeste.",
@@ -3574,9 +3540,7 @@
       "posterPath": "/5WtOVkLobHRf4RADiRTkF0js7sR.jpg"
     }
   },
-  "missingRuns": {
-    "HO00000763": 1
-  },
+  "missingRuns": {},
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-05T23:00:51.391Z"
+  "lastRun": "2026-12-06T05:00:47.567Z"
 }

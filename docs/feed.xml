@@ -7,6 +7,14 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Ya no disponible: Samson et Dalila</title>
+      <link>https://www.cinecolombia.com/peliculas/samson-et-dalila</link>
+      <guid isPermaLink="false">4e8813f8-2bc0-48c5-a5ec-2d74eaaf2571</guid>
+      <pubDate>Sun, 06 Dec 2026 05:00:47 GMT</pubDate>
+      <description>Sansón y Dalila&apos; de Saint-Saëns, con Aigul Akhmetshina y Clay Hilley, bajo la dirección de Sagripanti. Pasión, traición y fe en la gran ópera francesa.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/kg4bIJ65Q13UWtbyR8W0u7VQUU7.jpg" medium="image" />
+    </item>
+    <item>
       <title>Ya no disponible: Clave de Amor</title>
       <link>https://www.cinecolombia.com/peliculas/clave-de-amor</link>
       <guid isPermaLink="false">3b1a9971-0773-4010-9ec7-4345951d3170</guid>
@@ -781,13 +789,6 @@
       <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
       <description>En Halloween, Shaun se vuelve científico loco tras destruirse el huerto de calabazas y sus experimentos se descontrolan. Sin el Granjero, deberá salvar la granja.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Gringolandia No Es Como La Pintan</title>
-      <link>https://www.cinecolombia.com/peliculas/gringolandia-no-es-como-la-pintan</link>
-      <guid isPermaLink="false">799f0769-0e72-4439-8a6e-c1a5ae1b2530</guid>
-      <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
-      <description>En una cárcel de inmigración de EE. UU., latinos a la espera de ser deportados comparten su “sueño americano”. La llegada de Aníbal, asesino mexicano, lo cambia todo.</description>
     </item>
   </channel>
 </rss>

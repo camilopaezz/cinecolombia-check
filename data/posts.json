@@ -29641,6 +29641,79 @@
           "posterPath": "/kg4bIJ65Q13UWtbyR8W0u7VQUU7.jpg"
         }
       }
+    },
+    {
+      "guid": "c84bf35f-9e7b-4668-ad11-4c022d708a3d",
+      "type": "added",
+      "filmId": "HO00000981",
+      "createdAt": "2026-12-08T05:00:49.231Z",
+      "snapshot": {
+        "id": "HO00000981",
+        "title": "El  Angel Guardian",
+        "shortSynopsis": "Un ingeniero de sistemas de armas y ex Boina Verde protege a sus vecinos de Wyoming contra una corporación despiadada que amenaza su comunidad rural.",
+        "releaseDate": "2026-12-10",
+        "runtimeInMinutes": 90,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Acción",
+          "Drama"
+        ],
+        "director": "William Eubank",
+        "webUrl": "https://www.cinecolombia.com/peliculas/the-ghost-soldier",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
+        "tmdb": {
+          "tmdbId": 1562642,
+          "posterPath": "/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg"
+        }
+      }
+    },
+    {
+      "guid": "fe119d2f-1e09-4a8b-a9ad-d7d78fc48996",
+      "type": "added",
+      "filmId": "HO00000982",
+      "createdAt": "2026-12-08T05:00:49.231Z",
+      "snapshot": {
+        "id": "HO00000982",
+        "title": "Godzilla Minus Zero / Minus Color",
+        "shortSynopsis": "En 1949, dos años después de Godzilla Minus One, la familia Shikishima enfrenta una nueva calamidad. La versión Minus Color llega en blanco y negro, cuadro por cuadro.",
+        "releaseDate": "2026-12-10",
+        "runtimeInMinutes": 135,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Acción",
+          "Aventura",
+          "Drama"
+        ],
+        "director": "Takashi Yamazaki",
+        "webUrl": "https://www.cinecolombia.com/peliculas/godzilla-minus-zero-minus-color",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
+        "tmdb": {
+          "tmdbId": 940721,
+          "posterPath": "/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg"
+        }
+      }
     }
   ]
 }

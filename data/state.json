@@ -2336,6 +2336,67 @@
         "tmdbId": 508,
         "posterPath": "/5WtOVkLobHRf4RADiRTkF0js7sR.jpg"
       }
+    },
+    {
+      "id": "HO00000981",
+      "title": "El  Angel Guardian",
+      "shortSynopsis": "Un ingeniero de sistemas de armas y ex Boina Verde protege a sus vecinos de Wyoming contra una corporación despiadada que amenaza su comunidad rural.",
+      "releaseDate": "2026-12-10",
+      "runtimeInMinutes": 90,
+      "censorRating": "Pendiente",
+      "genres": [
+        "Acción",
+        "Drama"
+      ],
+      "director": "William Eubank",
+      "webUrl": "https://www.cinecolombia.com/peliculas/the-ghost-soldier",
+      "categories": [
+        "ComingSoon"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "ComingSoon"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
+      "tmdb": {
+        "tmdbId": 1562642,
+        "posterPath": "/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg"
+      }
+    },
+    {
+      "id": "HO00000982",
+      "title": "Godzilla Minus Zero / Minus Color",
+      "shortSynopsis": "En 1949, dos años después de Godzilla Minus One, la familia Shikishima enfrenta una nueva calamidad. La versión Minus Color llega en blanco y negro, cuadro por cuadro.",
+      "releaseDate": "2026-12-10",
+      "runtimeInMinutes": 135,
+      "censorRating": "Pendiente",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Drama"
+      ],
+      "director": "Takashi Yamazaki",
+      "webUrl": "https://www.cinecolombia.com/peliculas/godzilla-minus-zero-minus-color",
+      "categories": [
+        "ComingSoon"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "ComingSoon"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
+      "tmdb": {
+        "tmdbId": 940721,
+        "posterPath": "/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg"
+      }
     }
   ],
   "tmdbCache": {
@@ -3538,9 +3599,17 @@
     "HO00000979": {
       "tmdbId": 508,
       "posterPath": "/5WtOVkLobHRf4RADiRTkF0js7sR.jpg"
+    },
+    "HO00000981": {
+      "tmdbId": 1562642,
+      "posterPath": "/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg"
+    },
+    "HO00000982": {
+      "tmdbId": 940721,
+      "posterPath": "/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg"
     }
   },
   "missingRuns": {},
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-07T23:00:47.885Z"
+  "lastRun": "2026-12-08T05:00:49.234Z"
 }

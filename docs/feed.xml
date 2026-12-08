@@ -7,6 +7,22 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pronto: El  Angel Guardian</title>
+      <link>https://www.cinecolombia.com/peliculas/the-ghost-soldier</link>
+      <guid isPermaLink="false">c84bf35f-9e7b-4668-ad11-4c022d708a3d</guid>
+      <pubDate>Tue, 08 Dec 2026 05:00:49 GMT</pubDate>
+      <description>Un ingeniero de sistemas de armas y ex Boina Verde protege a sus vecinos de Wyoming contra una corporación despiadada que amenaza su comunidad rural.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Pronto: Godzilla Minus Zero / Minus Color</title>
+      <link>https://www.cinecolombia.com/peliculas/godzilla-minus-zero-minus-color</link>
+      <guid isPermaLink="false">fe119d2f-1e09-4a8b-a9ad-d7d78fc48996</guid>
+      <pubDate>Tue, 08 Dec 2026 05:00:49 GMT</pubDate>
+      <description>En 1949, dos años después de Godzilla Minus One, la familia Shikishima enfrenta una nueva calamidad. La versión Minus Color llega en blanco y negro, cuadro por cuadro.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg" medium="image" />
+    </item>
+    <item>
       <title>Ya no disponible: Samson et Dalila</title>
       <link>https://www.cinecolombia.com/peliculas/samson-et-dalila</link>
       <guid isPermaLink="false">4e8813f8-2bc0-48c5-a5ec-2d74eaaf2571</guid>
@@ -774,21 +790,6 @@
       <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
       <description>Un evento benéfico repleto de estrellas se convierte en un caos cuando un grupo radical se infiltra en busca de un artefacto místico ligado a una antigua profecía oculta.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/fRjUuePNJFW2BcL5bXAe5xytGr9.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Minotauro</title>
-      <link>https://www.cinecolombia.com/peliculas/minotaur</link>
-      <guid isPermaLink="false">89b82262-e67a-4a01-bd84-73ea0f73d050</guid>
-      <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
-      <description>En Rusia, 2022, Gleb ve desmoronarse su vida al descubrir la infidelidad de su esposa. Atrapado entre el poder y su mundo íntimo, se vuelve violento.</description>
-    </item>
-    <item>
-      <title>En cartelera: Shaun, el cordero: El monstruo de Mossy Bottom</title>
-      <link>https://www.cinecolombia.com/peliculas/shaun-the-sheep-the-beast-of-mossy-bottom</link>
-      <guid isPermaLink="false">c0c22089-a4d8-45f9-8943-db7a00abed1b</guid>
-      <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
-      <description>En Halloween, Shaun se vuelve científico loco tras destruirse el huerto de calabazas y sus experimentos se descontrolan. Sin el Granjero, deberá salvar la granja.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg" medium="image" />
     </item>
   </channel>
 </rss>

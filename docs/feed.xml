@@ -7,6 +7,45 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>En cartelera: El Ritual del Nahual</title>
+      <link>https://www.cinecolombia.com/peliculas/el-ritual-del-nahual</link>
+      <guid isPermaLink="false">0fcda0dc-1eb5-4d57-a890-c2eda15659b3</guid>
+      <pubDate>Wed, 09 Dec 2026 05:00:48 GMT</pubDate>
+      <description>En San Luis Potosí, unos curanderos salvan al fugitivo herido Gabriel en un pueblo temeroso, mientras un oficial federal investiga asesinatos de niños.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/jzptoegNetnake7ZCPzeeolXj3q.jpg" medium="image" />
+    </item>
+    <item>
+      <title>En cartelera: One Piece Doble Aventura</title>
+      <link>https://www.cinecolombia.com/peliculas/one-piece-double-adventure</link>
+      <guid isPermaLink="false">cb4ccf49-0135-4a10-b9b8-dd265cdd64f3</guid>
+      <pubDate>Wed, 09 Dec 2026 05:00:48 GMT</pubDate>
+      <description>Dos películas originales de ONE PIECE llegan por primera vez a cines de Latinoamérica: Aventura en la Isla Espiral y El Reino de Chopper, más 2 cortometrajes de regalo.</description>
+    </item>
+    <item>
+      <title>En cartelera: Realmente Amor</title>
+      <link>https://www.cinecolombia.com/peliculas/love-actually</link>
+      <guid isPermaLink="false">4df63b6b-9e31-474d-aab8-d89d39413f63</guid>
+      <pubDate>Wed, 09 Dec 2026 05:00:48 GMT</pubDate>
+      <description>En el Londres prenavideño, un primer ministro, un escritor y una vieja estrella del rock viven romances inesperados y segundas oportunidades en esta comedia coral.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/5WtOVkLobHRf4RADiRTkF0js7sR.jpg" medium="image" />
+    </item>
+    <item>
+      <title>En cartelera: El  Angel Guardian</title>
+      <link>https://www.cinecolombia.com/peliculas/the-ghost-soldier</link>
+      <guid isPermaLink="false">84d3ad55-905e-46fd-bf89-0865cbe6a8ba</guid>
+      <pubDate>Wed, 09 Dec 2026 05:00:48 GMT</pubDate>
+      <description>Un ingeniero de sistemas de armas y ex Boina Verde protege a sus vecinos de Wyoming contra una corporación despiadada que amenaza su comunidad rural.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg" medium="image" />
+    </item>
+    <item>
+      <title>En cartelera: Godzilla Minus Zero / Minus Color</title>
+      <link>https://www.cinecolombia.com/peliculas/godzilla-minus-zero-minus-color</link>
+      <guid isPermaLink="false">e384198e-9772-45b6-aaae-72cedd9909e8</guid>
+      <pubDate>Wed, 09 Dec 2026 05:00:48 GMT</pubDate>
+      <description>En 1949, dos años después de Godzilla Minus One, la familia Shikishima enfrenta una nueva calamidad. La versión Minus Color llega en blanco y negro, cuadro por cuadro.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg" medium="image" />
+    </item>
+    <item>
       <title>Pronto: El  Angel Guardian</title>
       <link>https://www.cinecolombia.com/peliculas/the-ghost-soldier</link>
       <guid isPermaLink="false">c84bf35f-9e7b-4668-ad11-4c022d708a3d</guid>
@@ -750,46 +789,6 @@
       <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
       <description>En la Primera Guerra Mundial, el soldado Pierre conoce a Francis, que monta un espectáculo de teatro, y ambos hallan en el arte y su vínculo un escape de la guerra.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/uN8NTdWa6TfPCa9kJWwh8fKJn8Z.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Pronto: Josephine</title>
-      <link>https://www.cinecolombia.com/peliculas/josephine</link>
-      <guid isPermaLink="false">adacb7dd-69e9-41f8-9f71-9ba52d2f25af</guid>
-      <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Josephine, de ocho años, presencia por accidente un hecho que cambia su vida. El miedo invade su día a día y sus padres buscan protegerla de las consecuencias.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/gF32JEJZE3XURwumCSjUTjbZG1l.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Pronto: La Psicópata</title>
-      <link>https://www.cinecolombia.com/peliculas/victorian-psycho</link>
-      <guid isPermaLink="false">79a4749c-fe4b-43ae-be4f-49c44796d90d</guid>
-      <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
-      <description>En 1858, la institutriz psicópata Winifred Notty llega a Casa Ensor a educar a los niños. Cuando el personal desaparece, los dueños sospechan de sus motivos. </description>
-      <media:content url="https://image.tmdb.org/t/p/w500/2r09thBfqsWkoyGVtrxc00uYpSy.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Buscando un cielo para Rambo</title>
-      <link>https://www.cinecolombia.com/peliculas/seeking-haven-for-mr-rambo</link>
-      <guid isPermaLink="false">fd0f1ed5-fd67-4481-8104-d853736813a1</guid>
-      <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Rambo, su perro, es el mejor y único amigo de Hassan. Pero cuando una amenaza inesperada pone en peligro la vida del animal, ambos se ven obligados a emprender un viaje</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/oipkd3FRkmlK2O8rQUZjjMXnRGy.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Pinocho: Sin Cuerdas</title>
-      <link>https://www.cinecolombia.com/peliculas/pinocchio-unstrung</link>
-      <guid isPermaLink="false">b381517e-7a72-43cf-a79c-845c89ac98d4</guid>
-      <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Un muñeco mágico llamado Pinocho descubre el mundo y emprende una macabra cruzada para eliminar todo aquello que considera malo.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/kuPRjis9YN1V9m4ud0hePtREUCo.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Sacrificio: Los Elegidos</title>
-      <link>https://www.cinecolombia.com/peliculas/sacrifice</link>
-      <guid isPermaLink="false">9d53d2af-ef68-4dd0-88dd-a13c4e19575c</guid>
-      <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Un evento benéfico repleto de estrellas se convierte en un caos cuando un grupo radical se infiltra en busca de un artefacto místico ligado a una antigua profecía oculta.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/fRjUuePNJFW2BcL5bXAe5xytGr9.jpg" medium="image" />
     </item>
   </channel>
 </rss>

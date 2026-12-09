@@ -1400,6 +1400,39 @@
       }
     },
     {
+      "id": "HO00000943",
+      "title": "El Ritual del Nahual",
+      "shortSynopsis": "En San Luis Potosí, unos curanderos salvan al fugitivo herido Gabriel en un pueblo temeroso, mientras un oficial federal investiga asesinatos de niños.",
+      "releaseDate": "2026-11-26",
+      "runtimeInMinutes": 80,
+      "censorRating": "+15 Años",
+      "genres": [
+        "Terror"
+      ],
+      "director": "Carlos Matienzo Serment",
+      "webUrl": "https://www.cinecolombia.com/peliculas/el-ritual-del-nahual",
+      "categories": [
+        "NowShowing"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000006"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/jzptoegNetnake7ZCPzeeolXj3q.jpg",
+      "tmdb": {
+        "tmdbId": 1600571,
+        "posterPath": "/jzptoegNetnake7ZCPzeeolXj3q.jpg"
+      }
+    },
+    {
       "id": "HO00000944",
       "title": "Las Nuevas Desventuras De Cliff Both",
       "shortSynopsis": "Hollywood, 1977: Cliff Booth (Brad Pitt) resuelve problemas de estrellas en Las nuevas desventuras de Cliff Booth, de David Fincher. Estreno el 26 de noviembre en IMAX.",
@@ -1516,6 +1549,7 @@
           ],
           "showtimeAttributeIds": [
             "0000000004",
+            "0000000007",
             "0000000008"
           ]
         }
@@ -1999,6 +2033,7 @@
           ],
           "showtimeAttributeIds": [
             "0000000004",
+            "0000000007",
             "0000000008"
           ]
         }
@@ -2320,13 +2355,20 @@
       "director": "Richard Curtis",
       "webUrl": "https://www.cinecolombia.com/peliculas/love-actually",
       "categories": [
-        "ComingSoon"
+        "AdvanceBooking",
+        "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "ComingSoon"
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000007",
+            "0000000008"
           ]
         }
       ],
@@ -2334,6 +2376,44 @@
       "tmdb": {
         "tmdbId": 508,
         "posterPath": "/5WtOVkLobHRf4RADiRTkF0js7sR.jpg"
+      }
+    },
+    {
+      "id": "HO00000980",
+      "title": "One Piece Doble Aventura",
+      "shortSynopsis": "Dos películas originales de ONE PIECE llegan por primera vez a cines de Latinoamérica: Aventura en la Isla Espiral y El Reino de Chopper, más 2 cortometrajes de regalo.",
+      "releaseDate": "2026-12-10",
+      "runtimeInMinutes": 126,
+      "censorRating": "+12 Años",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Comedia"
+      ],
+      "director": "Atsuji Shimizu",
+      "webUrl": "https://www.cinecolombia.com/peliculas/one-piece-double-adventure",
+      "categories": [
+        "AdvanceBooking",
+        "NowShowing"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000007",
+            "0000000008"
+          ]
+        }
+      ],
+      "posterUrl": null,
+      "tmdb": {
+        "tmdbId": 1858632,
+        "posterPath": null
       }
     },
     {
@@ -2350,13 +2430,20 @@
       "director": "William Eubank",
       "webUrl": "https://www.cinecolombia.com/peliculas/the-ghost-soldier",
       "categories": [
-        "ComingSoon"
+        "AdvanceBooking",
+        "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "ComingSoon"
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000007",
+            "0000000008"
           ]
         }
       ],
@@ -2381,13 +2468,20 @@
       "director": "Takashi Yamazaki",
       "webUrl": "https://www.cinecolombia.com/peliculas/godzilla-minus-zero-minus-color",
       "categories": [
-        "ComingSoon"
+        "AdvanceBooking",
+        "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "ComingSoon"
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000007",
+            "0000000008"
           ]
         }
       ],
@@ -3606,9 +3700,13 @@
     "HO00000982": {
       "tmdbId": 940721,
       "posterPath": "/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg"
+    },
+    "HO00000980": {
+      "tmdbId": 1858632,
+      "posterPath": null
     }
   },
   "missingRuns": {},
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-08T23:00:50.785Z"
+  "lastRun": "2026-12-09T05:00:48.735Z"
 }

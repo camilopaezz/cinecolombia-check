@@ -29714,6 +29714,220 @@
           "posterPath": "/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg"
         }
       }
+    },
+    {
+      "guid": "0fcda0dc-1eb5-4d57-a890-c2eda15659b3",
+      "type": "now-in-theaters",
+      "filmId": "HO00000943",
+      "createdAt": "2026-12-09T05:00:48.733Z",
+      "snapshot": {
+        "id": "HO00000943",
+        "title": "El Ritual del Nahual",
+        "shortSynopsis": "En San Luis Potosí, unos curanderos salvan al fugitivo herido Gabriel en un pueblo temeroso, mientras un oficial federal investiga asesinatos de niños.",
+        "releaseDate": "2026-11-26",
+        "runtimeInMinutes": 80,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Terror"
+        ],
+        "director": "Carlos Matienzo Serment",
+        "webUrl": "https://www.cinecolombia.com/peliculas/el-ritual-del-nahual",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000006"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/jzptoegNetnake7ZCPzeeolXj3q.jpg",
+        "tmdb": {
+          "tmdbId": 1600571,
+          "posterPath": "/jzptoegNetnake7ZCPzeeolXj3q.jpg"
+        }
+      }
+    },
+    {
+      "guid": "cb4ccf49-0135-4a10-b9b8-dd265cdd64f3",
+      "type": "now-in-theaters",
+      "filmId": "HO00000980",
+      "createdAt": "2026-12-09T05:00:48.733Z",
+      "snapshot": {
+        "id": "HO00000980",
+        "title": "One Piece Doble Aventura",
+        "shortSynopsis": "Dos películas originales de ONE PIECE llegan por primera vez a cines de Latinoamérica: Aventura en la Isla Espiral y El Reino de Chopper, más 2 cortometrajes de regalo.",
+        "releaseDate": "2026-12-10",
+        "runtimeInMinutes": 126,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Animación",
+          "Aventura",
+          "Comedia"
+        ],
+        "director": "Atsuji Shimizu",
+        "webUrl": "https://www.cinecolombia.com/peliculas/one-piece-double-adventure",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": null,
+        "tmdb": {
+          "tmdbId": 1858632,
+          "posterPath": null
+        }
+      }
+    },
+    {
+      "guid": "4df63b6b-9e31-474d-aab8-d89d39413f63",
+      "type": "now-in-theaters",
+      "filmId": "HO00000979",
+      "createdAt": "2026-12-09T05:00:48.733Z",
+      "snapshot": {
+        "id": "HO00000979",
+        "title": "Realmente Amor",
+        "shortSynopsis": "En el Londres prenavideño, un primer ministro, un escritor y una vieja estrella del rock viven romances inesperados y segundas oportunidades en esta comedia coral.",
+        "releaseDate": "2026-12-10",
+        "runtimeInMinutes": 135,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Comedia",
+          "Drama",
+          "Romance"
+        ],
+        "director": "Richard Curtis",
+        "webUrl": "https://www.cinecolombia.com/peliculas/love-actually",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+        "tmdb": {
+          "tmdbId": 508,
+          "posterPath": "/5WtOVkLobHRf4RADiRTkF0js7sR.jpg"
+        }
+      }
+    },
+    {
+      "guid": "84d3ad55-905e-46fd-bf89-0865cbe6a8ba",
+      "type": "now-in-theaters",
+      "filmId": "HO00000981",
+      "createdAt": "2026-12-09T05:00:48.733Z",
+      "snapshot": {
+        "id": "HO00000981",
+        "title": "El  Angel Guardian",
+        "shortSynopsis": "Un ingeniero de sistemas de armas y ex Boina Verde protege a sus vecinos de Wyoming contra una corporación despiadada que amenaza su comunidad rural.",
+        "releaseDate": "2026-12-10",
+        "runtimeInMinutes": 90,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Acción",
+          "Drama"
+        ],
+        "director": "William Eubank",
+        "webUrl": "https://www.cinecolombia.com/peliculas/the-ghost-soldier",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
+        "tmdb": {
+          "tmdbId": 1562642,
+          "posterPath": "/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg"
+        }
+      }
+    },
+    {
+      "guid": "e384198e-9772-45b6-aaae-72cedd9909e8",
+      "type": "now-in-theaters",
+      "filmId": "HO00000982",
+      "createdAt": "2026-12-09T05:00:48.733Z",
+      "snapshot": {
+        "id": "HO00000982",
+        "title": "Godzilla Minus Zero / Minus Color",
+        "shortSynopsis": "En 1949, dos años después de Godzilla Minus One, la familia Shikishima enfrenta una nueva calamidad. La versión Minus Color llega en blanco y negro, cuadro por cuadro.",
+        "releaseDate": "2026-12-10",
+        "runtimeInMinutes": 135,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Acción",
+          "Aventura",
+          "Drama"
+        ],
+        "director": "Takashi Yamazaki",
+        "webUrl": "https://www.cinecolombia.com/peliculas/godzilla-minus-zero-minus-color",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
+        "tmdb": {
+          "tmdbId": 940721,
+          "posterPath": "/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg"
+        }
+      }
     }
   ]
 }

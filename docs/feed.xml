@@ -7,6 +7,14 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Ya no disponible: Buffalo Kids</title>
+      <link>https://www.cinecolombia.com/peliculas/buffalo-kids</link>
+      <guid isPermaLink="false">bc6fc105-967d-4fdf-96f1-adfd7a018319</guid>
+      <pubDate>Wed, 09 Dec 2026 23:00:46 GMT</pubDate>
+      <description>Los hermanos huérfanos Tom y Mary llegan a Nueva York en el siglo XIX y viajan de polizones por el Salvaje Oeste, donde conocen a Nick y enfrentan a malvados villanos.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/nRWiUth8Cr5bG9AQkDZHoAS25CW.jpg" medium="image" />
+    </item>
+    <item>
       <title>En cartelera: El Ritual del Nahual</title>
       <link>https://www.cinecolombia.com/peliculas/el-ritual-del-nahual</link>
       <guid isPermaLink="false">0fcda0dc-1eb5-4d57-a890-c2eda15659b3</guid>
@@ -781,14 +789,6 @@
       <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
       <description>Joel vuelve a regañadientes a su casa de infancia para ayudar a su madre, que sobrevivió a un ictus tras morir clínicamente, y cree que algo la siguió desde el más allá.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/rfHw9mo98yeFF5RanQ542i8799O.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Pronto: Cobarde</title>
-      <link>https://www.cinecolombia.com/peliculas/coward</link>
-      <guid isPermaLink="false">0539f380-716b-442e-977a-28b6ef6f1c23</guid>
-      <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
-      <description>En la Primera Guerra Mundial, el soldado Pierre conoce a Francis, que monta un espectáculo de teatro, y ambos hallan en el arte y su vínculo un escape de la guerra.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/uN8NTdWa6TfPCa9kJWwh8fKJn8Z.jpg" medium="image" />
     </item>
   </channel>
 </rss>

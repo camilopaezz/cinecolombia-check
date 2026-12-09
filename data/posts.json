@@ -29928,6 +29928,42 @@
           "posterPath": "/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg"
         }
       }
+    },
+    {
+      "guid": "bc6fc105-967d-4fdf-96f1-adfd7a018319",
+      "type": "removed",
+      "filmId": "HO00000952",
+      "createdAt": "2026-12-09T23:00:46.943Z",
+      "snapshot": {
+        "id": "HO00000952",
+        "title": "Buffalo Kids",
+        "shortSynopsis": "Los hermanos huérfanos Tom y Mary llegan a Nueva York en el siglo XIX y viajan de polizones por el Salvaje Oeste, donde conocen a Nick y enfrentan a malvados villanos.",
+        "releaseDate": "2026-12-10",
+        "runtimeInMinutes": 82,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Animación",
+          "Aventura"
+        ],
+        "director": "Juan Jesús García Galocha",
+        "webUrl": "https://www.cinecolombia.com/peliculas/buffalo-kids",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/nRWiUth8Cr5bG9AQkDZHoAS25CW.jpg",
+        "tmdb": {
+          "tmdbId": 1154304,
+          "posterPath": "/nRWiUth8Cr5bG9AQkDZHoAS25CW.jpg"
+        }
+      }
     }
   ]
 }

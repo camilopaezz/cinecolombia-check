@@ -141,7 +141,8 @@
           ],
           "showtimeAttributeIds": [
             "0000000004",
-            "0000000007"
+            "0000000007",
+            "0000000009"
           ]
         }
       ],
@@ -1403,7 +1404,7 @@
       "id": "HO00000943",
       "title": "El Ritual del Nahual",
       "shortSynopsis": "En San Luis Potosí, unos curanderos salvan al fugitivo herido Gabriel en un pueblo temeroso, mientras un oficial federal investiga asesinatos de niños.",
-      "releaseDate": "2026-11-26",
+      "releaseDate": "2026-12-10",
       "runtimeInMinutes": 80,
       "censorRating": "+15 Años",
       "genres": [
@@ -1627,36 +1628,6 @@
         }
       ],
       "posterUrl": null
-    },
-    {
-      "id": "HO00000952",
-      "title": "Buffalo Kids",
-      "shortSynopsis": "Los hermanos huérfanos Tom y Mary llegan a Nueva York en el siglo XIX y viajan de polizones por el Salvaje Oeste, donde conocen a Nick y enfrentan a malvados villanos.",
-      "releaseDate": "2026-12-10",
-      "runtimeInMinutes": 82,
-      "censorRating": "Pendiente",
-      "genres": [
-        "Animación",
-        "Aventura"
-      ],
-      "director": "Juan Jesús García Galocha",
-      "webUrl": "https://www.cinecolombia.com/peliculas/buffalo-kids",
-      "categories": [
-        "ComingSoon"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "ComingSoon"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/nRWiUth8Cr5bG9AQkDZHoAS25CW.jpg",
-      "tmdb": {
-        "tmdbId": 1154304,
-        "posterPath": "/nRWiUth8Cr5bG9AQkDZHoAS25CW.jpg"
-      }
     },
     {
       "id": "HO00000953",
@@ -3708,8 +3679,9 @@
     }
   },
   "missingRuns": {
-    "HO00000952": 1
+    "HO00000945": 1,
+    "HO00000966": 1
   },
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-09T17:00:47.319Z"
+  "lastRun": "2026-12-09T23:00:46.946Z"
 }

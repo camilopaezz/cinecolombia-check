@@ -1412,12 +1412,14 @@
       "director": "Carlos Matienzo Serment",
       "webUrl": "https://www.cinecolombia.com/peliculas/el-ritual-del-nahual",
       "categories": [
+        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
+            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -2033,7 +2035,6 @@
           ],
           "showtimeAttributeIds": [
             "0000000004",
-            "0000000007",
             "0000000008"
           ]
         }
@@ -2422,7 +2423,7 @@
       "shortSynopsis": "Un ingeniero de sistemas de armas y ex Boina Verde protege a sus vecinos de Wyoming contra una corporación despiadada que amenaza su comunidad rural.",
       "releaseDate": "2026-12-10",
       "runtimeInMinutes": 90,
-      "censorRating": "Pendiente",
+      "censorRating": "+12 Años",
       "genres": [
         "Acción",
         "Drama"
@@ -2459,7 +2460,7 @@
       "shortSynopsis": "En 1949, dos años después de Godzilla Minus One, la familia Shikishima enfrenta una nueva calamidad. La versión Minus Color llega en blanco y negro, cuadro por cuadro.",
       "releaseDate": "2026-12-10",
       "runtimeInMinutes": 135,
-      "censorRating": "Pendiente",
+      "censorRating": "+12 Años",
       "genres": [
         "Acción",
         "Aventura",
@@ -3706,7 +3707,9 @@
       "posterPath": null
     }
   },
-  "missingRuns": {},
+  "missingRuns": {
+    "HO00000952": 1
+  },
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-09T05:00:48.735Z"
+  "lastRun": "2026-12-09T17:00:47.319Z"
 }

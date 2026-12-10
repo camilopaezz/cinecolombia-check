@@ -1469,41 +1469,6 @@
       "posterUrl": null
     },
     {
-      "id": "HO00000945",
-      "title": "Shaun, el cordero: El monstruo de Mossy Bottom",
-      "shortSynopsis": "En Halloween, Shaun se vuelve científico loco tras destruirse el huerto de calabazas y sus experimentos se descontrolan. Sin el Granjero, deberá salvar la granja.",
-      "releaseDate": "2026-11-19",
-      "runtimeInMinutes": 80,
-      "censorRating": "Todos",
-      "genres": [
-        "Animación",
-        "Comedia",
-        "Familia"
-      ],
-      "director": "Steve Cox",
-      "webUrl": "https://www.cinecolombia.com/peliculas/shaun-the-sheep-the-beast-of-mossy-bottom",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000007"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
-      "tmdb": {
-        "tmdbId": 1477104,
-        "posterPath": "/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg"
-      }
-    },
-    {
       "id": "HO00000948",
       "title": "Tafiti y sus Amigos",
       "shortSynopsis": "Tafiti, joven suricata, parte sola en busca de una flor mítica del desierto para salvar a su abuelo, mordido por una serpiente tras la visita del cerdo salvaje Bristles.",
@@ -1944,41 +1909,6 @@
       "tmdb": {
         "tmdbId": 1492198,
         "posterPath": "/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg"
-      }
-    },
-    {
-      "id": "HO00000966",
-      "title": "Dune: Parte Uno",
-      "shortSynopsis": "Adaptación de la novela de ciencia ficción de Frank Herbert, sobre el hijo de una familia noble encargada de proteger un planeta especiado.",
-      "releaseDate": "2026-12-03",
-      "runtimeInMinutes": 155,
-      "censorRating": "+12 Años",
-      "genres": [
-        "Aventura",
-        "Drama",
-        "Fantasía"
-      ],
-      "director": "Denis Villeneuve",
-      "webUrl": "https://www.cinecolombia.com/peliculas/dune-part-one",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000008"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "tmdb": {
-        "tmdbId": 438631,
-        "posterPath": "/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg"
       }
     },
     {
@@ -3679,9 +3609,13 @@
     }
   },
   "missingRuns": {
-    "HO00000945": 1,
-    "HO00000966": 1
+    "HO00000928": 1,
+    "HO00000944": 1,
+    "HO00000950": 1,
+    "HO00000951": 1,
+    "HO00000953": 1,
+    "HO00000967": 1
   },
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-09T23:00:46.946Z"
+  "lastRun": "2026-12-10T05:00:46.562Z"
 }

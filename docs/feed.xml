@@ -7,6 +7,22 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Ya no disponible: Shaun, el cordero: El monstruo de Mossy Bottom</title>
+      <link>https://www.cinecolombia.com/peliculas/shaun-the-sheep-the-beast-of-mossy-bottom</link>
+      <guid isPermaLink="false">90ad1d76-00ae-4e51-a197-22643091a0e7</guid>
+      <pubDate>Thu, 10 Dec 2026 05:00:46 GMT</pubDate>
+      <description>En Halloween, Shaun se vuelve científico loco tras destruirse el huerto de calabazas y sus experimentos se descontrolan. Sin el Granjero, deberá salvar la granja.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Ya no disponible: Dune: Parte Uno</title>
+      <link>https://www.cinecolombia.com/peliculas/dune-part-one</link>
+      <guid isPermaLink="false">ace72b2e-bba9-4717-a1b8-40afda058cb9</guid>
+      <pubDate>Thu, 10 Dec 2026 05:00:46 GMT</pubDate>
+      <description>Adaptación de la novela de ciencia ficción de Frank Herbert, sobre el hijo de una familia noble encargada de proteger un planeta especiado.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg" medium="image" />
+    </item>
+    <item>
       <title>Ya no disponible: Buffalo Kids</title>
       <link>https://www.cinecolombia.com/peliculas/buffalo-kids</link>
       <guid isPermaLink="false">bc6fc105-967d-4fdf-96f1-adfd7a018319</guid>
@@ -773,22 +789,6 @@
       <guid isPermaLink="false">c1c44b0b-2595-49d4-9318-78a43ea95428</guid>
       <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
       <description>Un grupo de amigos se reúne en una cabaña remota, sin saber que en el bosque asesinos dementes recrean cuentos de hadas retorcidos. No todos tendrán un final feliz.</description>
-    </item>
-    <item>
-      <title>Pronto: Buffalo Kids</title>
-      <link>https://www.cinecolombia.com/peliculas/buffalo-kids</link>
-      <guid isPermaLink="false">1d1fba84-733f-4dcb-a84d-8a228d68cf6c</guid>
-      <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Los hermanos huérfanos Tom y Mary llegan a Nueva York en el siglo XIX y viajan de polizones por el Salvaje Oeste, donde conocen a Nick y enfrentan a malvados villanos.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/nRWiUth8Cr5bG9AQkDZHoAS25CW.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Pronto: Habitación Nº13</title>
-      <link>https://www.cinecolombia.com/peliculas/hemmet</link>
-      <guid isPermaLink="false">6da17209-f365-4c3c-9b23-105d357e91d1</guid>
-      <pubDate>Wed, 18 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Joel vuelve a regañadientes a su casa de infancia para ayudar a su madre, que sobrevivió a un ictus tras morir clínicamente, y cree que algo la siguió desde el más allá.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/rfHw9mo98yeFF5RanQ542i8799O.jpg" medium="image" />
     </item>
   </channel>
 </rss>

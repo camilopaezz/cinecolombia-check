@@ -1855,13 +1855,19 @@
       "director": "Renny Harlin",
       "webUrl": "https://www.cinecolombia.com/peliculas/the-beast",
       "categories": [
-        "ComingSoon"
+        "AdvanceBooking",
+        "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "ComingSoon"
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000008"
           ]
         }
       ],
@@ -3402,7 +3408,9 @@
       "posterPath": null
     }
   },
-  "missingRuns": {},
+  "missingRuns": {
+    "HO00000929": 1
+  },
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-10T17:00:46.221Z"
+  "lastRun": "2026-12-10T23:00:45.952Z"
 }

@@ -7,6 +7,14 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>En cartelera: La Bestia Bajo Fuego</title>
+      <link>https://www.cinecolombia.com/peliculas/the-beast</link>
+      <guid isPermaLink="false">27b740bf-3550-46b1-9106-c09f639e7979</guid>
+      <pubDate>Thu, 10 Dec 2026 23:00:45 GMT</pubDate>
+      <description>Ante un golpe de estado de una milicia sin identificar, el presidente conduce &quot;The Beast&quot; para salvar a su agente herido, reunirse con su esposa y salvar el país.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/krxWJGdrys4wsGxd4UNSEWNjcQK.jpg" medium="image" />
+    </item>
+    <item>
       <title>Ya no disponible: Cómo Tener un Amante y no Morir en el Intento</title>
       <link>https://www.cinecolombia.com/peliculas/como-tener-un-amante-y-no-morir-en-el-intento</link>
       <guid isPermaLink="false">20ae902b-8055-4f2b-856e-2ce61c36d61f</guid>
@@ -779,14 +787,6 @@
       <pubDate>Thu, 19 Nov 2026 05:00:52 GMT</pubDate>
       <description>Basada en hechos reales: Jan Bojarski, ingeniero polaco refugiado en Francia, falsifica documentos para la Resistencia y luego billetes para un gánster en secreto.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/8uuquMAfQclmyMDhvMBpuBQMR2n.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: Shrek</title>
-      <link>https://www.cinecolombia.com/peliculas/shrek</link>
-      <guid isPermaLink="false">4b9f366d-2cc1-489a-97e9-1048dfc9a017</guid>
-      <pubDate>Thu, 19 Nov 2026 05:00:52 GMT</pubDate>
-      <description>RE-ESTRENO - Un caballero malvado exilia a criaturas de cuento de hadas al pantano de un ogro, que pacta llevarle una princesa como novia para recuperar su territorio.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/jTQONM7jt1yv2lL972TtmWO0UIZ.jpg" medium="image" />
     </item>
   </channel>
 </rss>

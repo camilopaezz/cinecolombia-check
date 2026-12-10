@@ -30278,6 +30278,49 @@
           "posterPath": "/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg"
         }
       }
+    },
+    {
+      "guid": "27b740bf-3550-46b1-9106-c09f639e7979",
+      "type": "now-in-theaters",
+      "filmId": "HO00000971",
+      "createdAt": "2026-12-10T23:00:45.950Z",
+      "snapshot": {
+        "id": "HO00000971",
+        "title": "La Bestia Bajo Fuego",
+        "shortSynopsis": "Ante un golpe de estado de una milicia sin identificar, el presidente conduce \"The Beast\" para salvar a su agente herido, reunirse con su esposa y salvar el país.",
+        "releaseDate": "2027-01-07",
+        "runtimeInMinutes": 99,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Acción",
+          "Drama",
+          "Suspenso"
+        ],
+        "director": "Renny Harlin",
+        "webUrl": "https://www.cinecolombia.com/peliculas/the-beast",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/krxWJGdrys4wsGxd4UNSEWNjcQK.jpg",
+        "tmdb": {
+          "tmdbId": 1185344,
+          "posterPath": "/krxWJGdrys4wsGxd4UNSEWNjcQK.jpg"
+        }
+      }
     }
   ]
 }

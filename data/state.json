@@ -1789,7 +1789,7 @@
       "shortSynopsis": "Esta Navidad, Dwayne Johnson, Kevin Hart, Jack Black y Karen Gillan cierran la trilogía en Jumanji: Open World, donde el juego sale de su consola y desata el caos.",
       "releaseDate": "2026-12-25",
       "runtimeInMinutes": 126,
-      "censorRating": "Pendiente",
+      "censorRating": "+7 Años",
       "genres": [
         "Acción",
         "Aventura",
@@ -3403,22 +3403,6 @@
     }
   },
   "missingRuns": {},
-  "pendingCategoryLosses": {
-    "HO00000943": {
-      "AdvanceBooking": 1
-    },
-    "HO00000979": {
-      "AdvanceBooking": 1
-    },
-    "HO00000980": {
-      "AdvanceBooking": 1
-    },
-    "HO00000981": {
-      "AdvanceBooking": 1
-    },
-    "HO00000982": {
-      "AdvanceBooking": 1
-    }
-  },
-  "lastRun": "2026-12-10T11:00:42.861Z"
+  "pendingCategoryLosses": {},
+  "lastRun": "2026-12-10T17:00:46.221Z"
 }

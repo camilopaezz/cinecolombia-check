@@ -30046,6 +30046,238 @@
           "posterPath": "/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg"
         }
       }
+    },
+    {
+      "guid": "20ae902b-8055-4f2b-856e-2ce61c36d61f",
+      "type": "removed",
+      "filmId": "HO00000928",
+      "createdAt": "2026-12-10T11:00:42.859Z",
+      "snapshot": {
+        "id": "HO00000928",
+        "title": "Cómo Tener un Amante y no Morir en el Intento",
+        "shortSynopsis": "Juan, electricista, electrocuta a su vecino y se une a la viuda Jessica para matar a su esposa y cobrar el seguro, pero un inspector corrupto y una venganza los acechan.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 90,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Comedia"
+        ],
+        "director": "Ángel Ayllón",
+        "webUrl": "https://www.cinecolombia.com/peliculas/como-tener-un-amante-y-no-morir-en-el-intento",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000006"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
+    },
+    {
+      "guid": "7c0b9839-45fb-4c7c-a188-d54a37a63f6c",
+      "type": "removed",
+      "filmId": "HO00000944",
+      "createdAt": "2026-12-10T11:00:42.859Z",
+      "snapshot": {
+        "id": "HO00000944",
+        "title": "Las Nuevas Desventuras De Cliff Both",
+        "shortSynopsis": "Hollywood, 1977: Cliff Booth (Brad Pitt) resuelve problemas de estrellas en Las nuevas desventuras de Cliff Booth, de David Fincher. Estreno el 26 de noviembre en IMAX.",
+        "releaseDate": "2026-11-26",
+        "runtimeInMinutes": 142,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Acción",
+          "Comedia",
+          "Crimen"
+        ],
+        "director": "David Fincher",
+        "webUrl": "https://www.cinecolombia.com/peliculas/the-further-mis-adventures-of-cliff-booth",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008",
+              "0000000010"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
+    },
+    {
+      "guid": "22795e50-9386-48e8-bf4d-473e9721bfa5",
+      "type": "removed",
+      "filmId": "HO00000950",
+      "createdAt": "2026-12-10T11:00:42.859Z",
+      "snapshot": {
+        "id": "HO00000950",
+        "title": "Ramayana",
+        "shortSynopsis": "Una antigua epopeya cuenta cómo el matrimonio y el exilio de un joven príncipe y una princesa inician un viaje legendario de amor, deber y destino ante grandes desafíos.",
+        "releaseDate": "2026-11-26",
+        "runtimeInMinutes": 168,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Acción",
+          "Aventura",
+          "Drama"
+        ],
+        "director": "Nitesh Tiwari",
+        "webUrl": "https://www.cinecolombia.com/peliculas/ramayana-rise-of-a-legend",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
+        "tmdb": {
+          "tmdbId": 656908,
+          "posterPath": "/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg"
+        }
+      }
+    },
+    {
+      "guid": "4a6fec4a-dd88-47eb-be47-1f17c6fb5473",
+      "type": "removed",
+      "filmId": "HO00000951",
+      "createdAt": "2026-12-10T11:00:42.859Z",
+      "snapshot": {
+        "id": "HO00000951",
+        "title": "Cuento Diabólico",
+        "shortSynopsis": "Un grupo de amigos se reúne en una cabaña remota, sin saber que en el bosque asesinos dementes recrean cuentos de hadas retorcidos. No todos tendrán un final feliz.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 119,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Drama",
+          "Suspenso",
+          "Terror"
+        ],
+        "director": "Laszlo Illes",
+        "webUrl": "https://www.cinecolombia.com/peliculas/ever-after",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
+    },
+    {
+      "guid": "007e371b-4c6e-4c05-8cb6-120e17e09847",
+      "type": "removed",
+      "filmId": "HO00000953",
+      "createdAt": "2026-12-10T11:00:42.859Z",
+      "snapshot": {
+        "id": "HO00000953",
+        "title": "Habitación Nº13",
+        "shortSynopsis": "Joel vuelve a regañadientes a su casa de infancia para ayudar a su madre, que sobrevivió a un ictus tras morir clínicamente, y cree que algo la siguió desde el más allá.",
+        "releaseDate": "2026-11-26",
+        "runtimeInMinutes": 90,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Terror"
+        ],
+        "director": "Mattias Johansson Skoglund",
+        "webUrl": "https://www.cinecolombia.com/peliculas/hemmet",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/rfHw9mo98yeFF5RanQ542i8799O.jpg",
+        "tmdb": {
+          "tmdbId": 1275788,
+          "posterPath": "/rfHw9mo98yeFF5RanQ542i8799O.jpg"
+        }
+      }
+    },
+    {
+      "guid": "8a8fc330-127b-4d31-a50f-4bd5fb0ca35a",
+      "type": "removed",
+      "filmId": "HO00000967",
+      "createdAt": "2026-12-10T11:00:42.859Z",
+      "snapshot": {
+        "id": "HO00000967",
+        "title": "Dune: Parte Dos",
+        "shortSynopsis": "Paul Atreides se une a Chani y los Fremen mientras busca venganza contra los conspiradores que destruyeron a su familia.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 166,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Acción",
+          "Aventura",
+          "Fantasía"
+        ],
+        "director": "Denis Villeneuve",
+        "webUrl": "https://www.cinecolombia.com/peliculas/dune-part-two",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+        "tmdb": {
+          "tmdbId": 693134,
+          "posterPath": "/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg"
+        }
+      }
     }
   ]
 }

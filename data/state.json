@@ -1143,35 +1143,6 @@
       }
     },
     {
-      "id": "HO00000928",
-      "title": "Cómo Tener un Amante y no Morir en el Intento",
-      "shortSynopsis": "Juan, electricista, electrocuta a su vecino y se une a la viuda Jessica para matar a su esposa y cobrar el seguro, pero un inspector corrupto y una venganza los acechan.",
-      "releaseDate": "2026-12-03",
-      "runtimeInMinutes": 90,
-      "censorRating": "+15 Años",
-      "genres": [
-        "Comedia"
-      ],
-      "director": "Ángel Ayllón",
-      "webUrl": "https://www.cinecolombia.com/peliculas/como-tener-un-amante-y-no-morir-en-el-intento",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000006"
-          ]
-        }
-      ],
-      "posterUrl": null
-    },
-    {
       "id": "HO00000929",
       "title": "Rastro Mortal",
       "shortSynopsis": "Cuando secuestran a su hija y piden rescate, un exvaquero de rodeo (Brandon Sklenar) emprende con el perro de ella una búsqueda para traerla de vuelta a casa.",
@@ -1413,14 +1384,12 @@
       "director": "Carlos Matienzo Serment",
       "webUrl": "https://www.cinecolombia.com/peliculas/el-ritual-del-nahual",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -1434,39 +1403,6 @@
         "tmdbId": 1600571,
         "posterPath": "/jzptoegNetnake7ZCPzeeolXj3q.jpg"
       }
-    },
-    {
-      "id": "HO00000944",
-      "title": "Las Nuevas Desventuras De Cliff Both",
-      "shortSynopsis": "Hollywood, 1977: Cliff Booth (Brad Pitt) resuelve problemas de estrellas en Las nuevas desventuras de Cliff Booth, de David Fincher. Estreno el 26 de noviembre en IMAX.",
-      "releaseDate": "2026-11-26",
-      "runtimeInMinutes": 142,
-      "censorRating": "+15 Años",
-      "genres": [
-        "Acción",
-        "Comedia",
-        "Crimen"
-      ],
-      "director": "David Fincher",
-      "webUrl": "https://www.cinecolombia.com/peliculas/the-further-mis-adventures-of-cliff-booth",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000007",
-            "0000000008",
-            "0000000010"
-          ]
-        }
-      ],
-      "posterUrl": null
     },
     {
       "id": "HO00000948",
@@ -1526,105 +1462,6 @@
       "tmdb": {
         "tmdbId": 1452168,
         "posterPath": "/51kfJbUK3Hf7Wk7KFRceiHNgU09.jpg"
-      }
-    },
-    {
-      "id": "HO00000950",
-      "title": "Ramayana",
-      "shortSynopsis": "Una antigua epopeya cuenta cómo el matrimonio y el exilio de un joven príncipe y una princesa inician un viaje legendario de amor, deber y destino ante grandes desafíos.",
-      "releaseDate": "2026-11-26",
-      "runtimeInMinutes": 168,
-      "censorRating": "+12 Años",
-      "genres": [
-        "Acción",
-        "Aventura",
-        "Drama"
-      ],
-      "director": "Nitesh Tiwari",
-      "webUrl": "https://www.cinecolombia.com/peliculas/ramayana-rise-of-a-legend",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000007"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
-      "tmdb": {
-        "tmdbId": 656908,
-        "posterPath": "/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg"
-      }
-    },
-    {
-      "id": "HO00000951",
-      "title": "Cuento Diabólico",
-      "shortSynopsis": "Un grupo de amigos se reúne en una cabaña remota, sin saber que en el bosque asesinos dementes recrean cuentos de hadas retorcidos. No todos tendrán un final feliz.",
-      "releaseDate": "2026-12-03",
-      "runtimeInMinutes": 119,
-      "censorRating": "+15 Años",
-      "genres": [
-        "Drama",
-        "Suspenso",
-        "Terror"
-      ],
-      "director": "Laszlo Illes",
-      "webUrl": "https://www.cinecolombia.com/peliculas/ever-after",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000007"
-          ]
-        }
-      ],
-      "posterUrl": null
-    },
-    {
-      "id": "HO00000953",
-      "title": "Habitación Nº13",
-      "shortSynopsis": "Joel vuelve a regañadientes a su casa de infancia para ayudar a su madre, que sobrevivió a un ictus tras morir clínicamente, y cree que algo la siguió desde el más allá.",
-      "releaseDate": "2026-11-26",
-      "runtimeInMinutes": 90,
-      "censorRating": "+15 Años",
-      "genres": [
-        "Terror"
-      ],
-      "director": "Mattias Johansson Skoglund",
-      "webUrl": "https://www.cinecolombia.com/peliculas/hemmet",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000007"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/rfHw9mo98yeFF5RanQ542i8799O.jpg",
-      "tmdb": {
-        "tmdbId": 1275788,
-        "posterPath": "/rfHw9mo98yeFF5RanQ542i8799O.jpg"
       }
     },
     {
@@ -1909,41 +1746,6 @@
       "tmdb": {
         "tmdbId": 1492198,
         "posterPath": "/tD4JOGcI5SSBKSFo4coObYwRlxE.jpg"
-      }
-    },
-    {
-      "id": "HO00000967",
-      "title": "Dune: Parte Dos",
-      "shortSynopsis": "Paul Atreides se une a Chani y los Fremen mientras busca venganza contra los conspiradores que destruyeron a su familia.",
-      "releaseDate": "2026-12-03",
-      "runtimeInMinutes": 166,
-      "censorRating": "+12 Años",
-      "genres": [
-        "Acción",
-        "Aventura",
-        "Fantasía"
-      ],
-      "director": "Denis Villeneuve",
-      "webUrl": "https://www.cinecolombia.com/peliculas/dune-part-two",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000008"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "tmdb": {
-        "tmdbId": 693134,
-        "posterPath": "/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg"
       }
     },
     {
@@ -2257,14 +2059,12 @@
       "director": "Richard Curtis",
       "webUrl": "https://www.cinecolombia.com/peliculas/love-actually",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -2295,14 +2095,12 @@
       "director": "Atsuji Shimizu",
       "webUrl": "https://www.cinecolombia.com/peliculas/one-piece-double-adventure",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -2332,14 +2130,12 @@
       "director": "William Eubank",
       "webUrl": "https://www.cinecolombia.com/peliculas/the-ghost-soldier",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -2370,14 +2166,12 @@
       "director": "Takashi Yamazaki",
       "webUrl": "https://www.cinecolombia.com/peliculas/godzilla-minus-zero-minus-color",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -3608,14 +3402,23 @@
       "posterPath": null
     }
   },
-  "missingRuns": {
-    "HO00000928": 1,
-    "HO00000944": 1,
-    "HO00000950": 1,
-    "HO00000951": 1,
-    "HO00000953": 1,
-    "HO00000967": 1
+  "missingRuns": {},
+  "pendingCategoryLosses": {
+    "HO00000943": {
+      "AdvanceBooking": 1
+    },
+    "HO00000979": {
+      "AdvanceBooking": 1
+    },
+    "HO00000980": {
+      "AdvanceBooking": 1
+    },
+    "HO00000981": {
+      "AdvanceBooking": 1
+    },
+    "HO00000982": {
+      "AdvanceBooking": 1
+    }
   },
-  "pendingCategoryLosses": {},
-  "lastRun": "2026-12-10T05:00:46.562Z"
+  "lastRun": "2026-12-10T11:00:42.861Z"
 }

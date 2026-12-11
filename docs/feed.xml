@@ -7,6 +7,14 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>En cartelera: Rally</title>
+      <link>https://www.cinecolombia.com/peliculas/rally-from-paris-to-the-pyramids</link>
+      <guid isPermaLink="false">8b3e8ceb-4a41-4691-a3ea-86a8acf567d8</guid>
+      <pubDate>Fri, 11 Dec 2026 23:00:47 GMT</pubDate>
+      <description>¡La carrera más emocionante del mundo está por comenzar! Reodor, Solan y Ludvig se embarcan en una increíble aventura desde París hasta las Pirámides de Egipto</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/w12EcNornUag78lk5rObTq2W0Ii.jpg" medium="image" />
+    </item>
+    <item>
       <title>Ya no disponible: Rastro Mortal</title>
       <link>https://www.cinecolombia.com/peliculas/the-rescue</link>
       <guid isPermaLink="false">b52792ff-17c6-4738-803a-b503679293ee</guid>
@@ -779,14 +787,6 @@
       <pubDate>Thu, 19 Nov 2026 05:00:52 GMT</pubDate>
       <description>La noche en que una pareja decide separarse, la ciudad estalla. Obligados a seguir juntos, descubren secretos más peligrosos que las calles. Del director de Medusa.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/ciIms1NcRFiCjWwJ43u6ZhcXzcW.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Pronto: Hijos de Sangre y Hueso</title>
-      <link>https://www.cinecolombia.com/peliculas/children-of-blood-and-bone</link>
-      <guid isPermaLink="false">fb07a32a-e546-4268-8bf3-6545a473d314</guid>
-      <pubDate>Thu, 19 Nov 2026 05:00:52 GMT</pubDate>
-      <description>En el mundo de fantasía de Orïsha, una joven y su hermano se alían con los hijos del rey para recuperar la magia robada a su pueblo y enfrentar al brutal régimen.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/rLFfv5izHaV4SsQ50lC3V6OzF99.jpg" medium="image" />
     </item>
   </channel>
 </rss>

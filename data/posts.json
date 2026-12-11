@@ -30357,6 +30357,47 @@
           "posterPath": "/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg"
         }
       }
+    },
+    {
+      "guid": "8b3e8ceb-4a41-4691-a3ea-86a8acf567d8",
+      "type": "now-in-theaters",
+      "filmId": "HO00000710",
+      "createdAt": "2026-12-11T23:00:47.969Z",
+      "snapshot": {
+        "id": "HO00000710",
+        "title": "Rally",
+        "shortSynopsis": "¡La carrera más emocionante del mundo está por comenzar! Reodor, Solan y Ludvig se embarcan en una increíble aventura desde París hasta las Pirámides de Egipto",
+        "releaseDate": "2027-01-28",
+        "runtimeInMinutes": 82,
+        "censorRating": "Todos",
+        "genres": [
+          "Animación"
+        ],
+        "director": "Rasmus A. Sivertsen",
+        "webUrl": "https://www.cinecolombia.com/peliculas/rally-from-paris-to-the-pyramids",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/w12EcNornUag78lk5rObTq2W0Ii.jpg",
+        "tmdb": {
+          "tmdbId": 1016069,
+          "posterPath": "/w12EcNornUag78lk5rObTq2W0Ii.jpg"
+        }
+      }
     }
   ]
 }

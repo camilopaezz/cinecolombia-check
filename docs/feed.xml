@@ -7,6 +7,14 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Ya no disponible: Rastro Mortal</title>
+      <link>https://www.cinecolombia.com/peliculas/the-rescue</link>
+      <guid isPermaLink="false">b52792ff-17c6-4738-803a-b503679293ee</guid>
+      <pubDate>Fri, 11 Dec 2026 05:00:45 GMT</pubDate>
+      <description>Cuando secuestran a su hija y piden rescate, un exvaquero de rodeo (Brandon Sklenar) emprende con el perro de ella una búsqueda para traerla de vuelta a casa.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg" medium="image" />
+    </item>
+    <item>
       <title>En cartelera: La Bestia Bajo Fuego</title>
       <link>https://www.cinecolombia.com/peliculas/the-beast</link>
       <guid isPermaLink="false">27b740bf-3550-46b1-9106-c09f639e7979</guid>
@@ -779,14 +787,6 @@
       <pubDate>Thu, 19 Nov 2026 05:00:52 GMT</pubDate>
       <description>En el mundo de fantasía de Orïsha, una joven y su hermano se alían con los hijos del rey para recuperar la magia robada a su pueblo y enfrentar al brutal régimen.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/rLFfv5izHaV4SsQ50lC3V6OzF99.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: El Gran Falsificador</title>
-      <link>https://www.cinecolombia.com/peliculas/l-affaire-bojarski</link>
-      <guid isPermaLink="false">94d96987-8fcf-424b-a567-d515768c49dd</guid>
-      <pubDate>Thu, 19 Nov 2026 05:00:52 GMT</pubDate>
-      <description>Basada en hechos reales: Jan Bojarski, ingeniero polaco refugiado en Francia, falsifica documentos para la Resistencia y luego billetes para un gánster en secreto.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/8uuquMAfQclmyMDhvMBpuBQMR2n.jpg" medium="image" />
     </item>
   </channel>
 </rss>

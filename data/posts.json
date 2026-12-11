@@ -30321,6 +30321,42 @@
           "posterPath": "/krxWJGdrys4wsGxd4UNSEWNjcQK.jpg"
         }
       }
+    },
+    {
+      "guid": "b52792ff-17c6-4738-803a-b503679293ee",
+      "type": "removed",
+      "filmId": "HO00000929",
+      "createdAt": "2026-12-11T05:00:45.098Z",
+      "snapshot": {
+        "id": "HO00000929",
+        "title": "Rastro Mortal",
+        "shortSynopsis": "Cuando secuestran a su hija y piden rescate, un exvaquero de rodeo (Brandon Sklenar) emprende con el perro de ella una búsqueda para traerla de vuelta a casa.",
+        "releaseDate": "2027-02-11",
+        "runtimeInMinutes": 120,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Drama",
+          "Suspenso"
+        ],
+        "director": "Potsy Ponciroli",
+        "webUrl": "https://www.cinecolombia.com/peliculas/the-rescue",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
+        "tmdb": {
+          "tmdbId": 1425472,
+          "posterPath": "/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg"
+        }
+      }
     }
   ]
 }

@@ -1143,36 +1143,6 @@
       }
     },
     {
-      "id": "HO00000929",
-      "title": "Rastro Mortal",
-      "shortSynopsis": "Cuando secuestran a su hija y piden rescate, un exvaquero de rodeo (Brandon Sklenar) emprende con el perro de ella una búsqueda para traerla de vuelta a casa.",
-      "releaseDate": "2027-02-11",
-      "runtimeInMinutes": 120,
-      "censorRating": "Pendiente",
-      "genres": [
-        "Drama",
-        "Suspenso"
-      ],
-      "director": "Potsy Ponciroli",
-      "webUrl": "https://www.cinecolombia.com/peliculas/the-rescue",
-      "categories": [
-        "ComingSoon"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "ComingSoon"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
-      "tmdb": {
-        "tmdbId": 1425472,
-        "posterPath": "/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg"
-      }
-    },
-    {
       "id": "HO00000931",
       "title": "Wildwood",
       "shortSynopsis": "Tras el secuestro de su hermano bebé por unos cuervos, una adolescente decidida y su inesperado compañero emprenden un rescate en un bosque encantado cerca de Portland.",
@@ -1855,19 +1825,13 @@
       "director": "Renny Harlin",
       "webUrl": "https://www.cinecolombia.com/peliculas/the-beast",
       "categories": [
-        "AdvanceBooking",
-        "NowShowing"
+        "ComingSoon"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000008"
+            "ComingSoon"
           ]
         }
       ],
@@ -3408,9 +3372,12 @@
       "posterPath": null
     }
   },
-  "missingRuns": {
-    "HO00000929": 1
+  "missingRuns": {},
+  "pendingCategoryLosses": {
+    "HO00000971": {
+      "AdvanceBooking": 1,
+      "NowShowing": 1
+    }
   },
-  "pendingCategoryLosses": {},
-  "lastRun": "2026-12-10T23:00:45.952Z"
+  "lastRun": "2026-12-11T05:00:45.100Z"
 }

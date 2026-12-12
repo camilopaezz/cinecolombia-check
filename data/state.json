@@ -196,19 +196,13 @@
       "director": "Rasmus A. Sivertsen",
       "webUrl": "https://www.cinecolombia.com/peliculas/rally-from-paris-to-the-pyramids",
       "categories": [
-        "AdvanceBooking",
-        "NowShowing"
+        "ComingSoon"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000007"
+            "ComingSoon"
           ]
         }
       ],
@@ -3376,12 +3370,10 @@
   },
   "missingRuns": {},
   "pendingCategoryLosses": {
-    "HO00000759": {
-      "AdvanceBooking": 1
-    },
-    "HO00000905": {
-      "AdvanceBooking": 1
+    "HO00000710": {
+      "AdvanceBooking": 1,
+      "NowShowing": 1
     }
   },
-  "lastRun": "2026-12-12T11:00:42.601Z"
+  "lastRun": "2026-12-12T17:00:45.942Z"
 }

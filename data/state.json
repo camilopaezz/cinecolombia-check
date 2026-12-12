@@ -520,14 +520,12 @@
       "director": "James Levine",
       "webUrl": "https://www.cinecolombia.com/peliculas/the-magic-flute",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -1006,14 +1004,12 @@
       "director": "Isabelle Julien",
       "webUrl": "https://www.cinecolombia.com/peliculas/le-lac-des-cygnes",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -3379,6 +3375,13 @@
     }
   },
   "missingRuns": {},
-  "pendingCategoryLosses": {},
-  "lastRun": "2026-12-11T23:00:47.972Z"
+  "pendingCategoryLosses": {
+    "HO00000759": {
+      "AdvanceBooking": 1
+    },
+    "HO00000905": {
+      "AdvanceBooking": 1
+    }
+  },
+  "lastRun": "2026-12-12T11:00:42.601Z"
 }

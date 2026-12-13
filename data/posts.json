@@ -30398,6 +30398,46 @@
           "posterPath": "/w12EcNornUag78lk5rObTq2W0Ii.jpg"
         }
       }
+    },
+    {
+      "guid": "60a099ae-5281-4b1e-8d6e-a233fe0f6cfd",
+      "type": "removed",
+      "filmId": "HO00000759",
+      "createdAt": "2026-12-13T05:00:48.123Z",
+      "snapshot": {
+        "id": "HO00000759",
+        "title": "La Flauta Magica",
+        "shortSynopsis": "Hace 20 años, el Met transmitió por primera vez en HD 'La flauta mágica' de Mozart. Regresa en Navidad con Polenzani, Gunn y la puesta de Julie Taymor.",
+        "releaseDate": "2026-12-12",
+        "runtimeInMinutes": 115,
+        "censorRating": "Contenido",
+        "genres": [
+          "Ópera"
+        ],
+        "director": "James Levine",
+        "webUrl": "https://www.cinecolombia.com/peliculas/the-magic-flute",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000008",
+              "0000000009"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/qjUjatQEMIHtCngnyTib943x7TU.jpg",
+        "tmdb": {
+          "tmdbId": 37028,
+          "posterPath": "/qjUjatQEMIHtCngnyTib943x7TU.jpg"
+        }
+      }
     }
   ]
 }

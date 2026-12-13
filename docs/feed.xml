@@ -7,6 +7,14 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Ya no disponible: La Flauta Magica</title>
+      <link>https://www.cinecolombia.com/peliculas/the-magic-flute</link>
+      <guid isPermaLink="false">60a099ae-5281-4b1e-8d6e-a233fe0f6cfd</guid>
+      <pubDate>Sun, 13 Dec 2026 05:00:48 GMT</pubDate>
+      <description>Hace 20 años, el Met transmitió por primera vez en HD &apos;La flauta mágica&apos; de Mozart. Regresa en Navidad con Polenzani, Gunn y la puesta de Julie Taymor.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/qjUjatQEMIHtCngnyTib943x7TU.jpg" medium="image" />
+    </item>
+    <item>
       <title>En cartelera: Rally</title>
       <link>https://www.cinecolombia.com/peliculas/rally-from-paris-to-the-pyramids</link>
       <guid isPermaLink="false">8b3e8ceb-4a41-4691-a3ea-86a8acf567d8</guid>
@@ -779,14 +787,6 @@
       <guid isPermaLink="false">1db3f813-9304-4a5f-ba4e-19d4ffd766dd</guid>
       <pubDate>Thu, 19 Nov 2026 11:00:54 GMT</pubDate>
       <description>En la selva colombiana, Alix, de 12 años, huye de casa con Conejo, reclutador de niños para la guerra, y cae en un viaje de realismo mágico, mitos y animales que hablan.</description>
-    </item>
-    <item>
-      <title>Pronto: El Bulo</title>
-      <link>https://www.cinecolombia.com/peliculas/el-bulo</link>
-      <guid isPermaLink="false">e12302d2-4de2-4bf0-84de-c0afb2612689</guid>
-      <pubDate>Thu, 19 Nov 2026 05:00:52 GMT</pubDate>
-      <description>La noche en que una pareja decide separarse, la ciudad estalla. Obligados a seguir juntos, descubren secretos más peligrosos que las calles. Del director de Medusa.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/ciIms1NcRFiCjWwJ43u6ZhcXzcW.jpg" medium="image" />
     </item>
   </channel>
 </rss>

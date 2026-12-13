@@ -502,40 +502,6 @@
       }
     },
     {
-      "id": "HO00000759",
-      "title": "La Flauta Magica",
-      "shortSynopsis": "Hace 20 años, el Met transmitió por primera vez en HD 'La flauta mágica' de Mozart. Regresa en Navidad con Polenzani, Gunn y la puesta de Julie Taymor.",
-      "releaseDate": "2026-12-12",
-      "runtimeInMinutes": 115,
-      "censorRating": "Contenido",
-      "genres": [
-        "Ópera"
-      ],
-      "director": "James Levine",
-      "webUrl": "https://www.cinecolombia.com/peliculas/the-magic-flute",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000008",
-            "0000000009"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/qjUjatQEMIHtCngnyTib943x7TU.jpg",
-      "tmdb": {
-        "tmdbId": 37028,
-        "posterPath": "/qjUjatQEMIHtCngnyTib943x7TU.jpg"
-      }
-    },
-    {
       "id": "HO00000760",
       "title": "Tosca",
       "shortSynopsis": "Tosca' de Puccini, con Lise Davidsen, Freddie De Tommaso y Quinn Kelsey, en la producción de David McVicar (Met 2024). Pasión y drama en Roma.",
@@ -3368,9 +3334,7 @@
       "posterPath": null
     }
   },
-  "missingRuns": {
-    "HO00000759": 1
-  },
+  "missingRuns": {},
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-12T23:00:53.821Z"
+  "lastRun": "2026-12-13T05:00:48.125Z"
 }

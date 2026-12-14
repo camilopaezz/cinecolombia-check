@@ -7,6 +7,13 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Ya no disponible: El Lago de los Cisnes</title>
+      <link>https://www.cinecolombia.com/peliculas/le-lac-des-cygnes</link>
+      <guid isPermaLink="false">32f3cd0b-c4bc-4a5a-8f3d-ee52d412ec97</guid>
+      <pubDate>Mon, 14 Dec 2026 05:00:51 GMT</pubDate>
+      <description>El lago de los cisnes’, con música de Tchaikovsky y coreografía de Nureyev para la Ópera de París: Sigfrido promete amor a Odette, pero Odile pone a prueba su juramento.</description>
+    </item>
+    <item>
       <title>Ya no disponible: La Flauta Magica</title>
       <link>https://www.cinecolombia.com/peliculas/the-magic-flute</link>
       <guid isPermaLink="false">60a099ae-5281-4b1e-8d6e-a233fe0f6cfd</guid>
@@ -780,13 +787,6 @@
       <pubDate>Thu, 19 Nov 2026 11:00:54 GMT</pubDate>
       <description>Luca, adolescente criada ante las cámaras de una familia de vloggers, descubre que fue estrella y víctima del negocio familiar y busca su identidad y libertad.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/tmcgngRJvI8D1Y18ls7yv2XY8dP.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: Alix</title>
-      <link>https://www.cinecolombia.com/peliculas/alix</link>
-      <guid isPermaLink="false">1db3f813-9304-4a5f-ba4e-19d4ffd766dd</guid>
-      <pubDate>Thu, 19 Nov 2026 11:00:54 GMT</pubDate>
-      <description>En la selva colombiana, Alix, de 12 años, huye de casa con Conejo, reclutador de niños para la guerra, y cae en un viaje de realismo mágico, mitos y animales que hablan.</description>
     </item>
   </channel>
 </rss>

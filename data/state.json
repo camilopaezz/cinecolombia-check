@@ -952,35 +952,6 @@
       }
     },
     {
-      "id": "HO00000905",
-      "title": "El Lago de los Cisnes",
-      "shortSynopsis": "El lago de los cisnes’, con música de Tchaikovsky y coreografía de Nureyev para la Ópera de París: Sigfrido promete amor a Odette, pero Odile pone a prueba su juramento.",
-      "releaseDate": "2026-12-12",
-      "runtimeInMinutes": 140,
-      "censorRating": "Contenido",
-      "genres": [
-        "Ballet"
-      ],
-      "director": "Isabelle Julien",
-      "webUrl": "https://www.cinecolombia.com/peliculas/le-lac-des-cygnes",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000008"
-          ]
-        }
-      ],
-      "posterUrl": null
-    },
-    {
       "id": "HO00000906",
       "title": "La Bayadère",
       "shortSynopsis": "La Bayadère’ de Nureyev, joya del Ballet de la Ópera de París: el amor condenado de Nikiya y Solor, con música de Minkus y el célebre Reino de las Sombras.",
@@ -1128,8 +1099,7 @@
           ],
           "showtimeAttributeIds": [
             "0000000004",
-            "0000000007",
-            "0000000008"
+            "0000000007"
           ]
         }
       ],
@@ -3333,9 +3303,7 @@
       "posterPath": null
     }
   },
-  "missingRuns": {
-    "HO00000905": 1
-  },
+  "missingRuns": {},
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-13T23:00:53.031Z"
+  "lastRun": "2026-12-14T05:00:51.957Z"
 }

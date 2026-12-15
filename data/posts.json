@@ -30554,6 +30554,43 @@
           "posterPath": "/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg"
         }
       }
+    },
+    {
+      "guid": "d7fbca59-f4b8-4728-945c-d1c2972ff865",
+      "type": "removed",
+      "filmId": "HO00000964",
+      "createdAt": "2026-12-15T11:00:51.706Z",
+      "snapshot": {
+        "id": "HO00000964",
+        "title": "Atrapados en Mar Abierto",
+        "shortSynopsis": "De buceo en México, unos amigos hallan droga de un cártel y, obligados a recuperarla en el mar, luchan por sobrevivir a tiburones, criminales y falta de oxígeno.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 96,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Acción",
+          "Suspenso"
+        ],
+        "director": "Jesse V. Johnson",
+        "webUrl": "https://www.cinecolombia.com/peliculas/above-and-below",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
     }
   ]
 }

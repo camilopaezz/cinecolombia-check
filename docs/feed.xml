@@ -7,6 +7,13 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Ya no disponible: Atrapados en Mar Abierto</title>
+      <link>https://www.cinecolombia.com/peliculas/above-and-below</link>
+      <guid isPermaLink="false">d7fbca59-f4b8-4728-945c-d1c2972ff865</guid>
+      <pubDate>Tue, 15 Dec 2026 11:00:51 GMT</pubDate>
+      <description>De buceo en México, unos amigos hallan droga de un cártel y, obligados a recuperarla en el mar, luchan por sobrevivir a tiburones, criminales y falta de oxígeno.</description>
+    </item>
+    <item>
       <title>En cartelera: Tiempos de Ilusión</title>
       <link>https://www.cinecolombia.com/peliculas/juste-une-illusion</link>
       <guid isPermaLink="false">4348e340-8b91-45ff-9988-abbdfe679b5e</guid>
@@ -779,14 +786,6 @@
       <pubDate>Thu, 19 Nov 2026 11:00:54 GMT</pubDate>
       <description>La madre de Maya sufre una enfermedad que le abre heridas en la piel. Su tío advierte: deshazte del espejo, pues oculta un pacto con una bruja que amenaza a su familia.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/zkLax2tCXjFKDy2r287DnCm045Z.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: Cómo Robar un Banco</title>
-      <link>https://www.cinecolombia.com/peliculas/how-to-rob-a-bank</link>
-      <guid isPermaLink="false">4c93ed89-23e6-4ca5-842b-91b680cd5c78</guid>
-      <pubDate>Thu, 19 Nov 2026 11:00:54 GMT</pubDate>
-      <description>Los ladrones de bancos están publicando sus atracos en las redes sociales, lo que provoca que la policía los persiga.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/iHqjtNxzLmfWei4poUdckHmsBBz.jpg" medium="image" />
     </item>
   </channel>
 </rss>

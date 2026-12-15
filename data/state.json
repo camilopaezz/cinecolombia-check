@@ -1556,37 +1556,6 @@
       }
     },
     {
-      "id": "HO00000964",
-      "title": "Atrapados en Mar Abierto",
-      "shortSynopsis": "De buceo en México, unos amigos hallan droga de un cártel y, obligados a recuperarla en el mar, luchan por sobrevivir a tiburones, criminales y falta de oxígeno.",
-      "releaseDate": "2026-12-03",
-      "runtimeInMinutes": 96,
-      "censorRating": "+15 Años",
-      "genres": [
-        "Acción",
-        "Suspenso"
-      ],
-      "director": "Jesse V. Johnson",
-      "webUrl": "https://www.cinecolombia.com/peliculas/above-and-below",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000007",
-            "0000000008"
-          ]
-        }
-      ],
-      "posterUrl": null
-    },
-    {
       "id": "HO00000965",
       "title": "Artificial",
       "shortSynopsis": "Luca Guadagnino narra la historia de OpenAI: Ilya Sutskever (Yura Borisov) y sus socios fundan la empresa y luchan por el futuro de la inteligencia artificial.",
@@ -3271,9 +3240,7 @@
       "posterPath": null
     }
   },
-  "missingRuns": {
-    "HO00000964": 1
-  },
+  "missingRuns": {},
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-15T05:00:52.425Z"
+  "lastRun": "2026-12-15T11:00:51.708Z"
 }

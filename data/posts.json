@@ -30473,6 +30473,87 @@
         ],
         "posterUrl": null
       }
+    },
+    {
+      "guid": "4348e340-8b91-45ff-9988-abbdfe679b5e",
+      "type": "now-in-theaters",
+      "filmId": "HO00000963",
+      "createdAt": "2026-12-15T05:00:52.423Z",
+      "snapshot": {
+        "id": "HO00000963",
+        "title": "Tiempos de Ilusión",
+        "shortSynopsis": "1985, afueras de París: un niño de 12 años, con un hermano distante y padres en conflicto, crece entre risas y torpezas, descubre el amor y enfrenta el mundo adulto.",
+        "releaseDate": "2026-12-17",
+        "runtimeInMinutes": 119,
+        "censorRating": "+7 Años",
+        "genres": [
+          "Comedia"
+        ],
+        "director": "Olivier Nakache",
+        "webUrl": "https://www.cinecolombia.com/peliculas/juste-une-illusion",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/ku7zVdj7yUZn71cG6YvCoC3Rxjm.jpg",
+        "tmdb": {
+          "tmdbId": 1404684,
+          "posterPath": "/ku7zVdj7yUZn71cG6YvCoC3Rxjm.jpg"
+        }
+      }
+    },
+    {
+      "guid": "97fc7af9-fe7b-4746-8a72-e703987c0c1d",
+      "type": "removed",
+      "filmId": "HO00000931",
+      "createdAt": "2026-12-15T05:00:52.423Z",
+      "snapshot": {
+        "id": "HO00000931",
+        "title": "Wildwood",
+        "shortSynopsis": "Tras el secuestro de su hermano bebé por unos cuervos, una adolescente decidida y su inesperado compañero emprenden un rescate en un bosque encantado cerca de Portland.",
+        "releaseDate": "2026-10-29",
+        "runtimeInMinutes": 132,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Animación",
+          "Drama"
+        ],
+        "director": "Travis Knight",
+        "webUrl": "https://www.cinecolombia.com/peliculas/wildwood",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
+        "tmdb": {
+          "tmdbId": 791523,
+          "posterPath": "/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg"
+        }
+      }
     }
   ]
 }

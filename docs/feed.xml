@@ -7,6 +7,22 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>En cartelera: Tiempos de Ilusión</title>
+      <link>https://www.cinecolombia.com/peliculas/juste-une-illusion</link>
+      <guid isPermaLink="false">4348e340-8b91-45ff-9988-abbdfe679b5e</guid>
+      <pubDate>Tue, 15 Dec 2026 05:00:52 GMT</pubDate>
+      <description>1985, afueras de París: un niño de 12 años, con un hermano distante y padres en conflicto, crece entre risas y torpezas, descubre el amor y enfrenta el mundo adulto.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/ku7zVdj7yUZn71cG6YvCoC3Rxjm.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Ya no disponible: Wildwood</title>
+      <link>https://www.cinecolombia.com/peliculas/wildwood</link>
+      <guid isPermaLink="false">97fc7af9-fe7b-4746-8a72-e703987c0c1d</guid>
+      <pubDate>Tue, 15 Dec 2026 05:00:52 GMT</pubDate>
+      <description>Tras el secuestro de su hermano bebé por unos cuervos, una adolescente decidida y su inesperado compañero emprenden un rescate en un bosque encantado cerca de Portland.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg" medium="image" />
+    </item>
+    <item>
       <title>Ya no disponible: El Lago de los Cisnes</title>
       <link>https://www.cinecolombia.com/peliculas/le-lac-des-cygnes</link>
       <guid isPermaLink="false">32f3cd0b-c4bc-4a5a-8f3d-ee52d412ec97</guid>
@@ -771,22 +787,6 @@
       <pubDate>Thu, 19 Nov 2026 11:00:54 GMT</pubDate>
       <description>Los ladrones de bancos están publicando sus atracos en las redes sociales, lo que provoca que la policía los persiga.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/iHqjtNxzLmfWei4poUdckHmsBBz.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: Rapido y Furioso</title>
-      <link>https://www.cinecolombia.com/peliculas/the-fast-and-the-furious-25th-anniversary</link>
-      <guid isPermaLink="false">b73e8f88-bac9-4a25-81b9-6cddd0ce4baf</guid>
-      <pubDate>Thu, 19 Nov 2026 11:00:54 GMT</pubDate>
-      <description>En las calles de Los Ángeles, Dominic Toretto (Vin Diesel) y Johnny Tran (Rick Yune) dominan las carreras, hasta que llega un detective (Paul Walker) decidido a ganar.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/9FBbiTAfBkTLYbqVux9ycqed5vz.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: Babystar</title>
-      <link>https://www.cinecolombia.com/peliculas/babystar</link>
-      <guid isPermaLink="false">94ef17c2-7aed-4f53-99d0-316ffba52d8e</guid>
-      <pubDate>Thu, 19 Nov 2026 11:00:54 GMT</pubDate>
-      <description>Luca, adolescente criada ante las cámaras de una familia de vloggers, descubre que fue estrella y víctima del negocio familiar y busca su identidad y libertad.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/tmcgngRJvI8D1Y18ls7yv2XY8dP.jpg" medium="image" />
     </item>
   </channel>
 </rss>

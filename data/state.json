@@ -423,8 +423,7 @@
           ],
           "showtimeAttributeIds": [
             "0000000004",
-            "0000000007",
-            "0000000008"
+            "0000000007"
           ]
         }
       ],
@@ -1074,40 +1073,6 @@
       }
     },
     {
-      "id": "HO00000931",
-      "title": "Wildwood",
-      "shortSynopsis": "Tras el secuestro de su hermano bebé por unos cuervos, una adolescente decidida y su inesperado compañero emprenden un rescate en un bosque encantado cerca de Portland.",
-      "releaseDate": "2026-10-29",
-      "runtimeInMinutes": 132,
-      "censorRating": "+12 Años",
-      "genres": [
-        "Animación",
-        "Drama"
-      ],
-      "director": "Travis Knight",
-      "webUrl": "https://www.cinecolombia.com/peliculas/wildwood",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000007"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
-      "tmdb": {
-        "tmdbId": 791523,
-        "posterPath": "/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg"
-      }
-    },
-    {
       "id": "HO00000932",
       "title": "Hechizo: Bienvenidos a Hexe",
       "shortSynopsis": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico",
@@ -1451,7 +1416,6 @@
           ],
           "showtimeAttributeIds": [
             "0000000004",
-            "0000000007",
             "0000000008"
           ]
         }
@@ -1569,13 +1533,19 @@
       "director": "Olivier Nakache",
       "webUrl": "https://www.cinecolombia.com/peliculas/juste-une-illusion",
       "categories": [
-        "ComingSoon"
+        "AdvanceBooking",
+        "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "ComingSoon"
+            "AdvanceBooking",
+            "NowShowing"
+          ],
+          "showtimeAttributeIds": [
+            "0000000004",
+            "0000000008"
           ]
         }
       ],
@@ -3302,8 +3272,8 @@
     }
   },
   "missingRuns": {
-    "HO00000931": 1
+    "HO00000964": 1
   },
   "pendingCategoryLosses": {},
-  "lastRun": "2026-12-14T23:00:48.620Z"
+  "lastRun": "2026-12-15T05:00:52.425Z"
 }

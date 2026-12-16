@@ -7,6 +7,37 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pronto: Mu-Ki-Ra</title>
+      <link>https://www.cinecolombia.com/peliculas/mu-ki-ra</link>
+      <guid isPermaLink="false">0e129964-f447-4ca1-a50c-c97e3e072366</guid>
+      <pubDate>Wed, 16 Dec 2026 23:00:17 GMT</pubDate>
+      <description>Cleo, de 13 años, se adentra en la selva con Iolo, una anciana mágica, y una osa hormiguera para atrapar al monstruo Mukira y recuperar a su hermano Martín.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/arJSTCDZ1Q34c6aXZxZJF9XuhhQ.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Pronto: Grin: El Juego de la Ouija</title>
+      <link>https://www.cinecolombia.com/peliculas/grin</link>
+      <guid isPermaLink="false">6cf8ec92-f0dd-4759-b960-3ef9aa601029</guid>
+      <pubDate>Wed, 16 Dec 2026 23:00:17 GMT</pubDate>
+      <description>En la reunión anual de los Finch, el juego de mesa Grin libera un demonio que persigue a quienes esconden pecados. Eva y Ben deben destruirlo antes de que los consuma.</description>
+    </item>
+    <item>
+      <title>Pronto: El Nacimiento de Cristo</title>
+      <link>https://www.cinecolombia.com/peliculas/zero-a-d-the-birth-of-christ</link>
+      <guid isPermaLink="false">5e350974-c0ac-4da7-ba5d-658d422019b0</guid>
+      <pubDate>Wed, 16 Dec 2026 23:00:17 GMT</pubDate>
+      <description>En un imperio en decadencia, el nacimiento de Jesús desata el temor de Herodes, que ordena matar a los inocentes. María debe proteger a su hijo en una épica sobre la fe.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/pMwZH2IF5fJvuVGPeQVL9wvinsZ.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Pronto: Cómo entrenar a tu dragón 2</title>
+      <link>https://www.cinecolombia.com/peliculas/how-to-train-your-dragon-2</link>
+      <guid isPermaLink="false">b3bd16a0-8ea6-474b-abc5-9862be047898</guid>
+      <pubDate>Wed, 16 Dec 2026 23:00:17 GMT</pubDate>
+      <description>Hipo (Mason Thames) y Chimuelo hallan un santuario de dragones y a su madre Valka, pero un vengativo señor de la guerra forma un ejército contra la paz de Berk.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/y5wWE6lvoEW3z23YtUDZ768AcnY.jpg" medium="image" />
+    </item>
+    <item>
       <title>Ya no disponible: Noche Sin Paz 2</title>
       <link>https://www.cinecolombia.com/peliculas/violent-night-2</link>
       <guid isPermaLink="false">2fcecaaf-2598-420e-a154-237c376b90ab</guid>
@@ -755,37 +786,6 @@
       <pubDate>Wed, 25 Nov 2026 05:00:51 GMT</pubDate>
       <description>Una antigua epopeya cuenta cómo el matrimonio y el exilio de un joven príncipe y una princesa inician un viaje legendario de amor, deber y destino ante grandes desafíos.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Habitación Nº13</title>
-      <link>https://www.cinecolombia.com/peliculas/hemmet</link>
-      <guid isPermaLink="false">626865f8-5d49-4b44-95c8-3ef2029c0304</guid>
-      <pubDate>Wed, 25 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Joel vuelve a regañadientes a su casa de infancia para ayudar a su madre, que sobrevivió a un ictus tras morir clínicamente, y cree que algo la siguió desde el más allá.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/rfHw9mo98yeFF5RanQ542i8799O.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: El Bulo</title>
-      <link>https://www.cinecolombia.com/peliculas/el-bulo</link>
-      <guid isPermaLink="false">7c3fec7f-4b95-4388-8055-c8883b67328c</guid>
-      <pubDate>Wed, 25 Nov 2026 05:00:51 GMT</pubDate>
-      <description>La noche en que una pareja decide separarse, la ciudad estalla. Obligados a seguir juntos, descubren secretos más peligrosos que las calles. Del director de Medusa.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/ciIms1NcRFiCjWwJ43u6ZhcXzcW.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Cómo limpiar una casa en 10 pasos fáciles</title>
-      <link>https://www.cinecolombia.com/peliculas/como-limpiar-una-casa-en-10-pasos-faciles</link>
-      <guid isPermaLink="false">00bf553e-4ea4-4dd6-9230-958ae0572479</guid>
-      <pubDate>Wed, 25 Nov 2026 05:00:51 GMT</pubDate>
-      <description>En 1998, Beatriz dejó Colombia y a sus hijos para limpiar casas en EE. UU. Décadas después, su hija cineasta le pregunta qué quiso ser, y ella pasa al centro.</description>
-    </item>
-    <item>
-      <title>En cartelera: La Perra</title>
-      <link>https://www.cinecolombia.com/peliculas/la-perra</link>
-      <guid isPermaLink="false">d5074194-7d7f-483f-8754-6913ab3f8dfb</guid>
-      <pubDate>Wed, 25 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Una mujer que vive sola en una isla chilena encuentra un cachorro abandonado y lo llama Yuri, nombre pensado para una hija que nunca tuvo, y busca sanar su pasado.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/7NnGuz9mXhr6HkOAS0AyYgkAPZQ.jpg" medium="image" />
     </item>
   </channel>
 </rss>

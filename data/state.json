@@ -40,7 +40,7 @@
       "id": "HO00000596",
       "title": "Dune: Parte 3",
       "shortSynopsis": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vid",
-      "releaseDate": "2026-12-17",
+      "releaseDate": "2026-12-16",
       "runtimeInMinutes": 166,
       "censorRating": "+12 Años",
       "genres": [
@@ -51,19 +51,16 @@
       "director": "Denis Villeneuve",
       "webUrl": "https://www.cinecolombia.com/peliculas/dune-part-three",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
             "0000000004",
-            "0000000005",
             "0000000007",
             "0000000008",
             "0000000009",
@@ -745,7 +742,7 @@
       "id": "HO00000878",
       "title": "Avengers: Doomsday",
       "shortSynopsis": "En 'Avengers: Doomsday', héroes de tres universos distintos chocan en un curso mortal y enfrentan una amenaza existencial sin precedentes.\n",
-      "releaseDate": "2026-12-17",
+      "releaseDate": "2026-12-16",
       "runtimeInMinutes": 151,
       "censorRating": "+12 Años",
       "genres": [
@@ -756,14 +753,12 @@
       "director": "Anthony Russo",
       "webUrl": "https://www.cinecolombia.com/peliculas/avengers-doomsday",
       "categories": [
-        "AdvanceBooking",
         "NowShowing"
       ],
       "availabilityRows": [
         {
           "siteId": null,
           "categories": [
-            "AdvanceBooking",
             "NowShowing"
           ],
           "showtimeAttributeIds": [
@@ -1507,7 +1502,8 @@
           "showtimeAttributeIds": [
             "0000000004",
             "0000000007",
-            "0000000008"
+            "0000000008",
+            "0000000009"
           ]
         }
       ],
@@ -1928,6 +1924,122 @@
       "tmdb": {
         "tmdbId": 1599230,
         "posterPath": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg"
+      }
+    },
+    {
+      "id": "HO00000989",
+      "title": "Mu-Ki-Ra",
+      "shortSynopsis": "Cleo, de 13 años, se adentra en la selva con Iolo, una anciana mágica, y una osa hormiguera para atrapar al monstruo Mukira y recuperar a su hermano Martín.",
+      "releaseDate": "2027-01-14",
+      "runtimeInMinutes": 82,
+      "censorRating": "Todos",
+      "genres": [
+        "Aventura",
+        "Musical"
+      ],
+      "director": "Estefanía Piñeres Duque",
+      "webUrl": "https://www.cinecolombia.com/peliculas/mu-ki-ra",
+      "categories": [
+        "ComingSoon"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "ComingSoon"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/arJSTCDZ1Q34c6aXZxZJF9XuhhQ.jpg",
+      "tmdb": {
+        "tmdbId": 1446898,
+        "posterPath": "/arJSTCDZ1Q34c6aXZxZJF9XuhhQ.jpg"
+      }
+    },
+    {
+      "id": "HO00000990",
+      "title": "Grin: El Juego de la Ouija",
+      "shortSynopsis": "En la reunión anual de los Finch, el juego de mesa Grin libera un demonio que persigue a quienes esconden pecados. Eva y Ben deben destruirlo antes de que los consuma.",
+      "releaseDate": "2027-01-28",
+      "runtimeInMinutes": 81,
+      "censorRating": "Pendiente",
+      "genres": [
+        "Terror"
+      ],
+      "director": "Lawrence Fowler",
+      "webUrl": "https://www.cinecolombia.com/peliculas/grin",
+      "categories": [
+        "ComingSoon"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "ComingSoon"
+          ]
+        }
+      ],
+      "posterUrl": null
+    },
+    {
+      "id": "HO00000991",
+      "title": "El Nacimiento de Cristo",
+      "shortSynopsis": "En un imperio en decadencia, el nacimiento de Jesús desata el temor de Herodes, que ordena matar a los inocentes. María debe proteger a su hijo en una épica sobre la fe.",
+      "releaseDate": "2027-02-11",
+      "runtimeInMinutes": 115,
+      "censorRating": "Pendiente",
+      "genres": [
+        "Drama",
+        "Suspenso"
+      ],
+      "director": "Alejandro Monteverde",
+      "webUrl": "https://www.cinecolombia.com/peliculas/zero-a-d-the-birth-of-christ",
+      "categories": [
+        "ComingSoon"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "ComingSoon"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/pMwZH2IF5fJvuVGPeQVL9wvinsZ.jpg",
+      "tmdb": {
+        "tmdbId": 1408207,
+        "posterPath": "/pMwZH2IF5fJvuVGPeQVL9wvinsZ.jpg"
+      }
+    },
+    {
+      "id": "HO00000992",
+      "title": "Cómo entrenar a tu dragón 2",
+      "shortSynopsis": "Hipo (Mason Thames) y Chimuelo hallan un santuario de dragones y a su madre Valka, pero un vengativo señor de la guerra forma un ejército contra la paz de Berk.",
+      "releaseDate": "2027-06-10",
+      "runtimeInMinutes": 102,
+      "censorRating": "Todos",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Comedia"
+      ],
+      "director": "Dean DeBlois",
+      "webUrl": "https://www.cinecolombia.com/peliculas/how-to-train-your-dragon-2",
+      "categories": [
+        "ComingSoon"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "ComingSoon"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/y5wWE6lvoEW3z23YtUDZ768AcnY.jpg",
+      "tmdb": {
+        "tmdbId": 1458319,
+        "posterPath": "/y5wWE6lvoEW3z23YtUDZ768AcnY.jpg"
       }
     }
   ],
@@ -3163,12 +3275,32 @@
     "HO00000987": {
       "tmdbId": 1599230,
       "posterPath": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg"
+    },
+    "HO00000989": {
+      "tmdbId": 1446898,
+      "posterPath": "/arJSTCDZ1Q34c6aXZxZJF9XuhhQ.jpg"
+    },
+    "HO00000991": {
+      "tmdbId": 1408207,
+      "posterPath": "/pMwZH2IF5fJvuVGPeQVL9wvinsZ.jpg"
+    },
+    "HO00000992": {
+      "tmdbId": 1458319,
+      "posterPath": "/y5wWE6lvoEW3z23YtUDZ768AcnY.jpg"
     }
   },
   "missingRuns": {
-    "HO00000640": 1,
-    "HO00000932": 1
+    "HO00000940": 1,
+    "HO00000962": 1,
+    "HO00000979": 1
   },
-  "pendingCategoryLosses": {},
-  "lastRun": "2026-12-16T17:00:12.413Z"
+  "pendingCategoryLosses": {
+    "HO00000596": {
+      "AdvanceBooking": 1
+    },
+    "HO00000878": {
+      "AdvanceBooking": 1
+    }
+  },
+  "lastRun": "2026-12-16T23:00:17.737Z"
 }

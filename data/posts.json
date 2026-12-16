@@ -31169,6 +31169,146 @@
           "posterPath": "/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg"
         }
       }
+    },
+    {
+      "guid": "0e129964-f447-4ca1-a50c-c97e3e072366",
+      "type": "added",
+      "filmId": "HO00000989",
+      "createdAt": "2026-12-16T23:00:17.735Z",
+      "snapshot": {
+        "id": "HO00000989",
+        "title": "Mu-Ki-Ra",
+        "shortSynopsis": "Cleo, de 13 años, se adentra en la selva con Iolo, una anciana mágica, y una osa hormiguera para atrapar al monstruo Mukira y recuperar a su hermano Martín.",
+        "releaseDate": "2027-01-14",
+        "runtimeInMinutes": 82,
+        "censorRating": "Todos",
+        "genres": [
+          "Aventura",
+          "Musical"
+        ],
+        "director": "Estefanía Piñeres Duque",
+        "webUrl": "https://www.cinecolombia.com/peliculas/mu-ki-ra",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/arJSTCDZ1Q34c6aXZxZJF9XuhhQ.jpg",
+        "tmdb": {
+          "tmdbId": 1446898,
+          "posterPath": "/arJSTCDZ1Q34c6aXZxZJF9XuhhQ.jpg"
+        }
+      }
+    },
+    {
+      "guid": "6cf8ec92-f0dd-4759-b960-3ef9aa601029",
+      "type": "added",
+      "filmId": "HO00000990",
+      "createdAt": "2026-12-16T23:00:17.735Z",
+      "snapshot": {
+        "id": "HO00000990",
+        "title": "Grin: El Juego de la Ouija",
+        "shortSynopsis": "En la reunión anual de los Finch, el juego de mesa Grin libera un demonio que persigue a quienes esconden pecados. Eva y Ben deben destruirlo antes de que los consuma.",
+        "releaseDate": "2027-01-28",
+        "runtimeInMinutes": 81,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Terror"
+        ],
+        "director": "Lawrence Fowler",
+        "webUrl": "https://www.cinecolombia.com/peliculas/grin",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
+    },
+    {
+      "guid": "5e350974-c0ac-4da7-ba5d-658d422019b0",
+      "type": "added",
+      "filmId": "HO00000991",
+      "createdAt": "2026-12-16T23:00:17.735Z",
+      "snapshot": {
+        "id": "HO00000991",
+        "title": "El Nacimiento de Cristo",
+        "shortSynopsis": "En un imperio en decadencia, el nacimiento de Jesús desata el temor de Herodes, que ordena matar a los inocentes. María debe proteger a su hijo en una épica sobre la fe.",
+        "releaseDate": "2027-02-11",
+        "runtimeInMinutes": 115,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Drama",
+          "Suspenso"
+        ],
+        "director": "Alejandro Monteverde",
+        "webUrl": "https://www.cinecolombia.com/peliculas/zero-a-d-the-birth-of-christ",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/pMwZH2IF5fJvuVGPeQVL9wvinsZ.jpg",
+        "tmdb": {
+          "tmdbId": 1408207,
+          "posterPath": "/pMwZH2IF5fJvuVGPeQVL9wvinsZ.jpg"
+        }
+      }
+    },
+    {
+      "guid": "b3bd16a0-8ea6-474b-abc5-9862be047898",
+      "type": "added",
+      "filmId": "HO00000992",
+      "createdAt": "2026-12-16T23:00:17.735Z",
+      "snapshot": {
+        "id": "HO00000992",
+        "title": "Cómo entrenar a tu dragón 2",
+        "shortSynopsis": "Hipo (Mason Thames) y Chimuelo hallan un santuario de dragones y a su madre Valka, pero un vengativo señor de la guerra forma un ejército contra la paz de Berk.",
+        "releaseDate": "2027-06-10",
+        "runtimeInMinutes": 102,
+        "censorRating": "Todos",
+        "genres": [
+          "Acción",
+          "Aventura",
+          "Comedia"
+        ],
+        "director": "Dean DeBlois",
+        "webUrl": "https://www.cinecolombia.com/peliculas/how-to-train-your-dragon-2",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/y5wWE6lvoEW3z23YtUDZ768AcnY.jpg",
+        "tmdb": {
+          "tmdbId": 1458319,
+          "posterPath": "/y5wWE6lvoEW3z23YtUDZ768AcnY.jpg"
+        }
+      }
     }
   ]
 }

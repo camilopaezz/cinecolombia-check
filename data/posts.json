@@ -30591,6 +30591,263 @@
         ],
         "posterUrl": null
       }
+    },
+    {
+      "guid": "80ee2983-dc7a-4ac3-9e5c-e6a1d5970320",
+      "type": "added",
+      "filmId": "HO00000952",
+      "createdAt": "2026-12-16T05:00:49.732Z",
+      "snapshot": {
+        "id": "HO00000952",
+        "title": "Buffalo Kids",
+        "shortSynopsis": "Los hermanos huérfanos Tom y Mary llegan a Nueva York en el siglo XIX y viajan de polizones por el Salvaje Oeste, donde conocen a Nick y enfrentan a malvados villanos.",
+        "releaseDate": "2027-02-25",
+        "runtimeInMinutes": 82,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Animación",
+          "Aventura"
+        ],
+        "director": "Juan Jesús García Galocha",
+        "webUrl": "https://www.cinecolombia.com/peliculas/buffalo-kids",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/nRWiUth8Cr5bG9AQkDZHoAS25CW.jpg",
+        "tmdb": {
+          "tmdbId": 1154304,
+          "posterPath": "/nRWiUth8Cr5bG9AQkDZHoAS25CW.jpg"
+        }
+      }
+    },
+    {
+      "guid": "9461e171-21db-4807-87a3-328b17b5539f",
+      "type": "added",
+      "filmId": "HO00000983",
+      "createdAt": "2026-12-16T05:00:49.732Z",
+      "snapshot": {
+        "id": "HO00000983",
+        "title": "Sanguine",
+        "shortSynopsis": "Margot, estudiante de medicina en urgencias, atiende a jóvenes con síntomas inexplicables y descubre con horror que su cuerpo empieza a replicar esa misma patología.",
+        "releaseDate": "2027-01-21",
+        "runtimeInMinutes": 103,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Terror"
+        ],
+        "director": "Marion Le Corroller",
+        "webUrl": "https://www.cinecolombia.com/peliculas/sanguine",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/dAOiih0oNEYWYGmBaXryakDtsDI.jpg",
+        "tmdb": {
+          "tmdbId": 1468846,
+          "posterPath": "/dAOiih0oNEYWYGmBaXryakDtsDI.jpg"
+        }
+      }
+    },
+    {
+      "guid": "01c1b423-ca29-4527-b36c-ecdb44754c2f",
+      "type": "added",
+      "filmId": "HO00000984",
+      "createdAt": "2026-12-16T05:00:49.732Z",
+      "snapshot": {
+        "id": "HO00000984",
+        "title": "Monstruo Gentil",
+        "shortSynopsis": "Una pianista y su familia se mudan al campo en busca de calma, pero un secreto devastador sobre su pareja la obliga a cuestionarlo todo en este thriller psicológico.",
+        "releaseDate": "2027-02-18",
+        "runtimeInMinutes": 115,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Drama"
+        ],
+        "director": "Marie Kreutzer",
+        "webUrl": "https://www.cinecolombia.com/peliculas/gentle-monster",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/br2GebsxEsK6cpUgMIQFOBMJcVY.jpg",
+        "tmdb": {
+          "tmdbId": 1473148,
+          "posterPath": "/br2GebsxEsK6cpUgMIQFOBMJcVY.jpg"
+        }
+      }
+    },
+    {
+      "guid": "1f0b9d26-0a5b-41c5-b921-db0bffbadd67",
+      "type": "added",
+      "filmId": "HO00000985",
+      "createdAt": "2026-12-16T05:00:49.732Z",
+      "snapshot": {
+        "id": "HO00000985",
+        "title": "Rose",
+        "shortSynopsis": "Un misterioso soldado llega a una aldea alemana del siglo XVII en busca de una nueva vida, pero un secreto sobre su identidad lo amenaza. Sandra Hüller, Oso de Plata.",
+        "releaseDate": "2027-01-28",
+        "runtimeInMinutes": 94,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Drama",
+          "Historia"
+        ],
+        "director": "Markus Schleinzer",
+        "webUrl": "https://www.cinecolombia.com/peliculas/rose",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/3myAuZIQdQNrAXpQKA4zk5Z163s.jpg",
+        "tmdb": {
+          "tmdbId": 1176962,
+          "posterPath": "/3myAuZIQdQNrAXpQKA4zk5Z163s.jpg"
+        }
+      }
+    },
+    {
+      "guid": "c21675b5-8e27-4c41-af52-37dc9a057a4f",
+      "type": "added",
+      "filmId": "HO00000986",
+      "createdAt": "2026-12-16T05:00:49.732Z",
+      "snapshot": {
+        "id": "HO00000986",
+        "title": "El Sentido de la Vida",
+        "shortSynopsis": "En París, Marie-Lou (Virginie Efira), directora de una residencia, conoce a Mari (Tao Okamoto), directora de teatro con cáncer, y entre ambas nace una profunda amistad.",
+        "releaseDate": "2027-02-04",
+        "runtimeInMinutes": 196,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Drama"
+        ],
+        "director": "Ryûsuke Hamaguchi",
+        "webUrl": "https://www.cinecolombia.com/peliculas/soudain",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg",
+        "tmdb": {
+          "tmdbId": 1476614,
+          "posterPath": "/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg"
+        }
+      }
+    },
+    {
+      "guid": "33498cad-8b8d-4424-b563-2116b7c0c465",
+      "type": "added",
+      "filmId": "HO00000987",
+      "createdAt": "2026-12-16T05:00:49.732Z",
+      "snapshot": {
+        "id": "HO00000987",
+        "title": "Elsinore",
+        "shortSynopsis": "Historia poderosa e inspiradora del actor Ian Charleson, que enfrentó enormes dificultades mientras se preparaba para la interpretación de su vida en Hamlet, en Londres.",
+        "releaseDate": "2027-01-21",
+        "runtimeInMinutes": 111,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Biografía",
+          "Drama"
+        ],
+        "director": "Simon Stone",
+        "webUrl": "https://www.cinecolombia.com/peliculas/elsinore",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+        "tmdb": {
+          "tmdbId": 1599230,
+          "posterPath": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg"
+        }
+      }
+    },
+    {
+      "guid": "a73e6719-0924-4e7f-bd1c-819b2eafb29c",
+      "type": "now-in-theaters",
+      "filmId": "HO00000969",
+      "createdAt": "2026-12-16T05:00:49.732Z",
+      "snapshot": {
+        "id": "HO00000969",
+        "title": "Jumanji: En el Mundo Real",
+        "shortSynopsis": "Esta Navidad, Dwayne Johnson, Kevin Hart, Jack Black y Karen Gillan cierran la trilogía en Jumanji: Open World, donde el juego sale de su consola y desata el caos.",
+        "releaseDate": "2026-12-25",
+        "runtimeInMinutes": 126,
+        "censorRating": "+7 Años",
+        "genres": [
+          "Acción",
+          "Aventura",
+          "Comedia"
+        ],
+        "director": "Jake Kasdan",
+        "webUrl": "https://www.cinecolombia.com/peliculas/jumanji-open-world",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/r4C2q6ejnjGmi55WEZtHSFqwFE.jpg",
+        "tmdb": {
+          "tmdbId": 1260649,
+          "posterPath": "/r4C2q6ejnjGmi55WEZtHSFqwFE.jpg"
+        }
+      }
     }
   ]
 }

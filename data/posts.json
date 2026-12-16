@@ -30848,6 +30848,327 @@
           "posterPath": "/r4C2q6ejnjGmi55WEZtHSFqwFE.jpg"
         }
       }
+    },
+    {
+      "guid": "2fcecaaf-2598-420e-a154-237c376b90ab",
+      "type": "removed",
+      "filmId": "HO00000743",
+      "createdAt": "2026-12-16T11:00:23.830Z",
+      "snapshot": {
+        "id": "HO00000743",
+        "title": "Noche Sin Paz 2",
+        "shortSynopsis": "Santa Claus deberá recuperar el espíritu navideño y sus poderes para enfrentarse a un despiadado gánster que amenaza a toda una comunidad.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 110,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Acción",
+          "Comedia"
+        ],
+        "director": "Tommy Wirkola",
+        "webUrl": "https://www.cinecolombia.com/peliculas/violent-night-2",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/wKgTxSjVZBjtTzK1wEXkLffaWC1.jpg",
+        "tmdb": {
+          "tmdbId": 1078446,
+          "posterPath": "/wKgTxSjVZBjtTzK1wEXkLffaWC1.jpg"
+        }
+      }
+    },
+    {
+      "guid": "1018df51-514b-42b4-94b0-82044c7221ed",
+      "type": "removed",
+      "filmId": "HO00000902",
+      "createdAt": "2026-12-16T11:00:23.830Z",
+      "snapshot": {
+        "id": "HO00000902",
+        "title": "Ebenezer",
+        "shortSynopsis": "Historia de fantasmas en el Londres de Dickens: un hombre emprende un viaje sobrenatural para enfrentar su pasado, presente y futuro y lucha por una segunda oportunidad.",
+        "releaseDate": "2026-11-12",
+        "runtimeInMinutes": 115,
+        "censorRating": "+7 Años",
+        "genres": [
+          "Fantasía"
+        ],
+        "director": "Ti West",
+        "webUrl": "https://www.cinecolombia.com/peliculas/ebenezer",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+        "tmdb": {
+          "tmdbId": 1567605,
+          "posterPath": "/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg"
+        }
+      }
+    },
+    {
+      "guid": "455fbc54-ed9b-4027-8408-0b82ef3dadc8",
+      "type": "removed",
+      "filmId": "HO00000943",
+      "createdAt": "2026-12-16T11:00:23.830Z",
+      "snapshot": {
+        "id": "HO00000943",
+        "title": "El Ritual del Nahual",
+        "shortSynopsis": "En San Luis Potosí, unos curanderos salvan al fugitivo herido Gabriel en un pueblo temeroso, mientras un oficial federal investiga asesinatos de niños.",
+        "releaseDate": "2026-12-10",
+        "runtimeInMinutes": 80,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Terror"
+        ],
+        "director": "Carlos Matienzo Serment",
+        "webUrl": "https://www.cinecolombia.com/peliculas/el-ritual-del-nahual",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000006"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/jzptoegNetnake7ZCPzeeolXj3q.jpg",
+        "tmdb": {
+          "tmdbId": 1600571,
+          "posterPath": "/jzptoegNetnake7ZCPzeeolXj3q.jpg"
+        }
+      }
+    },
+    {
+      "guid": "b179b18d-eb48-4f50-839b-bcc0a08d7499",
+      "type": "removed",
+      "filmId": "HO00000959",
+      "createdAt": "2026-12-16T11:00:23.830Z",
+      "snapshot": {
+        "id": "HO00000959",
+        "title": "Pícaros: La vida o el dinero",
+        "shortSynopsis": "Una maleta con dinero pasa de mano en mano y destruye la vida de quien la toca, salvo la de El Mago, que se ríe del valor del dinero. Una comedia coral sobre la codicia.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 110,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Comedia",
+          "Suspenso"
+        ],
+        "director": "Diego Rendón",
+        "webUrl": "https://www.cinecolombia.com/peliculas/picaros-la-vida-o-el-dinero",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000006"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
+    },
+    {
+      "guid": "8a3c4217-f639-4d4b-83b7-0b2f93e1f753",
+      "type": "removed",
+      "filmId": "HO00000968",
+      "createdAt": "2026-12-16T11:00:23.830Z",
+      "snapshot": {
+        "id": "HO00000968",
+        "title": "Spider-Man:Un Nuevo Día",
+        "shortSynopsis": "Versión extendida, Spider-Man: [Brand New] Brand New Day, con escenas inéditas, entre ellas Rosario Dawson como Night Nurse, y más sorpresas del regreso de Peter Parker.",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 155,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Acción",
+          "Aventura"
+        ],
+        "director": "Destin Daniel Cretton",
+        "webUrl": "https://www.cinecolombia.com/peliculas/spider-man-brand-new-new-day",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+        "tmdb": {
+          "tmdbId": 969681,
+          "posterPath": "/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg"
+        }
+      }
+    },
+    {
+      "guid": "fed9fd4e-d976-4092-b20b-fe42aa629fc7",
+      "type": "removed",
+      "filmId": "HO00000980",
+      "createdAt": "2026-12-16T11:00:23.830Z",
+      "snapshot": {
+        "id": "HO00000980",
+        "title": "One Piece Doble Aventura",
+        "shortSynopsis": "Dos películas originales de ONE PIECE llegan por primera vez a cines de Latinoamérica: Aventura en la Isla Espiral y El Reino de Chopper, más 2 cortometrajes de regalo.",
+        "releaseDate": "2026-12-10",
+        "runtimeInMinutes": 126,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Animación",
+          "Aventura",
+          "Comedia"
+        ],
+        "director": "Atsuji Shimizu",
+        "webUrl": "https://www.cinecolombia.com/peliculas/one-piece-double-adventure",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": null,
+        "tmdb": {
+          "tmdbId": 1858632,
+          "posterPath": null
+        }
+      }
+    },
+    {
+      "guid": "1eb1ed54-618e-4d6d-b78a-c1bf45767588",
+      "type": "removed",
+      "filmId": "HO00000981",
+      "createdAt": "2026-12-16T11:00:23.830Z",
+      "snapshot": {
+        "id": "HO00000981",
+        "title": "El  Angel Guardian",
+        "shortSynopsis": "Un ingeniero de sistemas de armas y ex Boina Verde protege a sus vecinos de Wyoming contra una corporación despiadada que amenaza su comunidad rural.",
+        "releaseDate": "2026-12-10",
+        "runtimeInMinutes": 90,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Acción",
+          "Drama"
+        ],
+        "director": "William Eubank",
+        "webUrl": "https://www.cinecolombia.com/peliculas/the-ghost-soldier",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
+        "tmdb": {
+          "tmdbId": 1562642,
+          "posterPath": "/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg"
+        }
+      }
+    },
+    {
+      "guid": "07a0fedd-6827-49f1-b759-bd329ff1bcce",
+      "type": "removed",
+      "filmId": "HO00000982",
+      "createdAt": "2026-12-16T11:00:23.830Z",
+      "snapshot": {
+        "id": "HO00000982",
+        "title": "Godzilla Minus Zero / Minus Color",
+        "shortSynopsis": "En 1949, dos años después de Godzilla Minus One, la familia Shikishima enfrenta una nueva calamidad. La versión Minus Color llega en blanco y negro, cuadro por cuadro.",
+        "releaseDate": "2026-12-10",
+        "runtimeInMinutes": 135,
+        "censorRating": "+12 Años",
+        "genres": [
+          "Acción",
+          "Aventura",
+          "Drama"
+        ],
+        "director": "Takashi Yamazaki",
+        "webUrl": "https://www.cinecolombia.com/peliculas/godzilla-minus-zero-minus-color",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000007",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
+        "tmdb": {
+          "tmdbId": 940721,
+          "posterPath": "/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg"
+        }
+      }
     }
   ]
 }

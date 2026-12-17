@@ -3120,10 +3120,6 @@
     }
   },
   "missingRuns": {},
-  "pendingCategoryLosses": {
-    "HO00000963": {
-      "AdvanceBooking": 1
-    }
-  },
-  "lastRun": "2026-12-17T11:00:10.346Z"
+  "pendingCategoryLosses": {},
+  "lastRun": "2026-12-17T17:00:20.989Z"
 }

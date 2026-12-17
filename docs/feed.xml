@@ -7,6 +7,38 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pronto: El Gran Debut</title>
+      <link>https://www.cinecolombia.com/peliculas/the-debut</link>
+      <guid isPermaLink="false">e5e0c389-17ff-4d93-b0e7-e2b5aaccdb9c</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:16 GMT</pubDate>
+      <description>Mona Friedman, ama de casa tímida, consigue un papel en un teatro comunitario y se entrega a su personaje, en una divertida batalla con el temperamental director.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/heJUue5EBWExxsLs2q37RNent8f.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Ya no disponible: La Gallina Hen</title>
+      <link>https://www.cinecolombia.com/peliculas/hen</link>
+      <guid isPermaLink="false">044b5482-a436-4e6e-8c6b-b151e830efbc</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:16 GMT</pubDate>
+      <description>Desde la mirada de una gallina en un restaurante costero de Grecia, que protege sus huevos y lucha por sobrevivir, vemos los secretos y conflictos de los humanos.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/o7DvRpbWru66jS9rHbIri3dCyNo.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Ya no disponible: La Perra</title>
+      <link>https://www.cinecolombia.com/peliculas/la-perra</link>
+      <guid isPermaLink="false">caa2ae6a-78ca-4f7b-a74d-aeba2d1f711e</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:16 GMT</pubDate>
+      <description>Una mujer que vive sola en una isla chilena encuentra un cachorro abandonado y lo llama Yuri, nombre pensado para una hija que nunca tuvo, y busca sanar su pasado.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/7NnGuz9mXhr6HkOAS0AyYgkAPZQ.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Ya no disponible: Realmente Amor</title>
+      <link>https://www.cinecolombia.com/peliculas/love-actually</link>
+      <guid isPermaLink="false">80670b1c-863e-4f65-915e-86eab1b7e705</guid>
+      <pubDate>Thu, 17 Dec 2026 05:00:16 GMT</pubDate>
+      <description>En el Londres prenavideño, un primer ministro, un escritor y una vieja estrella del rock viven romances inesperados y segundas oportunidades en esta comedia coral.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/5WtOVkLobHRf4RADiRTkF0js7sR.jpg" medium="image" />
+    </item>
+    <item>
       <title>Pronto: Mu-Ki-Ra</title>
       <link>https://www.cinecolombia.com/peliculas/mu-ki-ra</link>
       <guid isPermaLink="false">0e129964-f447-4ca1-a50c-c97e3e072366</guid>
@@ -753,39 +785,6 @@
       <pubDate>Wed, 25 Nov 2026 05:00:51 GMT</pubDate>
       <description>Este noviembre, Ben Stiller y Robert De Niro se reúnen con Ariana Grande en La Nueva Focker, nuevo capítulo de La Familia de mi Novia, dirigido por John Hamburg.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/gPdzdeehaoaYqxH2rA6yayEDSsS.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: La Caja del Demonio</title>
-      <link>https://www.cinecolombia.com/peliculas/lockbox</link>
-      <guid isPermaLink="false">ed4fe84f-ab04-41a4-8e7d-f8c52d75f970</guid>
-      <pubDate>Wed, 25 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Una mujer lo arriesga todo para proteger a su misterioso primo de una fuerza sobrenatural mortal que lo persigue.
-</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/6feyDUp0QyOqukf2Hf9yXGLurD9.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Hechizo: Bienvenidos a Hexe</title>
-      <link>https://www.cinecolombia.com/peliculas/hexed</link>
-      <guid isPermaLink="false">bfb62873-af72-4a7c-8406-b45de7334b5c</guid>
-      <pubDate>Wed, 25 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: La Gallina Hen</title>
-      <link>https://www.cinecolombia.com/peliculas/hen</link>
-      <guid isPermaLink="false">a2f2f129-77f4-4b98-ae4a-77bff8f27b76</guid>
-      <pubDate>Wed, 25 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Desde la mirada de una gallina en un restaurante costero de Grecia, que protege sus huevos y lucha por sobrevivir, vemos los secretos y conflictos de los humanos.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/o7DvRpbWru66jS9rHbIri3dCyNo.jpg" medium="image" />
-    </item>
-    <item>
-      <title>En cartelera: Ramayana</title>
-      <link>https://www.cinecolombia.com/peliculas/ramayana-rise-of-a-legend</link>
-      <guid isPermaLink="false">5bdff6e5-f5ff-47f6-ac50-9ad2061f6353</guid>
-      <pubDate>Wed, 25 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Una antigua epopeya cuenta cómo el matrimonio y el exilio de un joven príncipe y una princesa inician un viaje legendario de amor, deber y destino ante grandes desafíos.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg" medium="image" />
     </item>
   </channel>
 </rss>

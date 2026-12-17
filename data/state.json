@@ -1094,39 +1094,6 @@
       }
     },
     {
-      "id": "HO00000940",
-      "title": "La Gallina Hen",
-      "shortSynopsis": "Desde la mirada de una gallina en un restaurante costero de Grecia, que protege sus huevos y lucha por sobrevivir, vemos los secretos y conflictos de los humanos.",
-      "releaseDate": "2026-11-26",
-      "runtimeInMinutes": 96,
-      "censorRating": "+12 Años",
-      "genres": [
-        "Drama"
-      ],
-      "director": "György Pálfi",
-      "webUrl": "https://www.cinecolombia.com/peliculas/hen",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000008"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/o7DvRpbWru66jS9rHbIri3dCyNo.jpg",
-      "tmdb": {
-        "tmdbId": 1382513,
-        "posterPath": "/o7DvRpbWru66jS9rHbIri3dCyNo.jpg"
-      }
-    },
-    {
       "id": "HO00000942",
       "title": "Narnia: El Sobrino del Mago",
       "shortSynopsis": "Dos niños hallan un bosque de estanques que llevan a otros mundos. En una ciudad muerta despiertan a una reina que exterminó a su pueblo y la traen sin querer a Londres.",
@@ -1373,39 +1340,6 @@
       "tmdb": {
         "tmdbId": 621304,
         "posterPath": "/rLFfv5izHaV4SsQ50lC3V6OzF99.jpg"
-      }
-    },
-    {
-      "id": "HO00000962",
-      "title": "La Perra",
-      "shortSynopsis": "Una mujer que vive sola en una isla chilena encuentra un cachorro abandonado y lo llama Yuri, nombre pensado para una hija que nunca tuvo, y busca sanar su pasado.",
-      "releaseDate": "2026-11-26",
-      "runtimeInMinutes": 112,
-      "censorRating": "+12 Años",
-      "genres": [
-        "Drama"
-      ],
-      "director": "Dominga Sotomayor",
-      "webUrl": "https://www.cinecolombia.com/peliculas/la-perra",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000006"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/7NnGuz9mXhr6HkOAS0AyYgkAPZQ.jpg",
-      "tmdb": {
-        "tmdbId": 1550622,
-        "posterPath": "/7NnGuz9mXhr6HkOAS0AyYgkAPZQ.jpg"
       }
     },
     {
@@ -1744,42 +1678,6 @@
       }
     },
     {
-      "id": "HO00000979",
-      "title": "Realmente Amor",
-      "shortSynopsis": "En el Londres prenavideño, un primer ministro, un escritor y una vieja estrella del rock viven romances inesperados y segundas oportunidades en esta comedia coral.",
-      "releaseDate": "2026-12-10",
-      "runtimeInMinutes": 135,
-      "censorRating": "+15 Años",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Romance"
-      ],
-      "director": "Richard Curtis",
-      "webUrl": "https://www.cinecolombia.com/peliculas/love-actually",
-      "categories": [
-        "NowShowing"
-      ],
-      "availabilityRows": [
-        {
-          "siteId": null,
-          "categories": [
-            "NowShowing"
-          ],
-          "showtimeAttributeIds": [
-            "0000000004",
-            "0000000007",
-            "0000000008"
-          ]
-        }
-      ],
-      "posterUrl": "https://image.tmdb.org/t/p/w500/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "tmdb": {
-        "tmdbId": 508,
-        "posterPath": "/5WtOVkLobHRf4RADiRTkF0js7sR.jpg"
-      }
-    },
-    {
       "id": "HO00000983",
       "title": "Sanguine",
       "shortSynopsis": "Margot, estudiante de medicina en urgencias, atiende a jóvenes con síntomas inexplicables y descubre con horror que su cuerpo empieza a replicar esa misma patología.",
@@ -1924,6 +1822,36 @@
       "tmdb": {
         "tmdbId": 1599230,
         "posterPath": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg"
+      }
+    },
+    {
+      "id": "HO00000988",
+      "title": "El Gran Debut",
+      "shortSynopsis": "Mona Friedman, ama de casa tímida, consigue un papel en un teatro comunitario y se entrega a su personaje, en una divertida batalla con el temperamental director.",
+      "releaseDate": "2027-01-21",
+      "runtimeInMinutes": 105,
+      "censorRating": "Pendiente",
+      "genres": [
+        "Comedia",
+        "Música"
+      ],
+      "director": "Jesse Eisenberg",
+      "webUrl": "https://www.cinecolombia.com/peliculas/the-debut",
+      "categories": [
+        "ComingSoon"
+      ],
+      "availabilityRows": [
+        {
+          "siteId": null,
+          "categories": [
+            "ComingSoon"
+          ]
+        }
+      ],
+      "posterUrl": "https://image.tmdb.org/t/p/w500/heJUue5EBWExxsLs2q37RNent8f.jpg",
+      "tmdb": {
+        "tmdbId": 1391239,
+        "posterPath": "/heJUue5EBWExxsLs2q37RNent8f.jpg"
       }
     },
     {
@@ -3287,20 +3215,17 @@
     "HO00000992": {
       "tmdbId": 1458319,
       "posterPath": "/y5wWE6lvoEW3z23YtUDZ768AcnY.jpg"
+    },
+    "HO00000988": {
+      "tmdbId": 1391239,
+      "posterPath": "/heJUue5EBWExxsLs2q37RNent8f.jpg"
     }
   },
   "missingRuns": {
-    "HO00000940": 1,
-    "HO00000962": 1,
-    "HO00000979": 1
+    "HO00000886": 1,
+    "HO00000894": 1,
+    "HO00000956": 1
   },
-  "pendingCategoryLosses": {
-    "HO00000596": {
-      "AdvanceBooking": 1
-    },
-    "HO00000878": {
-      "AdvanceBooking": 1
-    }
-  },
-  "lastRun": "2026-12-16T23:00:17.737Z"
+  "pendingCategoryLosses": {},
+  "lastRun": "2026-12-17T05:00:16.467Z"
 }

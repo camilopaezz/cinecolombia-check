@@ -31465,6 +31465,124 @@
           "posterPath": "/5WtOVkLobHRf4RADiRTkF0js7sR.jpg"
         }
       }
+    },
+    {
+      "guid": "21c8e319-30bf-4e9c-a3f7-81edcb13fd81",
+      "type": "removed",
+      "filmId": "HO00000886",
+      "createdAt": "2026-12-17T11:00:10.344Z",
+      "snapshot": {
+        "id": "HO00000886",
+        "title": "Minotauro",
+        "shortSynopsis": "En Rusia, 2022, Gleb ve desmoronarse su vida al descubrir la infidelidad de su esposa. Atrapado entre el poder y su mundo íntimo, se vuelve violento.",
+        "releaseDate": "2026-11-19",
+        "runtimeInMinutes": 140,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Drama"
+        ],
+        "director": "Andrey Zviaguintsev",
+        "webUrl": "https://www.cinecolombia.com/peliculas/minotaur",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": null,
+        "tmdb": {
+          "tmdbId": 1781858,
+          "posterPath": null
+        }
+      }
+    },
+    {
+      "guid": "48c5b879-408e-421e-a8d2-266e708e30f2",
+      "type": "removed",
+      "filmId": "HO00000894",
+      "createdAt": "2026-12-17T11:00:10.344Z",
+      "snapshot": {
+        "id": "HO00000894",
+        "title": "Yo Soy Rocky",
+        "shortSynopsis": "Narra la vida de Sylvester Stallone, un actor desconocido que lucha por su oportunidad de interpretar el papel de su vida: Rocky Balboa.\"",
+        "releaseDate": "2026-11-12",
+        "runtimeInMinutes": 128,
+        "censorRating": "+7 Años",
+        "genres": [
+          "Drama"
+        ],
+        "director": "Peter Farrelly",
+        "webUrl": "https://www.cinecolombia.com/peliculas/i-play-rocky",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/6ItqVHcsb2swkE7ajS6EVCH2mpd.jpg",
+        "tmdb": {
+          "tmdbId": 1286656,
+          "posterPath": "/6ItqVHcsb2swkE7ajS6EVCH2mpd.jpg"
+        }
+      }
+    },
+    {
+      "guid": "26cda468-4a12-4dae-be26-326de5141d11",
+      "type": "removed",
+      "filmId": "HO00000956",
+      "createdAt": "2026-12-17T11:00:10.344Z",
+      "snapshot": {
+        "id": "HO00000956",
+        "title": "La Psicópata",
+        "shortSynopsis": "En 1858, la institutriz psicópata Winifred Notty llega a Casa Ensor a educar a los niños. Cuando el personal desaparece, los dueños sospechan de sus motivos. ",
+        "releaseDate": "2026-12-03",
+        "runtimeInMinutes": 102,
+        "censorRating": "+15 Años",
+        "genres": [
+          "Suspenso",
+          "Terror"
+        ],
+        "director": "Zachary Wigon",
+        "webUrl": "https://www.cinecolombia.com/peliculas/victorian-psycho",
+        "categories": [
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000008"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
+        "tmdb": {
+          "tmdbId": 1379486,
+          "posterPath": "/2r09thBfqsWkoyGVtrxc00uYpSy.jpg"
+        }
+      }
     }
   ]
 }

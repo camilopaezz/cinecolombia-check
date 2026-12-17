@@ -7,6 +7,29 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Ya no disponible: Minotauro</title>
+      <link>https://www.cinecolombia.com/peliculas/minotaur</link>
+      <guid isPermaLink="false">21c8e319-30bf-4e9c-a3f7-81edcb13fd81</guid>
+      <pubDate>Thu, 17 Dec 2026 11:00:10 GMT</pubDate>
+      <description>En Rusia, 2022, Gleb ve desmoronarse su vida al descubrir la infidelidad de su esposa. Atrapado entre el poder y su mundo íntimo, se vuelve violento.</description>
+    </item>
+    <item>
+      <title>Ya no disponible: Yo Soy Rocky</title>
+      <link>https://www.cinecolombia.com/peliculas/i-play-rocky</link>
+      <guid isPermaLink="false">48c5b879-408e-421e-a8d2-266e708e30f2</guid>
+      <pubDate>Thu, 17 Dec 2026 11:00:10 GMT</pubDate>
+      <description>Narra la vida de Sylvester Stallone, un actor desconocido que lucha por su oportunidad de interpretar el papel de su vida: Rocky Balboa.&quot;</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/6ItqVHcsb2swkE7ajS6EVCH2mpd.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Ya no disponible: La Psicópata</title>
+      <link>https://www.cinecolombia.com/peliculas/victorian-psycho</link>
+      <guid isPermaLink="false">26cda468-4a12-4dae-be26-326de5141d11</guid>
+      <pubDate>Thu, 17 Dec 2026 11:00:10 GMT</pubDate>
+      <description>En 1858, la institutriz psicópata Winifred Notty llega a Casa Ensor a educar a los niños. Cuando el personal desaparece, los dueños sospechan de sus motivos. </description>
+      <media:content url="https://image.tmdb.org/t/p/w500/2r09thBfqsWkoyGVtrxc00uYpSy.jpg" medium="image" />
+    </item>
+    <item>
       <title>Pronto: El Gran Debut</title>
       <link>https://www.cinecolombia.com/peliculas/the-debut</link>
       <guid isPermaLink="false">e5e0c389-17ff-4d93-b0e7-e2b5aaccdb9c</guid>
@@ -762,29 +785,6 @@
       <guid isPermaLink="false">56bdbdbe-4ae3-4826-b2d6-581e019bd514</guid>
       <pubDate>Thu, 26 Nov 2026 11:00:53 GMT</pubDate>
       <description>En una cárcel de inmigración de EE. UU., latinos a la espera de ser deportados comparten su “sueño americano”. La llegada de Aníbal, asesino mexicano, lo cambia todo.</description>
-    </item>
-    <item>
-      <title>Ya no disponible: El Vientre del Diablo</title>
-      <link>https://www.cinecolombia.com/peliculas/cahim</link>
-      <guid isPermaLink="false">31e7ec82-3b58-47c7-ad35-6c29e3616a92</guid>
-      <pubDate>Thu, 26 Nov 2026 11:00:53 GMT</pubDate>
-      <description>Desesperada por no poder tener hijos, una mujer recurre a un pacto de brujería prohibido y se embaraza, pero su familia cae en una oscura y terrorífica maldición.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/wYRD4yrCXlaBjAAaY20PW0wZ551.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Pronto: Pícaros: La vida o el dinero</title>
-      <link>https://www.cinecolombia.com/peliculas/picaros-la-vida-o-el-dinero</link>
-      <guid isPermaLink="false">4e520138-9904-4559-bf80-169386d0472c</guid>
-      <pubDate>Wed, 25 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Una maleta con dinero pasa de mano en mano y destruye la vida de quien la toca, salvo la de El Mago, que se ríe del valor del dinero. Una comedia coral sobre la codicia.</description>
-    </item>
-    <item>
-      <title>En cartelera: La Nueva Focker</title>
-      <link>https://www.cinecolombia.com/peliculas/focker-in-law</link>
-      <guid isPermaLink="false">912f4edf-1b52-4624-be71-2f337c00a258</guid>
-      <pubDate>Wed, 25 Nov 2026 05:00:51 GMT</pubDate>
-      <description>Este noviembre, Ben Stiller y Robert De Niro se reúnen con Ariana Grande en La Nueva Focker, nuevo capítulo de La Familia de mi Novia, dirigido por John Hamburg.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/gPdzdeehaoaYqxH2rA6yayEDSsS.jpg" medium="image" />
     </item>
   </channel>
 </rss>

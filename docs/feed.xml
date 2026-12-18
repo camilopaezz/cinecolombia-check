@@ -7,6 +7,13 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>En cartelera: La La Land: Ciudad De Sueños</title>
+      <link>https://www.cinecolombia.com/peliculas/la-la-land</link>
+      <guid isPermaLink="false">f628f5af-de0e-4b65-b874-998f83c72cfa</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:21 GMT</pubDate>
+      <description>En Los Ángeles, Sebastian, pianista de jazz, y Mia, aspirante a actriz, se enamoran, pero al despegar sus carreras deberán tomar decisiones que pondrán a prueba su amor.</description>
+    </item>
+    <item>
       <title>Ya no disponible: Minotauro</title>
       <link>https://www.cinecolombia.com/peliculas/minotaur</link>
       <guid isPermaLink="false">21c8e319-30bf-4e9c-a3f7-81edcb13fd81</guid>
@@ -778,13 +785,6 @@
       <pubDate>Thu, 26 Nov 2026 11:00:53 GMT</pubDate>
       <description>Ambientada en 1949, dos años después de &apos;Godzilla Minus One&apos;, la familia Shikishima enfrenta una nueva calamidad que pondrá a prueba su fortaleza y determinación.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/8VKjocpP0EiUiUzTPWwz7TV2kWP.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: Gringolandia No Es Como La Pintan</title>
-      <link>https://www.cinecolombia.com/peliculas/gringolandia-no-es-como-la-pintan</link>
-      <guid isPermaLink="false">56bdbdbe-4ae3-4826-b2d6-581e019bd514</guid>
-      <pubDate>Thu, 26 Nov 2026 11:00:53 GMT</pubDate>
-      <description>En una cárcel de inmigración de EE. UU., latinos a la espera de ser deportados comparten su “sueño americano”. La llegada de Aníbal, asesino mexicano, lo cambia todo.</description>
     </item>
   </channel>
 </rss>

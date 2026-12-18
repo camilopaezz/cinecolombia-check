@@ -31583,6 +31583,46 @@
           "posterPath": "/2r09thBfqsWkoyGVtrxc00uYpSy.jpg"
         }
       }
+    },
+    {
+      "guid": "f628f5af-de0e-4b65-b874-998f83c72cfa",
+      "type": "now-in-theaters",
+      "filmId": "HO00000972",
+      "createdAt": "2026-12-18T05:00:21.453Z",
+      "snapshot": {
+        "id": "HO00000972",
+        "title": "La La Land: Ciudad De Sueños",
+        "shortSynopsis": "En Los Ángeles, Sebastian, pianista de jazz, y Mia, aspirante a actriz, se enamoran, pero al despegar sus carreras deberán tomar decisiones que pondrán a prueba su amor.",
+        "releaseDate": "2027-01-14",
+        "runtimeInMinutes": 128,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Comedia",
+          "Drama",
+          "Musical"
+        ],
+        "director": "Damien Chazelle",
+        "webUrl": "https://www.cinecolombia.com/peliculas/la-la-land",
+        "categories": [
+          "AdvanceBooking",
+          "NowShowing"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "AdvanceBooking",
+              "NowShowing"
+            ],
+            "showtimeAttributeIds": [
+              "0000000004",
+              "0000000008",
+              "0000000009"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
     }
   ]
 }

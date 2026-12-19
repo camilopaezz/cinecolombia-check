@@ -31623,6 +31623,149 @@
         ],
         "posterUrl": null
       }
+    },
+    {
+      "guid": "6cd56c29-3fc2-4399-a670-911714ac29b0",
+      "type": "added",
+      "filmId": "HO00000993",
+      "createdAt": "2026-12-19T05:00:17.977Z",
+      "snapshot": {
+        "id": "HO00000993",
+        "title": "Río",
+        "shortSynopsis": "Tres hermanos viajan a esparcir las cenizas de su padre en un río remoto, pero su lancha se descompone y un asesino enmascarado los acecha en una verdadera pesadilla.",
+        "releaseDate": "2027-01-21",
+        "runtimeInMinutes": 92,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Drama",
+          "Terror"
+        ],
+        "director": "Joshua Giuliano",
+        "webUrl": "https://www.cinecolombia.com/peliculas/river",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg",
+        "tmdb": {
+          "tmdbId": 1405205,
+          "posterPath": "/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg"
+        }
+      }
+    },
+    {
+      "guid": "75c61ae7-dedf-4b29-a932-30aea82489e8",
+      "type": "added",
+      "filmId": "HO00000994",
+      "createdAt": "2026-12-19T05:00:17.977Z",
+      "snapshot": {
+        "id": "HO00000994",
+        "title": "Hershey",
+        "shortSynopsis": "Con determinación y optimismo, Milton Hershey pasa de la bancarrota al éxito con sus caramelos. Al enfermar su esposa, sueña con usar su fortuna para dejar un legado.",
+        "releaseDate": "2027-01-28",
+        "runtimeInMinutes": 108,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Drama",
+          "Historia",
+          "Romance"
+        ],
+        "director": "Mark Waters",
+        "webUrl": "https://www.cinecolombia.com/peliculas/hershey",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+        "tmdb": {
+          "tmdbId": 1461490,
+          "posterPath": "/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg"
+        }
+      }
+    },
+    {
+      "guid": "9382f6c1-f5d6-49cd-abe4-4d0c252448e9",
+      "type": "added",
+      "filmId": "HO00000995",
+      "createdAt": "2026-12-19T05:00:17.977Z",
+      "snapshot": {
+        "id": "HO00000995",
+        "title": "Conectados",
+        "shortSynopsis": "Joe, mecánico de cohetes solitario, y Fran, astrobotánica, preparan el primer cohete impulsado por plantas, y tres alienígenas fugitivos lo ven como su boleto a casa.",
+        "releaseDate": "2027-04-15",
+        "runtimeInMinutes": 120,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Animación",
+          "Aventura",
+          "Comedia"
+        ],
+        "director": "Eric Guillon",
+        "webUrl": "https://www.cinecolombia.com/peliculas/not-alone",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": null
+      }
+    },
+    {
+      "guid": "bda1d89a-1d33-4162-8343-54d8d90822dc",
+      "type": "added",
+      "filmId": "HO00000996",
+      "createdAt": "2026-12-19T05:00:17.977Z",
+      "snapshot": {
+        "id": "HO00000996",
+        "title": "La Era de Hielo: Mundo de Lava",
+        "shortSynopsis": "Manny, Sid, Diego, Ellie y Buck viven una disparatada aventura de dinosaurios y lava en el Mundo Perdido, con Scrat, Bebé Scrat y Scratsaurio. Nueva La Era de Hielo.",
+        "releaseDate": "2027-01-28",
+        "runtimeInMinutes": 103,
+        "censorRating": "Pendiente",
+        "genres": [
+          "Animación",
+          "Aventura",
+          "Familia"
+        ],
+        "director": "John C. Donkin",
+        "webUrl": "https://www.cinecolombia.com/peliculas/ice-age-boiling-point",
+        "categories": [
+          "ComingSoon"
+        ],
+        "availabilityRows": [
+          {
+            "siteId": null,
+            "categories": [
+              "ComingSoon"
+            ]
+          }
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/l4rsiRkdfXyyS4pbnUT8lOsIEJ8.jpg",
+        "tmdb": {
+          "tmdbId": 1384758,
+          "posterPath": "/l4rsiRkdfXyyS4pbnUT8lOsIEJ8.jpg"
+        }
+      }
     }
   ]
 }

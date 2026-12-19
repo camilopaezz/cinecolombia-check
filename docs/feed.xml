@@ -7,6 +7,37 @@
     <description>Cartelera y preventa de CineColombia</description>
     <atom:link href="https://cinecolombia.cpzhmlb.uk/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pronto: Río</title>
+      <link>https://www.cinecolombia.com/peliculas/river</link>
+      <guid isPermaLink="false">6cd56c29-3fc2-4399-a670-911714ac29b0</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:17 GMT</pubDate>
+      <description>Tres hermanos viajan a esparcir las cenizas de su padre en un río remoto, pero su lancha se descompone y un asesino enmascarado los acecha en una verdadera pesadilla.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/rQrDcFyTUdiYdXtNYWpQeeJG4aa.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Pronto: Hershey</title>
+      <link>https://www.cinecolombia.com/peliculas/hershey</link>
+      <guid isPermaLink="false">75c61ae7-dedf-4b29-a932-30aea82489e8</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:17 GMT</pubDate>
+      <description>Con determinación y optimismo, Milton Hershey pasa de la bancarrota al éxito con sus caramelos. Al enfermar su esposa, sueña con usar su fortuna para dejar un legado.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg" medium="image" />
+    </item>
+    <item>
+      <title>Pronto: Conectados</title>
+      <link>https://www.cinecolombia.com/peliculas/not-alone</link>
+      <guid isPermaLink="false">9382f6c1-f5d6-49cd-abe4-4d0c252448e9</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:17 GMT</pubDate>
+      <description>Joe, mecánico de cohetes solitario, y Fran, astrobotánica, preparan el primer cohete impulsado por plantas, y tres alienígenas fugitivos lo ven como su boleto a casa.</description>
+    </item>
+    <item>
+      <title>Pronto: La Era de Hielo: Mundo de Lava</title>
+      <link>https://www.cinecolombia.com/peliculas/ice-age-boiling-point</link>
+      <guid isPermaLink="false">bda1d89a-1d33-4162-8343-54d8d90822dc</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:17 GMT</pubDate>
+      <description>Manny, Sid, Diego, Ellie y Buck viven una disparatada aventura de dinosaurios y lava en el Mundo Perdido, con Scrat, Bebé Scrat y Scratsaurio. Nueva La Era de Hielo.</description>
+      <media:content url="https://image.tmdb.org/t/p/w500/l4rsiRkdfXyyS4pbnUT8lOsIEJ8.jpg" medium="image" />
+    </item>
+    <item>
       <title>En cartelera: La La Land: Ciudad De Sueños</title>
       <link>https://www.cinecolombia.com/peliculas/la-la-land</link>
       <guid isPermaLink="false">f628f5af-de0e-4b65-b874-998f83c72cfa</guid>
@@ -753,38 +784,6 @@
       <pubDate>Thu, 26 Nov 2026 11:00:53 GMT</pubDate>
       <description>Adaptada de la novela superventas de Colleen Hoover, este seductor thriller psicológico sigue a la reconocida autora Verity Crawford y a Lowen Ashleigh.</description>
       <media:content url="https://image.tmdb.org/t/p/w500/dGSsPovyUW5XVekXcy7F2GyhTEh.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: Pinocho: Sin Cuerdas</title>
-      <link>https://www.cinecolombia.com/peliculas/pinocchio-unstrung</link>
-      <guid isPermaLink="false">eef5b511-c1a3-43a6-9609-aa709d54c377</guid>
-      <pubDate>Thu, 26 Nov 2026 11:00:53 GMT</pubDate>
-      <description>Un muñeco mágico llamado Pinocho descubre el mundo y emprende una macabra cruzada para eliminar todo aquello que considera malo.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/kuPRjis9YN1V9m4ud0hePtREUCo.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: Pacífico</title>
-      <link>https://www.cinecolombia.com/peliculas/pacifico</link>
-      <guid isPermaLink="false">6830a38a-f877-4ef8-a5f2-f8e4aaee71dc</guid>
-      <pubDate>Thu, 26 Nov 2026 11:00:53 GMT</pubDate>
-      <description>Pacífico&apos; sigue a buzos que desaparecen en Malpelo cuando una corriente los arrastra. Sin barco ni rumbo, cada uno enfrenta un océano que no perdona.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/nB1Hq2Gz8Q5lUQAGDHNdXbyfoIF.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: Sacrificio: Los Elegidos</title>
-      <link>https://www.cinecolombia.com/peliculas/sacrifice</link>
-      <guid isPermaLink="false">9d232d58-e2a4-45ff-b42d-a5625f205eaf</guid>
-      <pubDate>Thu, 26 Nov 2026 11:00:53 GMT</pubDate>
-      <description>Un evento benéfico repleto de estrellas se convierte en un caos cuando un grupo radical se infiltra en busca de un artefacto místico ligado a una antigua profecía oculta.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/fRjUuePNJFW2BcL5bXAe5xytGr9.jpg" medium="image" />
-    </item>
-    <item>
-      <title>Ya no disponible: Godzilla Minus Zero</title>
-      <link>https://www.cinecolombia.com/peliculas/godzilla-minus-zero</link>
-      <guid isPermaLink="false">e510bc52-3312-4012-8bfb-c411c471f710</guid>
-      <pubDate>Thu, 26 Nov 2026 11:00:53 GMT</pubDate>
-      <description>Ambientada en 1949, dos años después de &apos;Godzilla Minus One&apos;, la familia Shikishima enfrenta una nueva calamidad que pondrá a prueba su fortaleza y determinación.</description>
-      <media:content url="https://image.tmdb.org/t/p/w500/8VKjocpP0EiUiUzTPWwz7TV2kWP.jpg" medium="image" />
     </item>
   </channel>
 </rss>
